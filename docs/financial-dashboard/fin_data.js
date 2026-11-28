@@ -1,5 +1,5 @@
 const FIN_DATA = {
- "generated_pst": "2026-11-28 14:06 PST",
+ "generated_pst": "2026-11-28 15:35 PST",
  "through_date": "2026-11-27",
  "months": [
   "2025-09",
@@ -68525,11 +68525,11 @@ const FIN_DATA = {
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
      },
      {
-      "asin": "B0H2CG2S1G",
+      "asin": "B0H2CFQFFN",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 6 oz, Stage 2 Straw for"
      },
      {
-      "asin": "B0H2CFQFFN",
+      "asin": "B0H2CG2S1G",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 6 oz, Stage 2 Straw for"
      },
      {
@@ -68613,15 +68613,15 @@ const FIN_DATA = {
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
+      "asin": "B0F9PX51FX",
+      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
+     },
+     {
       "asin": "B0F9PY2LBV",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
       "asin": "B0F9PZD6QM",
-      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
-     },
-     {
-      "asin": "B0F9PX51FX",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -68677,7 +68677,7 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
      },
      {
-      "asin": "B083986L91",
+      "asin": "B0842D5Z17",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      },
      {
@@ -68685,7 +68685,7 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      },
      {
-      "asin": "B0842D5Z17",
+      "asin": "B083986L91",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      }
     ]
@@ -69442,11 +69442,11 @@ const FIN_DATA = {
     "sfr_branded": [],
     "asins": [
      {
-      "asin": "B0H32PSCF9",
+      "asin": "B0H32T8XBS",
       "name": "GROSMIMI Slow Flow Toddler Tumbler Water Bottle BPA Free 10 oz. (Stainless Steel"
      },
      {
-      "asin": "B0H32T8XBS",
+      "asin": "B0H32PSCF9",
       "name": "GROSMIMI Slow Flow Toddler Tumbler Water Bottle BPA Free 10 oz. (Stainless Steel"
      },
      {
@@ -83657,16 +83657,16 @@ const FIN_DATA = {
     ]
    },
    "content_views": [
-    67847288,
+    67847290,
     79097050,
-    73709184,
+    73709186,
     34207422,
     48103920,
-    54017125,
+    54017142,
     33752009,
     32848765,
-    32765840,
-    25629710,
+    32765843,
+    25629712,
     24518904,
     5565829
    ],
@@ -111527,7 +111527,7 @@ const FIN_DATA = {
      0,
      0,
      1291,
-     304,
+     306,
      0,
      0
     ],
@@ -113968,9 +113968,9 @@ const FIN_DATA = {
      0
     ],
     "grosmimi_japan": [
-     143807,
+     143809,
      286,
-     119410,
+     119412,
      229,
      0,
      545,
@@ -129737,7 +129737,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1024,
+     1030,
      0,
      0,
      0,
@@ -146125,6 +146125,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "grosmimi_jp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1607,
+     0,
+     0,
+     0
+    ],
     "nakkopapa_ikuji": [
      0,
      0,
@@ -146135,20 +146149,6 @@ const FIN_DATA = {
      1605,
      0,
      0,
-     0,
-     0,
-     0
-    ],
-    "grosmimi_jp": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1604,
      0,
      0,
      0
@@ -146181,7 +146181,10 @@ const FIN_DATA = {
      0,
      0
     ],
-    "kaho_koha": [
+    "shige_mamadaily": [
+     0,
+     0,
+     0,
      0,
      0,
      1574,
@@ -146190,18 +146193,15 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0,
-     0,
-     0,
      0
     ],
-    "shige_mamadaily": [
+    "kaho_koha": [
+     0,
+     0,
+     1574,
      0,
      0,
      0,
-     0,
-     0,
-     1563,
      0,
      0,
      0,
