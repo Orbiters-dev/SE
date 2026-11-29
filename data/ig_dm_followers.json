@@ -4771,9 +4771,9 @@
 "at": "2026-09-30"
 },
 "juco_lone": {
-"followers": null,
-"source": "apify_fail",
-"at": "2026-10-30"
+"followers": 3900,
+"source": "dk",
+"at": "2026-11-29"
 },
 "kosodate_7kindsmama": {
 "followers": null,
@@ -4866,9 +4866,9 @@
 "at": "2026-09-30"
 },
 "sayu_mama.96": {
-"followers": null,
-"source": "apify_fail",
-"at": "2026-10-30"
+"followers": 393,
+"source": "dk",
+"at": "2026-11-29"
 },
 "sora.babybear": {
 "followers": 809,
