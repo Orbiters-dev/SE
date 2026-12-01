@@ -4911,9 +4911,9 @@
 "at": "2026-09-30"
 },
 "yuzumama.kosodate": {
-"followers": null,
-"source": "apify_fail",
-"at": "2026-10-30"
+"followers": 10000,
+"source": "fc_serp",
+"at": "2026-12-01"
 },
 "yuzupi__1008": {
 "followers": 1202,
