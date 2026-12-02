@@ -1,5 +1,5 @@
 const FIN_DATA = {
- "generated_pst": "2026-12-02 14:09 PST",
+ "generated_pst": "2026-12-02 15:39 PST",
  "through_date": "2026-12-01",
  "months": [
   "2025-09",
@@ -68912,11 +68912,11 @@ const FIN_DATA = {
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
      },
      {
-      "asin": "B0H2CFQFFN",
+      "asin": "B0H2CG2S1G",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 6 oz, Stage 2 Straw for"
      },
      {
-      "asin": "B0H2CG2S1G",
+      "asin": "B0H2CFQFFN",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 6 oz, Stage 2 Straw for"
      },
      {
@@ -68992,15 +68992,11 @@ const FIN_DATA = {
       "name": "GROSMIMI PPSU Baby Straw Cup Stage 2, 12M+, Spill-Proof, 6oz (Sugar Bear) | Flip"
      },
      {
+      "asin": "B0F9PZPMH8",
+      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
+     },
+     {
       "asin": "B0F9PX51FX",
-      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
-     },
-     {
-      "asin": "B0F9PZD6QM",
-      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
-     },
-     {
-      "asin": "B0F9PY2LBV",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69008,7 +69004,11 @@ const FIN_DATA = {
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PZPMH8",
+      "asin": "B0F9PY2LBV",
+      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
+     },
+     {
+      "asin": "B0F9PZD6QM",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69060,11 +69060,11 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Pink) | Babies &"
      },
      {
-      "asin": "B082SSPN4X",
+      "asin": "B07YKJ18D5",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
      },
      {
-      "asin": "B07YKJ18D5",
+      "asin": "B082SSPN4X",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
      },
      {
@@ -69948,11 +69948,11 @@ const FIN_DATA = {
       "name": "GROSMIMI - Stainless Steel Baby Straw, Spill Proof | Stage 2 | Flip Lid | Vacuum"
      },
      {
-      "asin": "B0H32PSCF9",
+      "asin": "B0H32T8XBS",
       "name": "GROSMIMI Slow Flow Toddler Tumbler Water Bottle BPA Free 10 oz. (Stainless Steel"
      },
      {
-      "asin": "B0H32T8XBS",
+      "asin": "B0H32PSCF9",
       "name": "GROSMIMI Slow Flow Toddler Tumbler Water Bottle BPA Free 10 oz. (Stainless Steel"
      },
      {
@@ -84106,14 +84106,14 @@ const FIN_DATA = {
     73709186,
     34207422,
     48103920,
-    54017191,
+    54017202,
     33752009,
     32848765,
-    32765843,
+    32765844,
     25629715,
     24518904,
     5565829,
-    1142
+    1327
    ],
    "content_by_creator": {
     "shooochan_days": [
@@ -130167,7 +130167,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1058,
+     1059,
      0,
      0,
      0,
@@ -146578,7 +146578,21 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1607,
+     1608,
+     0,
+     0,
+     0,
+     0
+    ],
+    "shige_mamadaily": [
+     0,
+     0,
+     0,
+     0,
+     1605,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -146604,20 +146618,6 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "shige_mamadaily": [
-     0,
-     0,
-     0,
-     0,
-     1595,
      0,
      0,
      0,
@@ -146780,6 +146780,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "anna.log8": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1327
+    ],
     "waku_0203": [
      0,
      0,
@@ -146877,20 +146891,6 @@ const FIN_DATA = {
      0,
      0,
      0
-    ],
-    "anna.log8": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1142
     ],
     "shirine_kanaan": [
      0,
