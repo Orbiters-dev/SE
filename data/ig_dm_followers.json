@@ -4696,9 +4696,9 @@
 "at": "2026-09-30"
 },
 "asa.kosodate.baby": {
-"followers": null,
-"source": "apify_fail",
-"at": "2026-10-30"
+"followers": 1125,
+"source": "fc_serp",
+"at": "2026-12-06"
 },
 "asahi_251220": {
 "followers": 730,
