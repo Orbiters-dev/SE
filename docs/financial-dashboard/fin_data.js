@@ -1,6 +1,6 @@
 const FIN_DATA = {
- "generated_pst": "2026-12-07 14:07 PST",
- "through_date": "2026-12-06",
+ "generated_pst": "2026-12-08 14:06 PST",
+ "through_date": "2026-12-07",
  "months": [
   "2025-09",
   "2025-10",
@@ -23,131 +23,131 @@ const FIN_DATA = {
   {
    "name": "shopify_orders_daily",
    "label": "Shopify Orders",
-   "rows": 4254,
-   "min_date": "2025-07-30",
-   "max_date": "2026-12-06",
+   "rows": 4250,
+   "min_date": "2025-07-31",
+   "max_date": "2026-12-07",
    "refresh": "2x daily"
   },
   {
    "name": "amazon_sales_daily",
    "label": "Amazon Sales (SP-API)",
-   "rows": 1660,
-   "min_date": "2025-07-30",
+   "rows": 1658,
+   "min_date": "2025-07-31",
    "max_date": "2026-12-07",
    "refresh": "2x daily"
   },
   {
    "name": "amazon_ads_daily",
    "label": "Amazon Ads",
-   "rows": 16530,
+   "rows": 16665,
    "min_date": "2025-12-10",
-   "max_date": "2026-12-06",
+   "max_date": "2026-12-07",
    "refresh": "2x daily"
   },
   {
    "name": "meta_ads_daily",
    "label": "Meta Ads",
-   "rows": 24516,
-   "min_date": "2025-07-30",
-   "max_date": "2026-12-06",
+   "rows": 24541,
+   "min_date": "2025-07-31",
+   "max_date": "2026-12-08",
    "refresh": "2x daily"
   },
   {
    "name": "google_ads_daily",
    "label": "Google Ads",
-   "rows": 1076,
-   "min_date": "2025-07-30",
+   "rows": 1074,
+   "min_date": "2025-07-31",
    "max_date": "2026-11-25",
    "refresh": "2x daily"
   },
   {
    "name": "ga4_daily",
    "label": "GA4 Analytics",
-   "rows": 5328,
-   "min_date": "2025-07-30",
-   "max_date": "2026-12-05",
+   "rows": 5329,
+   "min_date": "2025-07-31",
+   "max_date": "2026-12-06",
    "refresh": "2x daily"
   },
   {
    "name": "amazon_ads_search_terms",
    "label": "Amazon Search Terms",
-   "rows": 46890,
-   "min_date": "2026-11-07",
-   "max_date": "2026-12-06",
+   "rows": 47029,
+   "min_date": "2026-11-08",
+   "max_date": "2026-12-07",
    "refresh": "1x daily"
   },
   {
    "name": "gsc_daily",
    "label": "Google Search Console",
-   "rows": 194849,
-   "min_date": "2026-11-07",
-   "max_date": "2026-12-06",
+   "rows": 194690,
+   "min_date": "2026-11-08",
+   "max_date": "2026-12-07",
    "refresh": "2x daily"
   },
   {
    "name": "klaviyo_daily",
    "label": "Klaviyo Email",
-   "rows": 8076,
+   "rows": 8120,
    "min_date": "2025-08-01",
-   "max_date": "2026-12-07",
+   "max_date": "2026-12-08",
    "refresh": "2x daily"
   }
  ],
  "partial_month": {
   "month": "2026-12",
-  "days_elapsed": 6,
+  "days_elapsed": 7,
   "days_in_month": 31,
   "is_partial": true,
-  "multiplier": 5.1667
+  "multiplier": 4.4286
  },
  "summary": {
   "7d": {
-   "total_revenue": 17171,
-   "shopify_revenue": 17171,
+   "total_revenue": 16223,
+   "shopify_revenue": 16223,
    "amazon_revenue": 0,
-   "total_orders": 7456,
-   "total_ad_spend": 1380596,
-   "ad_attributed_sales": 80851,
+   "total_orders": 6356,
+   "total_ad_spend": 1465960,
+   "ad_attributed_sales": 69342,
    "organic_revenue": 0,
-   "gross_margin": 17171,
+   "gross_margin": 16223,
    "gm_pct": 100.0,
-   "contribution_margin": -1365823,
-   "cm_pct": -7954.0,
-   "mer": 0.01,
-   "roas": 0.06,
-   "discount_rate": 12.3
-  },
-  "30d": {
-   "total_revenue": 79047,
-   "shopify_revenue": 79047,
-   "amazon_revenue": 0,
-   "total_orders": 34534,
-   "total_ad_spend": 6676352,
-   "ad_attributed_sales": 585991,
-   "organic_revenue": 0,
-   "gross_margin": 79047,
-   "gm_pct": 100.0,
-   "contribution_margin": -6607423,
-   "cm_pct": -8358.9,
-   "mer": 0.01,
-   "roas": 0.09,
-   "discount_rate": 11.3
-  },
-  "mtd": {
-   "total_revenue": 13696,
-   "shopify_revenue": 13696,
-   "amazon_revenue": 0,
-   "total_orders": 5491,
-   "total_ad_spend": 1195263,
-   "ad_attributed_sales": 57377,
-   "organic_revenue": 0,
-   "gross_margin": 13696,
-   "gm_pct": 100.0,
-   "contribution_margin": -1183538,
-   "cm_pct": -8641.8,
+   "contribution_margin": -1451834,
+   "cm_pct": -8949.3,
    "mer": 0.01,
    "roas": 0.05,
-   "discount_rate": 12.6
+   "discount_rate": 11.4
+  },
+  "30d": {
+   "total_revenue": 79199,
+   "shopify_revenue": 79199,
+   "amazon_revenue": 0,
+   "total_orders": 34576,
+   "total_ad_spend": 6655487,
+   "ad_attributed_sales": 575229,
+   "organic_revenue": 0,
+   "gross_margin": 79199,
+   "gm_pct": 100.0,
+   "contribution_margin": -6586078,
+   "cm_pct": -8315.9,
+   "mer": 0.01,
+   "roas": 0.09,
+   "discount_rate": 11.0
+  },
+  "mtd": {
+   "total_revenue": 16223,
+   "shopify_revenue": 16223,
+   "amazon_revenue": 0,
+   "total_orders": 6356,
+   "total_ad_spend": 1465960,
+   "ad_attributed_sales": 69342,
+   "organic_revenue": 0,
+   "gross_margin": 16223,
+   "gm_pct": 100.0,
+   "contribution_margin": -1451834,
+   "cm_pct": -8949.3,
+   "mer": 0.01,
+   "roas": 0.05,
+   "discount_rate": 11.4
   }
  },
  "brand_revenue": {
@@ -168,7 +168,7 @@ const FIN_DATA = {
     86481,
     69176,
     66204,
-    11956
+    14451
    ],
    "monthly_proj": [
     105430,
@@ -186,7 +186,7 @@ const FIN_DATA = {
     86481,
     69176,
     66204,
-    61773
+    63998
    ],
    "color": "#8b5cf6"
   },
@@ -225,7 +225,7 @@ const FIN_DATA = {
     1893,
     1365,
     1333,
-    548
+    469
    ],
    "color": "#eab308"
   },
@@ -303,7 +303,7 @@ const FIN_DATA = {
     3189,
     2918,
     4400,
-    3085
+    2644
    ],
    "color": "#f97316"
   },
@@ -324,7 +324,7 @@ const FIN_DATA = {
     16384,
     6470,
     7218,
-    1035
+    1068
    ],
    "monthly_proj": [
     6375,
@@ -342,7 +342,7 @@ const FIN_DATA = {
     16384,
     6470,
     7218,
-    5348
+    4730
    ],
    "color": "#94a3b8"
   }
@@ -404,7 +404,7 @@ const FIN_DATA = {
     5352,
     4216,
     9676,
-    1388
+    1579
    ],
    "monthly_proj": [
     2389,
@@ -422,7 +422,7 @@ const FIN_DATA = {
     5352,
     4216,
     9676,
-    7171
+    6993
    ],
    "color": "#ec4899"
   },
@@ -443,7 +443,7 @@ const FIN_DATA = {
     23877,
     17743,
     15842,
-    3378
+    3904
    ],
    "monthly_proj": [
     14000,
@@ -461,7 +461,7 @@ const FIN_DATA = {
     23877,
     17743,
     15842,
-    17453
+    17289
    ],
    "color": "#ef4444"
   }
@@ -484,7 +484,7 @@ const FIN_DATA = {
     618850,
     663421,
     470396,
-    15988
+    19096
    ],
    "spend_proj": [
     0,
@@ -502,7 +502,7 @@ const FIN_DATA = {
     618850,
     663421,
     470396,
-    82605
+    84569
    ],
    "sales": [
     0,
@@ -520,7 +520,7 @@ const FIN_DATA = {
     469724,
     514811,
     625009,
-    56463
+    67892
    ],
    "sales_proj": [
     0,
@@ -538,7 +538,7 @@ const FIN_DATA = {
     469724,
     514811,
     625009,
-    291727
+    300667
    ],
    "impressions": [
     0,
@@ -556,7 +556,7 @@ const FIN_DATA = {
     18780766,
     21895974,
     25544148,
-    3741727
+    4516176
    ],
    "clicks": [
     0,
@@ -574,7 +574,7 @@ const FIN_DATA = {
     107616,
     128929,
     127663,
-    18981
+    22606
    ],
    "color": "#f59e0b"
   },
@@ -595,7 +595,7 @@ const FIN_DATA = {
     14746,
     18405,
     7614,
-    726
+    826
    ],
    "spend_proj": [
     11827,
@@ -613,7 +613,7 @@ const FIN_DATA = {
     14746,
     18405,
     7614,
-    3751
+    3658
    ],
    "sales": [
     41768,
@@ -631,7 +631,7 @@ const FIN_DATA = {
     30780,
     20886,
     8912,
-    914
+    1449
    ],
    "sales_proj": [
     41768,
@@ -649,7 +649,7 @@ const FIN_DATA = {
     30780,
     20886,
     8912,
-    4722
+    6417
    ],
    "impressions": [
     687766,
@@ -667,7 +667,7 @@ const FIN_DATA = {
     348688,
     371549,
     166340,
-    18945
+    21683
    ],
    "clicks": [
     19820,
@@ -685,7 +685,7 @@ const FIN_DATA = {
     8266,
     7715,
     3511,
-    413
+    474
    ],
    "color": "#3b82f6"
   },
@@ -930,7 +930,7 @@ const FIN_DATA = {
     20280,
     23677,
     12027,
-    726
+    826
    ],
    "spend_proj": [
     24766,
@@ -948,7 +948,7 @@ const FIN_DATA = {
     20280,
     23677,
     12027,
-    3751
+    3658
    ],
    "revenue": [
     156,
@@ -1006,7 +1006,7 @@ const FIN_DATA = {
     623421,
     669200,
     478390,
-    15988
+    19096
    ],
    "spend_proj": [
     2934,
@@ -1024,7 +1024,7 @@ const FIN_DATA = {
     623421,
     669200,
     478390,
-    82605
+    84569
    ],
    "revenue": [
     0,
@@ -1081,7 +1081,7 @@ const FIN_DATA = {
     86481,
     69176,
     66204,
-    11956
+    14451
    ],
    "total_sales_proj": [
     107354,
@@ -1095,7 +1095,7 @@ const FIN_DATA = {
     86481,
     69176,
     66204,
-    61773
+    63998
    ],
    "ad_spend": [
     111098,
@@ -1109,7 +1109,7 @@ const FIN_DATA = {
     99807,
     118759,
     122939,
-    15942
+    18979
    ],
    "ad_spend_proj": [
     111098,
@@ -1123,7 +1123,7 @@ const FIN_DATA = {
     99807,
     118759,
     122939,
-    82368
+    84050
    ],
    "ad_sales": [
     432258,
@@ -1137,7 +1137,7 @@ const FIN_DATA = {
     371091,
     419741,
     480213,
-    56519
+    68385
    ],
    "ad_sales_proj": [
     432258,
@@ -1151,7 +1151,7 @@ const FIN_DATA = {
     371091,
     419741,
     480213,
-    292017
+    302850
    ],
    "organic": [
     0,
@@ -1210,7 +1210,7 @@ const FIN_DATA = {
     1893,
     1365,
     1333,
-    548
+    469
    ],
    "ad_spend": [
     2744,
@@ -1224,7 +1224,7 @@ const FIN_DATA = {
     3907,
     5486,
     4545,
-    772
+    943
    ],
    "ad_spend_proj": [
     2744,
@@ -1238,7 +1238,7 @@ const FIN_DATA = {
     3907,
     5486,
     4545,
-    3989
+    4176
    ],
    "ad_sales": [
     5929,
@@ -1252,7 +1252,7 @@ const FIN_DATA = {
     5309,
     9489,
     6389,
-    858
+    956
    ],
    "ad_sales_proj": [
     5929,
@@ -1266,7 +1266,7 @@ const FIN_DATA = {
     5309,
     9489,
     6389,
-    4433
+    4234
    ],
    "organic": [
     0,
@@ -1440,7 +1440,7 @@ const FIN_DATA = {
     3189,
     2918,
     4400,
-    3085
+    2644
    ],
    "ad_spend": [
     344,
@@ -1524,7 +1524,7 @@ const FIN_DATA = {
     3189,
     2918,
     4400,
-    3085
+    2644
    ],
    "color": "#f97316"
   },
@@ -1541,7 +1541,7 @@ const FIN_DATA = {
     16384,
     6470,
     7218,
-    1035
+    1068
    ],
    "total_sales_proj": [
     4131,
@@ -1555,7 +1555,7 @@ const FIN_DATA = {
     16384,
     6470,
     7218,
-    5348
+    4730
    ],
    "ad_spend": [
     1127,
@@ -1625,7 +1625,7 @@ const FIN_DATA = {
     0,
     0,
     0,
-    1035
+    1068
    ],
    "organic_proj": [
     2369,
@@ -1639,7 +1639,7 @@ const FIN_DATA = {
     0,
     0,
     0,
-    5348
+    4730
    ],
    "color": "#94a3b8"
   }
@@ -1661,7 +1661,7 @@ const FIN_DATA = {
    508192,
    546077,
    643622,
-   57377
+   69342
   ],
   "paid_proj": [
    119681,
@@ -1679,7 +1679,7 @@ const FIN_DATA = {
    508192,
    546077,
    643622,
-   296450
+   307088
   ],
   "organic": [
    543398,
@@ -1697,7 +1697,7 @@ const FIN_DATA = {
    333851,
    349375,
    305396,
-   95217
+   107046
   ],
   "organic_proj": [
    543398,
@@ -1715,7 +1715,7 @@ const FIN_DATA = {
    333851,
    349375,
    305396,
-   491958
+   474064
   ]
  },
  "waterfall": {
@@ -1735,7 +1735,7 @@ const FIN_DATA = {
    842043,
    895452,
    949018,
-   152594
+   176388
   ],
   "revenue_proj": [
    663079,
@@ -1753,7 +1753,7 @@ const FIN_DATA = {
    842043,
    895452,
    949018,
-   788407
+   781152
   ],
   "cogs": [
    0,
@@ -1807,7 +1807,7 @@ const FIN_DATA = {
    842043,
    895452,
    949018,
-   152594
+   176388
   ],
   "gross_margin_proj": [
    663079,
@@ -1825,7 +1825,7 @@ const FIN_DATA = {
    842043,
    895452,
    949018,
-   788407
+   781152
   ],
   "shipping_cost": [
    165770,
@@ -1843,7 +1843,7 @@ const FIN_DATA = {
    210511,
    223863,
    237254,
-   38149
+   44097
   ],
   "shipping_cost_proj": [
    165770,
@@ -1861,7 +1861,7 @@ const FIN_DATA = {
    210511,
    223863,
    237254,
-   197104
+   195288
   ],
   "platform_fees": [
    528101,
@@ -1879,7 +1879,7 @@ const FIN_DATA = {
    703112,
    795200,
    850077,
-   135671
+   156778
   ],
   "platform_fees_detail": {
    "amz_ref_fee": [
@@ -1898,7 +1898,7 @@ const FIN_DATA = {
     703112,
     795200,
     850077,
-    135671
+    156778
    ],
    "fba_fulfillment": [
     0,
@@ -1935,7 +1935,7 @@ const FIN_DATA = {
    -71580,
    -123611,
    -138313,
-   -21225
+   -24487
   ],
   "cm_before_mkt_proj": [
    -30792,
@@ -1953,7 +1953,7 @@ const FIN_DATA = {
    -71580,
    -123611,
    -138313,
-   -109663
+   -108443
   ],
   "ad_spend": [
    27700,
@@ -1971,7 +1971,7 @@ const FIN_DATA = {
    643700,
    692878,
    490417,
-   16714
+   19922
   ],
   "ad_spend_proj": [
    27700,
@@ -1989,7 +1989,7 @@ const FIN_DATA = {
    643700,
    692878,
    490417,
-   86356
+   88227
   ],
   "discounts": [
    4629,
@@ -2007,7 +2007,7 @@ const FIN_DATA = {
    11523,
    11008,
    11228,
-   2193
+   2319
   ],
   "discounts_proj": [
    4629,
@@ -2025,7 +2025,7 @@ const FIN_DATA = {
    11523,
    11008,
    11228,
-   11331
+   10270
   ],
   "discounts_detail": {
    "shopify_disc": [
@@ -2044,7 +2044,7 @@ const FIN_DATA = {
     11523,
     11008,
     11228,
-    2193
+    2319
    ]
   },
   "seeding": [
@@ -2137,7 +2137,7 @@ const FIN_DATA = {
    655223,
    703885,
    501646,
-   18907
+   22241
   ],
   "mkt_total_proj": [
    32328,
@@ -2155,7 +2155,7 @@ const FIN_DATA = {
    655223,
    703885,
    501646,
-   97687
+   98496
   ],
   "contribution_margin": [
    -63120,
@@ -2173,7 +2173,7 @@ const FIN_DATA = {
    -726803,
    -827497,
    -639958,
-   -40132
+   -46728
   ],
   "contribution_margin_proj": [
    -63120,
@@ -2191,367 +2191,367 @@ const FIN_DATA = {
    -726803,
    -827497,
    -639958,
-   -207350
+   -206940
   ]
  },
  "search_queries": [
   {
    "query": "grosmimi straw cup",
-   "impressions": 485843,
-   "clicks": 8171,
-   "ctr": 1.68,
-   "spend": 6944.6,
-   "sales": 56816.59,
+   "impressions": 489842,
+   "clicks": 8194,
+   "ctr": 1.67,
+   "spend": 7039.82,
+   "sales": 56765.29,
    "orders": 0,
-   "acos": 12.2,
+   "acos": 12.4,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "grossini straw cup",
-   "impressions": 232521,
-   "clicks": 2606,
+   "impressions": 237760,
+   "clicks": 2663,
    "ctr": 1.12,
-   "spend": 2204.1,
-   "sales": 18135.11,
+   "spend": 2257.58,
+   "sales": 18254.8,
    "orders": 0,
-   "acos": 12.2,
+   "acos": 12.4,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "sippy cup",
-   "impressions": 663334,
-   "clicks": 1653,
+   "impressions": 685464,
+   "clicks": 1693,
    "ctr": 0.25,
-   "spend": 1830.65,
-   "sales": 4261.05,
+   "spend": 1882.37,
+   "sales": 4289.75,
    "orders": 0,
-   "acos": 43.0,
+   "acos": 43.9,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "baby straw cup",
-   "impressions": 320594,
-   "clicks": 1821,
-   "ctr": 0.57,
-   "spend": 1647.9,
-   "sales": 7467.72,
+   "impressions": 362128,
+   "clicks": 2006,
+   "ctr": 0.55,
+   "spend": 1835.42,
+   "sales": 8065.52,
    "orders": 0,
-   "acos": 22.1,
+   "acos": 22.8,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "sippy cups",
-   "impressions": 558217,
-   "clicks": 1472,
+   "impressions": 573014,
+   "clicks": 1498,
    "ctr": 0.26,
-   "spend": 1555.94,
-   "sales": 3898.78,
+   "spend": 1585.69,
+   "sales": 4228.98,
    "orders": 0,
-   "acos": 39.9,
+   "acos": 37.5,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "grosmimi straw cup stage 2",
-   "impressions": 99781,
-   "clicks": 2053,
-   "ctr": 2.06,
-   "spend": 1536.27,
-   "sales": 17525.94,
+   "impressions": 100690,
+   "clicks": 2047,
+   "ctr": 2.03,
+   "spend": 1547.57,
+   "sales": 17134.36,
    "orders": 0,
-   "acos": 8.8,
+   "acos": 9.0,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "straw cups for toddlers 1-3",
-   "impressions": 325039,
-   "clicks": 1412,
+   "impressions": 322411,
+   "clicks": 1390,
    "ctr": 0.43,
-   "spend": 1337.79,
-   "sales": 4534.56,
+   "spend": 1321.15,
+   "sales": 4454.12,
    "orders": 0,
-   "acos": 29.5,
+   "acos": 29.7,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "grosmimi",
-   "impressions": 146369,
-   "clicks": 1880,
-   "ctr": 1.28,
-   "spend": 1249.38,
-   "sales": 14121.03,
+   "impressions": 145566,
+   "clicks": 1886,
+   "ctr": 1.3,
+   "spend": 1262.41,
+   "sales": 14003.96,
    "orders": 0,
-   "acos": 8.8,
+   "acos": 9.0,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "first straw cup",
-   "impressions": 101248,
-   "clicks": 1760,
-   "ctr": 1.74,
-   "spend": 1127.51,
-   "sales": 4063.65,
+   "impressions": 104932,
+   "clicks": 1805,
+   "ctr": 1.72,
+   "spend": 1169.11,
+   "sales": 4133.05,
    "orders": 0,
-   "acos": 27.7,
-   "cvr": 0.0,
-   "brand": "Grosmimi"
-  },
-  {
-   "query": "sippy cups for toddlers 1-3",
-   "impressions": 288852,
-   "clicks": 1288,
-   "ctr": 0.45,
-   "spend": 1065.59,
-   "sales": 4248.95,
-   "orders": 0,
-   "acos": 25.1,
+   "acos": 28.3,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "nuk sippy cup",
-   "impressions": 409064,
-   "clicks": 1343,
+   "impressions": 410563,
+   "clicks": 1354,
    "ctr": 0.33,
-   "spend": 1022.29,
-   "sales": 3619.52,
+   "spend": 1033.69,
+   "sales": 3712.82,
    "orders": 0,
-   "acos": 28.2,
+   "acos": 27.8,
+   "cvr": 0.0,
+   "brand": "Grosmimi"
+  },
+  {
+   "query": "sippy cups for toddlers 1-3",
+   "impressions": 245380,
+   "clicks": 1135,
+   "ctr": 0.46,
+   "spend": 965.59,
+   "sales": 3373.43,
+   "orders": 0,
+   "acos": 28.6,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "toddler straw cups",
-   "impressions": 386389,
-   "clicks": 963,
+   "impressions": 392159,
+   "clicks": 988,
    "ctr": 0.25,
-   "spend": 852.42,
-   "sales": 2415.44,
+   "spend": 873.62,
+   "sales": 2519.84,
    "orders": 0,
-   "acos": 35.3,
+   "acos": 34.7,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "baby sippy cup",
-   "impressions": 167823,
-   "clicks": 979,
-   "ctr": 0.58,
-   "spend": 704.88,
-   "sales": 2275.33,
+   "impressions": 170631,
+   "clicks": 980,
+   "ctr": 0.57,
+   "spend": 714.66,
+   "sales": 2319.73,
    "orders": 0,
-   "acos": 31.0,
+   "acos": 30.8,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "grosmimi stainless steel straw cup",
-   "impressions": 21862,
-   "clicks": 622,
-   "ctr": 2.85,
-   "spend": 655.16,
-   "sales": 5873.38,
+   "impressions": 22022,
+   "clicks": 635,
+   "ctr": 2.88,
+   "spend": 672.83,
+   "sales": 6052.68,
    "orders": 0,
-   "acos": 11.2,
-   "cvr": 0.0,
-   "brand": "Grosmimi"
-  },
-  {
-   "query": "nuk sippy cups",
-   "impressions": 103862,
-   "clicks": 1201,
-   "ctr": 1.16,
-   "spend": 517.09,
-   "sales": 1978.82,
-   "orders": 0,
-   "acos": 26.1,
+   "acos": 11.1,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "toddler water bottle",
-   "impressions": 366400,
-   "clicks": 596,
+   "impressions": 386258,
+   "clicks": 608,
    "ctr": 0.16,
-   "spend": 513.04,
-   "sales": 1438.11,
+   "spend": 525.04,
+   "sales": 1484.91,
    "orders": 0,
-   "acos": 35.7,
+   "acos": 35.4,
+   "cvr": 0.0,
+   "brand": "Grosmimi"
+  },
+  {
+   "query": "nuk sippy cups",
+   "impressions": 104701,
+   "clicks": 1204,
+   "ctr": 1.15,
+   "spend": 519.98,
+   "sales": 1978.82,
+   "orders": 0,
+   "acos": 26.3,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "straw cup",
-   "impressions": 73142,
-   "clicks": 564,
+   "impressions": 76583,
+   "clicks": 588,
    "ctr": 0.77,
-   "spend": 474.98,
-   "sales": 2139.88,
+   "spend": 494.77,
+   "sales": 2191.58,
    "orders": 0,
-   "acos": 22.2,
+   "acos": 22.6,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "toddler straw cup",
-   "impressions": 122138,
-   "clicks": 502,
-   "ctr": 0.41,
-   "spend": 471.27,
-   "sales": 1635.75,
+   "impressions": 124735,
+   "clicks": 523,
+   "ctr": 0.42,
+   "spend": 488.88,
+   "sales": 1687.35,
    "orders": 0,
-   "acos": 28.8,
+   "acos": 29.0,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "straw sippy cup",
-   "impressions": 133671,
-   "clicks": 423,
-   "ctr": 0.32,
-   "spend": 385.96,
-   "sales": 852.93,
+   "impressions": 131540,
+   "clicks": 412,
+   "ctr": 0.31,
+   "spend": 378.51,
+   "sales": 857.97,
    "orders": 0,
-   "acos": 45.3,
+   "acos": 44.1,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "baby water bottle",
-   "impressions": 21827,
-   "clicks": 367,
-   "ctr": 1.68,
-   "spend": 301.84,
-   "sales": 1525.19,
+   "impressions": 21865,
+   "clicks": 378,
+   "ctr": 1.73,
+   "spend": 312.56,
+   "sales": 1620.69,
    "orders": 0,
-   "acos": 19.8,
+   "acos": 19.3,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "best baby sippy cups 12-18 months",
-   "impressions": 23582,
-   "clicks": 681,
-   "ctr": 2.89,
-   "spend": 271.58,
-   "sales": 826.72,
+   "impressions": 24258,
+   "clicks": 709,
+   "ctr": 2.92,
+   "spend": 281.33,
+   "sales": 922.22,
    "orders": 0,
-   "acos": 32.9,
+   "acos": 30.5,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "ppsu toddler cup",
-   "impressions": 21630,
-   "clicks": 822,
-   "ctr": 3.8,
-   "spend": 266.19,
+   "impressions": 21730,
+   "clicks": 824,
+   "ctr": 3.79,
+   "spend": 267.72,
    "sales": 1186.77,
    "orders": 0,
-   "acos": 22.4,
+   "acos": 22.6,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "weighted straw cup",
-   "impressions": 90788,
-   "clicks": 293,
+   "impressions": 92839,
+   "clicks": 296,
    "ctr": 0.32,
-   "spend": 264.74,
+   "spend": 267.44,
    "sales": 411.31,
    "orders": 0,
-   "acos": 64.4,
-   "cvr": 0.0,
-   "brand": "Grosmimi"
-  },
-  {
-   "query": "toddler straw cup grosmimi",
-   "impressions": 34467,
-   "clicks": 351,
-   "ctr": 1.02,
-   "spend": 256.58,
-   "sales": 2905.69,
-   "orders": 0,
-   "acos": 8.8,
+   "acos": 65.0,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "weighted straw cups for toddlers",
-   "impressions": 25999,
-   "clicks": 488,
-   "ctr": 1.88,
-   "spend": 253.55,
-   "sales": 141.88,
+   "impressions": 26143,
+   "clicks": 512,
+   "ctr": 1.96,
+   "spend": 262.42,
+   "sales": 189.48,
    "orders": 0,
-   "acos": 178.7,
+   "acos": 138.5,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
-   "query": "sippy cup for 6+ month old",
-   "impressions": 35303,
-   "clicks": 294,
-   "ctr": 0.83,
-   "spend": 250.58,
-   "sales": 697.86,
+   "query": "toddler straw cup grosmimi",
+   "impressions": 33693,
+   "clicks": 340,
+   "ctr": 1.01,
+   "spend": 252.12,
+   "sales": 2785.39,
    "orders": 0,
-   "acos": 35.9,
+   "acos": 9.1,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "stainless steel straw cup toddler",
-   "impressions": 12988,
-   "clicks": 575,
-   "ctr": 4.43,
-   "spend": 236.62,
+   "impressions": 13370,
+   "clicks": 602,
+   "ctr": 4.5,
+   "spend": 247.12,
    "sales": 391.44,
    "orders": 0,
-   "acos": 60.4,
+   "acos": 63.1,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "grosmimi straw cup stage 1",
-   "impressions": 25705,
-   "clicks": 486,
-   "ctr": 1.89,
-   "spend": 235.03,
-   "sales": 1877.86,
+   "impressions": 25969,
+   "clicks": 500,
+   "ctr": 1.93,
+   "spend": 240.34,
+   "sales": 1948.26,
    "orders": 0,
-   "acos": 12.5,
+   "acos": 12.3,
+   "cvr": 0.0,
+   "brand": "Grosmimi"
+  },
+  {
+   "query": "sippy cup for 6+ month old",
+   "impressions": 32418,
+   "clicks": 279,
+   "ctr": 0.86,
+   "spend": 234.37,
+   "sales": 603.66,
+   "orders": 0,
+   "acos": 38.8,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
    "query": "grosmimi cup",
-   "impressions": 4058,
-   "clicks": 279,
-   "ctr": 6.88,
-   "spend": 217.51,
-   "sales": 2541.7,
+   "impressions": 4138,
+   "clicks": 288,
+   "ctr": 6.96,
+   "spend": 225.8,
+   "sales": 2546.9,
    "orders": 0,
-   "acos": 8.6,
+   "acos": 8.9,
    "cvr": 0.0,
    "brand": "Grosmimi"
   },
   {
-   "query": "training straw cups for babies",
-   "impressions": 18353,
-   "clicks": 145,
-   "ctr": 0.79,
-   "spend": 213.96,
-   "sales": 338.87,
+   "query": "grosmimi straw",
+   "impressions": 3315,
+   "clicks": 228,
+   "ctr": 6.88,
+   "spend": 216.62,
+   "sales": 1874.15,
    "orders": 0,
-   "acos": 63.1,
+   "acos": 11.6,
    "cvr": 0.0,
    "brand": "Grosmimi"
   }
@@ -2560,290 +2560,290 @@ const FIN_DATA = {
   "Grosmimi": [
    {
     "query": "grosmimi straw cup",
-    "impressions": 485843,
-    "clicks": 8171,
-    "ctr": 1.68,
-    "spend": 6944.6,
-    "sales": 56816.59,
+    "impressions": 489842,
+    "clicks": 8194,
+    "ctr": 1.67,
+    "spend": 7039.82,
+    "sales": 56765.29,
     "orders": 0,
-    "acos": 12.2,
+    "acos": 12.4,
     "cvr": 0.0
    },
    {
     "query": "grossini straw cup",
-    "impressions": 232521,
-    "clicks": 2606,
+    "impressions": 237760,
+    "clicks": 2663,
     "ctr": 1.12,
-    "spend": 2204.1,
-    "sales": 18135.11,
+    "spend": 2257.58,
+    "sales": 18254.8,
     "orders": 0,
-    "acos": 12.2,
+    "acos": 12.4,
     "cvr": 0.0
    },
    {
     "query": "sippy cup",
-    "impressions": 663334,
-    "clicks": 1653,
+    "impressions": 685464,
+    "clicks": 1693,
     "ctr": 0.25,
-    "spend": 1830.65,
-    "sales": 4261.05,
+    "spend": 1882.37,
+    "sales": 4289.75,
     "orders": 0,
-    "acos": 43.0,
+    "acos": 43.9,
     "cvr": 0.0
    },
    {
     "query": "baby straw cup",
-    "impressions": 320594,
-    "clicks": 1821,
-    "ctr": 0.57,
-    "spend": 1647.9,
-    "sales": 7467.72,
+    "impressions": 362128,
+    "clicks": 2006,
+    "ctr": 0.55,
+    "spend": 1835.42,
+    "sales": 8065.52,
     "orders": 0,
-    "acos": 22.1,
+    "acos": 22.8,
     "cvr": 0.0
    },
    {
     "query": "sippy cups",
-    "impressions": 558217,
-    "clicks": 1472,
+    "impressions": 573014,
+    "clicks": 1498,
     "ctr": 0.26,
-    "spend": 1555.94,
-    "sales": 3898.78,
+    "spend": 1585.69,
+    "sales": 4228.98,
     "orders": 0,
-    "acos": 39.9,
+    "acos": 37.5,
     "cvr": 0.0
    },
    {
     "query": "grosmimi straw cup stage 2",
-    "impressions": 99781,
-    "clicks": 2053,
-    "ctr": 2.06,
-    "spend": 1536.27,
-    "sales": 17525.94,
+    "impressions": 100690,
+    "clicks": 2047,
+    "ctr": 2.03,
+    "spend": 1547.57,
+    "sales": 17134.36,
     "orders": 0,
-    "acos": 8.8,
+    "acos": 9.0,
     "cvr": 0.0
    },
    {
     "query": "straw cups for toddlers 1-3",
-    "impressions": 325039,
-    "clicks": 1412,
+    "impressions": 322411,
+    "clicks": 1390,
     "ctr": 0.43,
-    "spend": 1337.79,
-    "sales": 4534.56,
+    "spend": 1321.15,
+    "sales": 4454.12,
     "orders": 0,
-    "acos": 29.5,
+    "acos": 29.7,
     "cvr": 0.0
    },
    {
     "query": "grosmimi",
-    "impressions": 146369,
-    "clicks": 1880,
-    "ctr": 1.28,
-    "spend": 1249.38,
-    "sales": 14121.03,
+    "impressions": 145566,
+    "clicks": 1886,
+    "ctr": 1.3,
+    "spend": 1262.41,
+    "sales": 14003.96,
     "orders": 0,
-    "acos": 8.8,
+    "acos": 9.0,
     "cvr": 0.0
    },
    {
     "query": "first straw cup",
-    "impressions": 101248,
-    "clicks": 1760,
-    "ctr": 1.74,
-    "spend": 1127.51,
-    "sales": 4063.65,
+    "impressions": 104932,
+    "clicks": 1805,
+    "ctr": 1.72,
+    "spend": 1169.11,
+    "sales": 4133.05,
     "orders": 0,
-    "acos": 27.7,
-    "cvr": 0.0
-   },
-   {
-    "query": "sippy cups for toddlers 1-3",
-    "impressions": 288852,
-    "clicks": 1288,
-    "ctr": 0.45,
-    "spend": 1065.59,
-    "sales": 4248.95,
-    "orders": 0,
-    "acos": 25.1,
+    "acos": 28.3,
     "cvr": 0.0
    },
    {
     "query": "nuk sippy cup",
-    "impressions": 409064,
-    "clicks": 1343,
+    "impressions": 410563,
+    "clicks": 1354,
     "ctr": 0.33,
-    "spend": 1022.29,
-    "sales": 3619.52,
+    "spend": 1033.69,
+    "sales": 3712.82,
     "orders": 0,
-    "acos": 28.2,
+    "acos": 27.8,
+    "cvr": 0.0
+   },
+   {
+    "query": "sippy cups for toddlers 1-3",
+    "impressions": 245380,
+    "clicks": 1135,
+    "ctr": 0.46,
+    "spend": 965.59,
+    "sales": 3373.43,
+    "orders": 0,
+    "acos": 28.6,
     "cvr": 0.0
    },
    {
     "query": "toddler straw cups",
-    "impressions": 386389,
-    "clicks": 963,
+    "impressions": 392159,
+    "clicks": 988,
     "ctr": 0.25,
-    "spend": 852.42,
-    "sales": 2415.44,
+    "spend": 873.62,
+    "sales": 2519.84,
     "orders": 0,
-    "acos": 35.3,
+    "acos": 34.7,
     "cvr": 0.0
    },
    {
     "query": "baby sippy cup",
-    "impressions": 167823,
-    "clicks": 979,
-    "ctr": 0.58,
-    "spend": 704.88,
-    "sales": 2275.33,
+    "impressions": 170631,
+    "clicks": 980,
+    "ctr": 0.57,
+    "spend": 714.66,
+    "sales": 2319.73,
     "orders": 0,
-    "acos": 31.0,
+    "acos": 30.8,
     "cvr": 0.0
    },
    {
     "query": "grosmimi stainless steel straw cup",
-    "impressions": 21862,
-    "clicks": 622,
-    "ctr": 2.85,
-    "spend": 655.16,
-    "sales": 5873.38,
+    "impressions": 22022,
+    "clicks": 635,
+    "ctr": 2.88,
+    "spend": 672.83,
+    "sales": 6052.68,
     "orders": 0,
-    "acos": 11.2,
-    "cvr": 0.0
-   },
-   {
-    "query": "nuk sippy cups",
-    "impressions": 103862,
-    "clicks": 1201,
-    "ctr": 1.16,
-    "spend": 517.09,
-    "sales": 1978.82,
-    "orders": 0,
-    "acos": 26.1,
+    "acos": 11.1,
     "cvr": 0.0
    },
    {
     "query": "toddler water bottle",
-    "impressions": 366400,
-    "clicks": 596,
+    "impressions": 386258,
+    "clicks": 608,
     "ctr": 0.16,
-    "spend": 513.04,
-    "sales": 1438.11,
+    "spend": 525.04,
+    "sales": 1484.91,
     "orders": 0,
-    "acos": 35.7,
+    "acos": 35.4,
+    "cvr": 0.0
+   },
+   {
+    "query": "nuk sippy cups",
+    "impressions": 104701,
+    "clicks": 1204,
+    "ctr": 1.15,
+    "spend": 519.98,
+    "sales": 1978.82,
+    "orders": 0,
+    "acos": 26.3,
     "cvr": 0.0
    },
    {
     "query": "straw cup",
-    "impressions": 73142,
-    "clicks": 564,
+    "impressions": 76583,
+    "clicks": 588,
     "ctr": 0.77,
-    "spend": 474.98,
-    "sales": 2139.88,
+    "spend": 494.77,
+    "sales": 2191.58,
     "orders": 0,
-    "acos": 22.2,
+    "acos": 22.6,
     "cvr": 0.0
    },
    {
     "query": "toddler straw cup",
-    "impressions": 122138,
-    "clicks": 502,
-    "ctr": 0.41,
-    "spend": 471.27,
-    "sales": 1635.75,
+    "impressions": 124735,
+    "clicks": 523,
+    "ctr": 0.42,
+    "spend": 488.88,
+    "sales": 1687.35,
     "orders": 0,
-    "acos": 28.8,
+    "acos": 29.0,
     "cvr": 0.0
    },
    {
     "query": "straw sippy cup",
-    "impressions": 133671,
-    "clicks": 423,
-    "ctr": 0.32,
-    "spend": 385.96,
-    "sales": 852.93,
+    "impressions": 131540,
+    "clicks": 412,
+    "ctr": 0.31,
+    "spend": 378.51,
+    "sales": 857.97,
     "orders": 0,
-    "acos": 45.3,
+    "acos": 44.1,
     "cvr": 0.0
    },
    {
     "query": "baby water bottle",
-    "impressions": 21827,
-    "clicks": 367,
-    "ctr": 1.68,
-    "spend": 301.84,
-    "sales": 1525.19,
+    "impressions": 21865,
+    "clicks": 378,
+    "ctr": 1.73,
+    "spend": 312.56,
+    "sales": 1620.69,
     "orders": 0,
-    "acos": 19.8,
+    "acos": 19.3,
     "cvr": 0.0
    }
   ],
   "Naeiae": [
    {
     "query": "rice crackers",
-    "impressions": 24398,
-    "clicks": 98,
-    "ctr": 0.4,
-    "spend": 109.32,
+    "impressions": 24189,
+    "clicks": 99,
+    "ctr": 0.41,
+    "spend": 112.32,
     "sales": 147.6,
     "orders": 0,
-    "acos": 74.1,
+    "acos": 76.1,
     "cvr": 0.0
    },
    {
     "query": "puffed rice",
-    "impressions": 7845,
-    "clicks": 52,
-    "ctr": 0.66,
-    "spend": 58.88,
-    "sales": 98.4,
-    "orders": 0,
-    "acos": 59.8,
-    "cvr": 0.0
-   },
-   {
-    "query": "low calorie snacks",
-    "impressions": 830,
-    "clicks": 62,
-    "ctr": 7.47,
-    "spend": 49.78,
-    "sales": 49.2,
-    "orders": 0,
-    "acos": 101.2,
-    "cvr": 0.0
-   },
-   {
-    "query": "baby snacks",
-    "impressions": 3270,
-    "clicks": 42,
-    "ctr": 1.28,
-    "spend": 45.42,
-    "sales": 71.34,
-    "orders": 0,
-    "acos": 63.7,
-    "cvr": 0.0
-   },
-   {
-    "query": "b0bycsqs4l",
-    "impressions": 3708,
-    "clicks": 30,
-    "ctr": 0.81,
-    "spend": 29.12,
+    "impressions": 7776,
+    "clicks": 53,
+    "ctr": 0.68,
+    "spend": 59.82,
     "sales": 0.0,
     "orders": 0,
     "acos": 0,
     "cvr": 0.0
    },
    {
-    "query": "rice cracker",
-    "impressions": 1656,
-    "clicks": 25,
-    "ctr": 1.51,
-    "spend": 28.53,
-    "sales": 123.0,
+    "query": "low calorie snacks",
+    "impressions": 785,
+    "clicks": 60,
+    "ctr": 7.64,
+    "spend": 48.18,
+    "sales": 24.6,
     "orders": 0,
-    "acos": 23.2,
+    "acos": 195.9,
+    "cvr": 0.0
+   },
+   {
+    "query": "baby snacks",
+    "impressions": 3325,
+    "clicks": 40,
+    "ctr": 1.2,
+    "spend": 43.05,
+    "sales": 71.34,
+    "orders": 0,
+    "acos": 60.3,
+    "cvr": 0.0
+   },
+   {
+    "query": "rice cracker",
+    "impressions": 1813,
+    "clicks": 26,
+    "ctr": 1.43,
+    "spend": 29.73,
+    "sales": 147.6,
+    "orders": 0,
+    "acos": 20.1,
+    "cvr": 0.0
+   },
+   {
+    "query": "b0bycsqs4l",
+    "impressions": 3494,
+    "clicks": 29,
+    "ctr": 0.83,
+    "spend": 28.0,
+    "sales": 0.0,
+    "orders": 0,
+    "acos": 0,
     "cvr": 0.0
    },
    {
@@ -2870,13 +2870,13 @@ const FIN_DATA = {
    },
    {
     "query": "떡뻥",
-    "impressions": 137,
-    "clicks": 26,
-    "ctr": 18.98,
-    "spend": 23.21,
+    "impressions": 128,
+    "clicks": 24,
+    "ctr": 18.75,
+    "spend": 21.89,
     "sales": 98.4,
     "orders": 0,
-    "acos": 23.6,
+    "acos": 22.2,
     "cvr": 0.0
    },
    {
@@ -2891,14 +2891,14 @@ const FIN_DATA = {
     "cvr": 0.0
    },
    {
-    "query": "japanese rice crackers",
-    "impressions": 2344,
-    "clicks": 17,
-    "ctr": 0.73,
-    "spend": 14.84,
-    "sales": 0.0,
+    "query": "pop rice snack",
+    "impressions": 696,
+    "clicks": 16,
+    "ctr": 2.3,
+    "spend": 16.37,
+    "sales": 24.6,
     "orders": 0,
-    "acos": 0,
+    "acos": 66.5,
     "cvr": 0.0
    },
    {
@@ -2913,11 +2913,11 @@ const FIN_DATA = {
     "cvr": 0.0
    },
    {
-    "query": "rice crisps",
-    "impressions": 816,
-    "clicks": 12,
-    "ctr": 1.47,
-    "spend": 13.61,
+    "query": "japanese rice crackers",
+    "impressions": 1917,
+    "clicks": 16,
+    "ctr": 0.83,
+    "spend": 13.96,
     "sales": 0.0,
     "orders": 0,
     "acos": 0,
@@ -2935,22 +2935,11 @@ const FIN_DATA = {
     "cvr": 0.0
    },
    {
-    "query": "pop rice snack",
-    "impressions": 562,
+    "query": "b0bzhvzswq",
+    "impressions": 777,
     "clicks": 12,
-    "ctr": 2.14,
-    "spend": 12.7,
-    "sales": 24.6,
-    "orders": 0,
-    "acos": 51.6,
-    "cvr": 0.0
-   },
-   {
-    "query": "crispy rice",
-    "impressions": 199,
-    "clicks": 12,
-    "ctr": 6.03,
-    "spend": 12.31,
+    "ctr": 1.54,
+    "spend": 13.33,
     "sales": 0.0,
     "orders": 0,
     "acos": 0,
@@ -2968,6 +2957,17 @@ const FIN_DATA = {
     "cvr": 0.0
    },
    {
+    "query": "baby feeding pillow",
+    "impressions": 173,
+    "clicks": 12,
+    "ctr": 6.94,
+    "spend": 11.92,
+    "sales": 54.9,
+    "orders": 0,
+    "acos": 21.7,
+    "cvr": 0.0
+   },
+   {
     "query": "travel nursing pillow",
     "impressions": 258,
     "clicks": 10,
@@ -2979,22 +2979,22 @@ const FIN_DATA = {
     "cvr": 0.0
    },
    {
-    "query": "b0bzhvzswq",
-    "impressions": 721,
+    "query": "crispy rice",
+    "impressions": 213,
     "clicks": 11,
-    "ctr": 1.53,
-    "spend": 11.65,
+    "ctr": 5.16,
+    "spend": 11.44,
     "sales": 0.0,
     "orders": 0,
     "acos": 0,
     "cvr": 0.0
    },
    {
-    "query": "b0g1hql8zc",
-    "impressions": 623,
-    "clicks": 12,
-    "ctr": 1.93,
-    "spend": 11.1,
+    "query": "rice crisps",
+    "impressions": 789,
+    "clicks": 10,
+    "ctr": 1.27,
+    "spend": 11.23,
     "sales": 0.0,
     "orders": 0,
     "acos": 0,
@@ -3010,36 +3010,14 @@ const FIN_DATA = {
      "Grosmimi": {
       "top": [
        {
-        "keyword": "grosmimi cap replacement",
+        "keyword": "grosmimi straw stage 2 replacement",
         "spend": 0.06,
-        "sales": 35.73,
-        "clicks": 1,
-        "impressions": 13,
-        "purchases": 2,
-        "roas": 595.5,
-        "cpc": 0.06,
-        "ctr": 7.69
-       },
-       {
-        "keyword": "grosmimi 12 month + peach flower",
-        "spend": 0.06,
-        "sales": 28.7,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 1,
-        "roas": 478.33,
-        "cpc": 0.06,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "grosmimi straw cup stage 2 air balloon",
-        "spend": 0.33,
-        "sales": 72.0,
+        "sales": 15.5,
         "clicks": 1,
         "impressions": 1,
-        "purchases": 2,
-        "roas": 218.18,
-        "cpc": 0.33,
+        "purchases": 1,
+        "roas": 258.33,
+        "cpc": 0.06,
         "ctr": 100.0
        },
        {
@@ -3076,6 +3054,17 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
+        "keyword": "gosimi replacement straw",
+        "spend": 0.1,
+        "sales": 15.5,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 155.0,
+        "cpc": 0.1,
+        "ctr": 100.0
+       },
+       {
         "keyword": "straw cups for toddlers 1",
         "spend": 1.0,
         "sales": 127.2,
@@ -3098,28 +3087,6 @@ const FIN_DATA = {
         "ctr": 11.11
        },
        {
-        "keyword": "oxo tot straw cup",
-        "spend": 0.76,
-        "sales": 87.17,
-        "clicks": 1,
-        "impressions": 46,
-        "purchases": 3,
-        "roas": 114.7,
-        "cpc": 0.76,
-        "ctr": 2.17
-       },
-       {
-        "keyword": "water bottle grosmimi",
-        "spend": 0.45,
-        "sales": 46.42,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 2,
-        "roas": 103.16,
-        "cpc": 0.45,
-        "ctr": 25.0
-       },
-       {
         "keyword": "ppsu sippy bottle toddler",
         "spend": 0.5,
         "sales": 47.6,
@@ -3129,6 +3096,17 @@ const FIN_DATA = {
         "roas": 95.2,
         "cpc": 0.5,
         "ctr": 20.0
+       },
+       {
+        "keyword": "grosmimi cap and ring",
+        "spend": 0.28,
+        "sales": 25.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 92.5,
+        "cpc": 0.28,
+        "ctr": 50.0
        },
        {
         "keyword": "grosmimi straw cup boy",
@@ -3142,17 +3120,6 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
-        "keyword": "dr.browns sippy cup",
-        "spend": 0.51,
-        "sales": 44.04,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 2,
-        "roas": 86.35,
-        "cpc": 0.51,
-        "ctr": 100.0
-       },
-       {
         "keyword": "b07qypwtyw",
         "spend": 0.55,
         "sales": 46.8,
@@ -3162,17 +3129,6 @@ const FIN_DATA = {
         "roas": 85.09,
         "cpc": 0.55,
         "ctr": 20.0
-       },
-       {
-        "keyword": "6 month old stocking stuffers",
-        "spend": 0.5,
-        "sales": 39.61,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 2,
-        "roas": 79.22,
-        "cpc": 0.5,
-        "ctr": 25.0
        },
        {
         "keyword": "grosmimi ppsu 6oz flip top stage 1",
@@ -3208,17 +3164,6 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "water cup toddler",
-        "spend": 0.86,
-        "sales": 66.06,
-        "clicks": 1,
-        "impressions": 20,
-        "purchases": 2,
-        "roas": 76.81,
-        "cpc": 0.86,
-        "ctr": 5.0
-       },
-       {
         "keyword": "pura bottle",
         "spend": 0.39,
         "sales": 28.7,
@@ -3230,15 +3175,26 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "purex 2 cup",
-        "spend": 0.55,
-        "sales": 39.78,
+        "keyword": "ppsu sippy cup",
+        "spend": 1.26,
+        "sales": 90.7,
+        "clicks": 2,
+        "impressions": 55,
+        "purchases": 2,
+        "roas": 71.98,
+        "cpc": 0.63,
+        "ctr": 3.64
+       },
+       {
+        "keyword": "straw grosmimi big bottle",
+        "spend": 0.54,
+        "sales": 38.49,
         "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 72.33,
-        "cpc": 0.55,
-        "ctr": 50.0
+        "impressions": 3,
+        "purchases": 2,
+        "roas": 71.28,
+        "cpc": 0.54,
+        "ctr": 33.33
        },
        {
         "keyword": "water bottle baby ppsu",
@@ -3252,48 +3208,15 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "grosmimi 不鏽鋼",
-        "spend": 1.1,
-        "sales": 72.84,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 2,
-        "roas": 66.22,
-        "cpc": 1.1,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "grossini straw cup stainless steel",
-        "spend": 2.77,
-        "sales": 181.94,
-        "clicks": 3,
-        "impressions": 21,
-        "purchases": 4,
-        "roas": 65.68,
-        "cpc": 0.92,
-        "ctr": 14.29
-       },
-       {
-        "keyword": "num num straw cup",
+        "keyword": "water cup with straw for kids",
         "spend": 0.86,
-        "sales": 55.97,
+        "sales": 56.54,
         "clicks": 1,
-        "impressions": 5,
+        "impressions": 2,
         "purchases": 2,
-        "roas": 65.08,
+        "roas": 65.74,
         "cpc": 0.86,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "grosmimi state 2",
-        "spend": 0.34,
-        "sales": 22.02,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 64.76,
-        "cpc": 0.34,
-        "ctr": 100.0
+        "ctr": 50.0
        },
        {
         "keyword": "bottle milk",
@@ -3318,15 +3241,15 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
-        "keyword": "water cup for 1+ year old",
-        "spend": 0.86,
-        "sales": 54.6,
+        "keyword": "squeeze sippy cup handles",
+        "spend": 0.72,
+        "sales": 45.6,
         "clicks": 1,
-        "impressions": 4,
-        "purchases": 2,
-        "roas": 63.49,
-        "cpc": 0.86,
-        "ctr": 25.0
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 63.33,
+        "cpc": 0.72,
+        "ctr": 100.0
        },
        {
         "keyword": "gumion baby straw bottle",
@@ -3340,48 +3263,15 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
-        "keyword": "toddler dinosaur sippy cup",
-        "spend": 0.39,
-        "sales": 24.4,
+        "keyword": "b0842dmz3h",
+        "spend": 0.46,
+        "sales": 28.7,
         "clicks": 1,
-        "impressions": 5,
+        "impressions": 9,
         "purchases": 1,
-        "roas": 62.56,
-        "cpc": 0.39,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "comotomo bottles",
-        "spend": 0.39,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 62.56,
-        "cpc": 0.39,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "b0gc1ltczb",
-        "spend": 0.39,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 6,
-        "purchases": 1,
-        "roas": 62.56,
-        "cpc": 0.39,
-        "ctr": 16.67
-       },
-       {
-        "keyword": "b0dqqt5ny8",
-        "spend": 0.39,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 12,
-        "purchases": 1,
-        "roas": 62.56,
-        "cpc": 0.39,
-        "ctr": 8.33
+        "roas": 62.39,
+        "cpc": 0.46,
+        "ctr": 11.11
        },
        {
         "keyword": "toddler bottle straw",
@@ -3417,17 +3307,6 @@ const FIN_DATA = {
         "ctr": 25.0
        },
        {
-        "keyword": "grosmimi spill proof no spill magic sippy cup",
-        "spend": 0.66,
-        "sales": 38.2,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 2,
-        "roas": 57.88,
-        "cpc": 0.66,
-        "ctr": 50.0
-       },
-       {
         "keyword": "grosmimi ppsu straw cup stage 2, 12m+ bite-ready, 6oz (dinosaur)",
         "spend": 0.45,
         "sales": 25.9,
@@ -3450,17 +3329,6 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "grosmimi straw replacement stage 2",
-        "spend": 0.54,
-        "sales": 31.0,
-        "clicks": 1,
-        "impressions": 13,
-        "purchases": 2,
-        "roas": 57.41,
-        "cpc": 0.54,
-        "ctr": 7.69
-       },
-       {
         "keyword": "toddler sip cups milk",
         "spend": 0.5,
         "sales": 28.7,
@@ -3470,6 +3338,17 @@ const FIN_DATA = {
         "roas": 57.4,
         "cpc": 0.5,
         "ctr": 33.33
+       },
+       {
+        "keyword": "grosmimi straw cup stage 2 stainless steel",
+        "spend": 4.31,
+        "sales": 246.9,
+        "clicks": 4,
+        "impressions": 22,
+        "purchases": 6,
+        "roas": 57.29,
+        "cpc": 1.08,
+        "ctr": 18.18
        },
        {
         "keyword": "leak proof first sippy cup girl baby",
@@ -3491,28 +3370,6 @@ const FIN_DATA = {
         "purchases": 2,
         "roas": 56.0,
         "cpc": 0.85,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "tetas para bebe 1 año",
-        "spend": 0.44,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 55.45,
-        "cpc": 0.44,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "spill proof baby bottle",
-        "spend": 0.46,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 53.04,
-        "cpc": 0.46,
         "ctr": 100.0
        },
        {
@@ -3538,6 +3395,17 @@ const FIN_DATA = {
         "ctr": 10.0
        },
        {
+        "keyword": "microwave straw cup for milk",
+        "spend": 1.03,
+        "sales": 53.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 2,
+        "roas": 52.04,
+        "cpc": 1.03,
+        "ctr": 16.67
+       },
+       {
         "keyword": "grosmimi sippy cups",
         "spend": 1.86,
         "sales": 96.4,
@@ -3560,6 +3428,17 @@ const FIN_DATA = {
         "ctr": 16.67
        },
        {
+        "keyword": "baby feeding milk bottle",
+        "spend": 0.93,
+        "sales": 47.6,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 2,
+        "roas": 51.18,
+        "cpc": 0.93,
+        "ctr": 25.0
+       },
+       {
         "keyword": "first sippy cup",
         "spend": 0.93,
         "sales": 47.6,
@@ -3571,15 +3450,15 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
-        "keyword": "baby feeding milk bottle",
-        "spend": 0.93,
-        "sales": 47.6,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 2,
-        "roas": 51.18,
-        "cpc": 0.93,
-        "ctr": 25.0
+        "keyword": "grossini spout cup",
+        "spend": 0.99,
+        "sales": 49.8,
+        "clicks": 2,
+        "impressions": 3,
+        "purchases": 1,
+        "roas": 50.3,
+        "cpc": 0.49,
+        "ctr": 66.67
        },
        {
         "keyword": "straw sippy cup with measurements for milk",
@@ -3602,17 +3481,6 @@ const FIN_DATA = {
         "roas": 50.11,
         "cpc": 0.91,
         "ctr": 33.33
-       },
-       {
-        "keyword": "grosmimi straw cup replacement parts",
-        "spend": 1.55,
-        "sales": 76.6,
-        "clicks": 3,
-        "impressions": 4,
-        "purchases": 3,
-        "roas": 49.42,
-        "cpc": 0.52,
-        "ctr": 75.0
        },
        {
         "keyword": "toddler milk bottle grosmimi",
@@ -3648,28 +3516,6 @@ const FIN_DATA = {
         "ctr": 25.0
        },
        {
-        "keyword": "baby sip bottle",
-        "spend": 0.51,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 47.84,
-        "cpc": 0.51,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "baby girls 12 months sippy cups",
-        "spend": 0.51,
-        "sales": 24.4,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 47.84,
-        "cpc": 0.51,
-        "ctr": 50.0
-       },
-       {
         "keyword": "cups for 2 year old",
         "spend": 1.02,
         "sales": 48.79,
@@ -3681,17 +3527,6 @@ const FIN_DATA = {
         "ctr": 6.67
        },
        {
-        "keyword": "grosmimi stage 1 sippy cup",
-        "spend": 0.85,
-        "sales": 40.54,
-        "clicks": 1,
-        "impressions": 5,
-        "purchases": 2,
-        "roas": 47.69,
-        "cpc": 0.85,
-        "ctr": 20.0
-       },
-       {
         "keyword": "grosmimi ppsu baby straw cup stage 2 cherry",
         "spend": 1.03,
         "sales": 48.7,
@@ -3700,28 +3535,6 @@ const FIN_DATA = {
         "purchases": 2,
         "roas": 47.28,
         "cpc": 1.03,
-        "ctr": 16.67
-       },
-       {
-        "keyword": "ppsu sippy cup",
-        "spend": 1.92,
-        "sales": 90.7,
-        "clicks": 3,
-        "impressions": 97,
-        "purchases": 2,
-        "roas": 47.24,
-        "cpc": 0.64,
-        "ctr": 3.09
-       },
-       {
-        "keyword": "grosmimi ppsu straw cup stage 1, 6m+, baby transition cup",
-        "spend": 0.45,
-        "sales": 21.16,
-        "clicks": 1,
-        "impressions": 6,
-        "purchases": 1,
-        "roas": 47.02,
-        "cpc": 0.45,
         "ctr": 16.67
        },
        {
@@ -3736,36 +3549,14 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "grosmimi 12 month",
-        "spend": 0.62,
-        "sales": 28.7,
-        "clicks": 2,
-        "impressions": 11,
-        "purchases": 1,
-        "roas": 46.29,
-        "cpc": 0.31,
-        "ctr": 18.18
-       },
-       {
-        "keyword": "moyumm straw",
-        "spend": 0.86,
-        "sales": 39.78,
-        "clicks": 1,
-        "impressions": 5,
-        "purchases": 1,
-        "roas": 46.26,
-        "cpc": 0.86,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "b082sspn4x",
-        "spend": 0.44,
-        "sales": 20.23,
+        "keyword": "릿첼",
+        "spend": 0.5,
+        "sales": 22.8,
         "clicks": 1,
         "impressions": 1,
         "purchases": 1,
-        "roas": 45.98,
-        "cpc": 0.44,
+        "roas": 45.6,
+        "cpc": 0.5,
         "ctr": 100.0
        },
        {
@@ -3780,26 +3571,15 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
-        "keyword": "릿첼",
-        "spend": 0.5,
-        "sales": 22.8,
+        "keyword": "straw cups for toddlers 1-3 stage 2",
+        "spend": 0.86,
+        "sales": 38.9,
         "clicks": 1,
-        "impressions": 1,
+        "impressions": 8,
         "purchases": 1,
-        "roas": 45.6,
-        "cpc": 0.5,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "nuk transition sippy cup",
-        "spend": 1.03,
-        "sales": 46.8,
-        "clicks": 1,
-        "impressions": 13,
-        "purchases": 1,
-        "roas": 45.44,
-        "cpc": 1.03,
-        "ctr": 7.69
+        "roas": 45.23,
+        "cpc": 0.86,
+        "ctr": 12.5
        },
        {
         "keyword": "non spill stainless steel toddler sippy cup",
@@ -3808,6 +3588,17 @@ const FIN_DATA = {
         "clicks": 2,
         "impressions": 6,
         "purchases": 2,
+        "roas": 45.0,
+        "cpc": 1.04,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "grossini straw cup stainless steel",
+        "spend": 2.08,
+        "sales": 93.6,
+        "clicks": 2,
+        "impressions": 6,
+        "purchases": 1,
         "roas": 45.0,
         "cpc": 1.04,
         "ctr": 33.33
@@ -3857,28 +3648,6 @@ const FIN_DATA = {
         "ctr": 16.67
        },
        {
-        "keyword": "gross mimi straw cup lid",
-        "spend": 0.93,
-        "sales": 39.78,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 1,
-        "roas": 42.77,
-        "cpc": 0.93,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "b0h8fbk72m",
-        "spend": 1.1,
-        "sales": 46.8,
-        "clicks": 1,
-        "impressions": 6,
-        "purchases": 1,
-        "roas": 42.55,
-        "cpc": 1.1,
-        "ctr": 16.67
-       },
-       {
         "keyword": "ozenna sippy cup",
         "spend": 1.1,
         "sales": 46.8,
@@ -3910,17 +3679,6 @@ const FIN_DATA = {
         "roas": 42.46,
         "cpc": 0.61,
         "ctr": 9.09
-       },
-       {
-        "keyword": "toddler water bottle stainless steel straw",
-        "spend": 0.81,
-        "sales": 33.06,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 1,
-        "roas": 40.81,
-        "cpc": 0.81,
-        "ctr": 33.33
        },
        {
         "keyword": "hard straw cup 1 year +",
@@ -3989,6 +3747,17 @@ const FIN_DATA = {
         "ctr": 7.69
        },
        {
+        "keyword": "gros mimi",
+        "spend": 0.6,
+        "sales": 22.8,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 38.0,
+        "cpc": 0.6,
+        "ctr": 16.67
+       },
+       {
         "keyword": "water bottle 2 year old boy",
         "spend": 0.68,
         "sales": 25.8,
@@ -4044,25 +3813,14 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "water bottle baby",
-        "spend": 0.62,
-        "sales": 22.8,
-        "clicks": 1,
-        "impressions": 16,
-        "purchases": 1,
-        "roas": 36.77,
-        "cpc": 0.62,
-        "ctr": 6.25
-       },
-       {
-        "keyword": "thermos kids water bottle",
-        "spend": 1.1,
-        "sales": 39.78,
+        "keyword": "grosmimi ppsu straw cup stage 1, 6m+, baby transi",
+        "spend": 0.66,
+        "sales": 23.8,
         "clicks": 1,
         "impressions": 3,
         "purchases": 1,
-        "roas": 36.16,
-        "cpc": 1.1,
+        "roas": 36.06,
+        "cpc": 0.66,
         "ctr": 33.33
        },
        {
@@ -4077,25 +3835,47 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "grosmimi ppsu straw cup stage 1, 6m+, baby transi",
-        "spend": 0.66,
-        "sales": 23.8,
+        "keyword": "grosmimi sippy cup replacement",
+        "spend": 1.07,
+        "sales": 38.49,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 2,
+        "roas": 35.97,
+        "cpc": 1.07,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "dr.brown sippy cup",
+        "spend": 0.72,
+        "sales": 25.8,
         "clicks": 1,
         "impressions": 3,
         "purchases": 1,
-        "roas": 36.06,
-        "cpc": 0.66,
+        "roas": 35.83,
+        "cpc": 0.72,
         "ctr": 33.33
        },
        {
-        "keyword": "nuk easy bottle",
-        "spend": 0.69,
-        "sales": 24.4,
+        "keyword": "straw sippy cup for 1+ year old",
+        "spend": 2.13,
+        "sales": 75.5,
+        "clicks": 2,
+        "impressions": 140,
+        "purchases": 2,
+        "roas": 35.45,
+        "cpc": 1.06,
+        "ctr": 1.43
+       },
+       {
+        "keyword": "insulated bottle for toddler",
+        "spend": 1.1,
+        "sales": 38.9,
         "clicks": 1,
         "impressions": 1,
         "purchases": 1,
         "roas": 35.36,
-        "cpc": 0.69,
+        "cpc": 1.1,
         "ctr": 100.0
        },
        {
@@ -4103,79 +3883,860 @@ const FIN_DATA = {
         "spend": 1.1,
         "sales": 38.9,
         "clicks": 1,
-        "impressions": 2,
+        "impressions": 7,
         "purchases": 1,
         "roas": 35.36,
         "cpc": 1.1,
+        "ctr": 14.29
+       },
+       {
+        "keyword": "360 cup",
+        "spend": 0.74,
+        "sales": 25.9,
+        "clicks": 1,
+        "impressions": 101,
+        "purchases": 1,
+        "roas": 35.0,
+        "cpc": 0.74,
+        "ctr": 0.99
+       },
+       {
+        "keyword": "water bottle kid",
+        "spend": 1.0,
+        "sales": 34.8,
+        "clicks": 2,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 34.8,
+        "cpc": 0.5,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "grosmimi stainless steel straw cup with flip top - 10 oz",
+        "spend": 1.35,
+        "sales": 46.8,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 1,
+        "roas": 34.67,
+        "cpc": 1.35,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "grosmimi ppsu straw cup stage 1, 6m+, baby transition cup, 6oz (peach) babies & toddlers | bottle-to-straw transition | spill-proof | 360° handles | silicone straw | bpa-free sippy cup | 300ml",
+        "spend": 0.66,
+        "sales": 22.8,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 34.55,
+        "cpc": 0.66,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "grosmimi ppsu straw cup 6 oz",
+        "spend": 0.66,
+        "sales": 22.8,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 34.55,
+        "cpc": 0.66,
         "ctr": 50.0
+       },
+       {
+        "keyword": "grosmimi transition cup",
+        "spend": 0.66,
+        "sales": 22.8,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 34.55,
+        "cpc": 0.66,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "grosmimi short straw replacement",
+        "spend": 0.45,
+        "sales": 15.5,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 34.44,
+        "cpc": 0.45,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "weight straw bottle baby",
+        "spend": 0.75,
+        "sales": 25.8,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 34.4,
+        "cpc": 0.75,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "clear sippy cup no spill",
+        "spend": 0.75,
+        "sales": 25.8,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 34.4,
+        "cpc": 0.75,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "cups for babies",
+        "spend": 0.85,
+        "sales": 28.7,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 1,
+        "roas": 33.76,
+        "cpc": 0.85,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "12 month cups spill proof",
+        "spend": 0.86,
+        "sales": 28.7,
+        "clicks": 1,
+        "impressions": 9,
+        "purchases": 1,
+        "roas": 33.37,
+        "cpc": 0.86,
+        "ctr": 11.11
+       },
+       {
+        "keyword": "straw cups for 12-18 months",
+        "spend": 0.86,
+        "sales": 28.7,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 1,
+        "roas": 33.37,
+        "cpc": 0.86,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "copa de agua para bebe",
+        "spend": 0.86,
+        "sales": 28.7,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 33.37,
+        "cpc": 0.86,
+        "ctr": 16.67
+       },
+       {
+        "keyword": "bottle toddler",
+        "spend": 0.75,
+        "sales": 24.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 33.2,
+        "cpc": 0.75,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "gorgmi cups toddler",
+        "spend": 0.75,
+        "sales": 24.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 33.2,
+        "cpc": 0.75,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "free flowing straw cup with handles",
+        "spend": 0.79,
+        "sales": 25.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 32.78,
+        "cpc": 0.79,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "gossimini straw cup stage 2",
+        "spend": 0.76,
+        "sales": 24.9,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 1,
+        "roas": 32.76,
+        "cpc": 0.76,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "baby sippy cup 12m+",
+        "spend": 0.79,
+        "sales": 25.8,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 1,
+        "roas": 32.66,
+        "cpc": 0.79,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "straw cup toddler stainless steel",
+        "spend": 1.45,
+        "sales": 46.8,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 1,
+        "roas": 32.28,
+        "cpc": 1.45,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "grownsy water bottle",
+        "spend": 0.9,
+        "sales": 28.7,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 1,
+        "roas": 31.89,
+        "cpc": 0.9,
+        "ctr": 20.0
        }
       ],
       "worst": [
        {
-        "keyword": "weighted straw cup baby",
-        "spend": 15.79,
+        "keyword": "weighted straw sippy cup",
+        "spend": 7.74,
         "sales": 0.0,
-        "clicks": 18,
-        "impressions": 1673,
+        "clicks": 9,
+        "impressions": 4363,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.88,
-        "ctr": 1.08
+        "cpc": 0.86,
+        "ctr": 0.21
        },
        {
-        "keyword": "water bottle 1 year old",
-        "spend": 5.24,
+        "keyword": "weighted straw cup",
+        "spend": 36.89,
+        "sales": 0.0,
+        "clicks": 40,
+        "impressions": 17472,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 0.23
+       },
+       {
+        "keyword": "water cup baby",
+        "spend": 5.25,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 16,
+        "impressions": 38,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.05,
-        "ctr": 31.25
+        "ctr": 13.16
        },
        {
-        "keyword": "toddler straw cup spill proof",
-        "spend": 8.47,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 1836,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 0.54
-       },
-       {
-        "keyword": "toddler sippy cups",
-        "spend": 27.84,
-        "sales": 0.0,
-        "clicks": 31,
-        "impressions": 9508,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 0.33
-       },
-       {
-        "keyword": "straw training cups for babies",
-        "spend": 5.92,
+        "keyword": "transitional sippy cup",
+        "spend": 5.93,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 218,
+        "impressions": 61,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.99,
-        "ctr": 2.75
+        "ctr": 9.84
        },
        {
-        "keyword": "straw cups for toddlers",
-        "spend": 13.76,
+        "keyword": "transition sippy cup for 1 year old",
+        "spend": 5.07,
         "sales": 0.0,
-        "clicks": 13,
-        "impressions": 1110,
+        "clicks": 5,
+        "impressions": 37,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 13.51
+       },
+       {
+        "keyword": "transition sippy cup",
+        "spend": 17.0,
+        "sales": 0.0,
+        "clicks": 20,
+        "impressions": 1315,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 1.52
+       },
+       {
+        "keyword": "trainer cup for 1 year old baby",
+        "spend": 6.88,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 149,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.98,
+        "ctr": 4.7
+       },
+       {
+        "keyword": "toddler straw cup spill proof",
+        "spend": 7.44,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 1011,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.83,
+        "ctr": 0.89
+       },
+       {
+        "keyword": "toddler bottles for 2 year old",
+        "spend": 5.28,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 63,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.06,
-        "ctr": 1.17
+        "ctr": 7.94
+       },
+       {
+        "keyword": "straw cup for 6 month old",
+        "spend": 11.9,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 983,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 1.32
+       },
+       {
+        "keyword": "straw baby cup",
+        "spend": 10.06,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 134,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 6.72
+       },
+       {
+        "keyword": "stainless steel weighted straw cup",
+        "spend": 5.37,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 56,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.07,
+        "ctr": 8.93
+       },
+       {
+        "keyword": "sippy cup for 1+ year old",
+        "spend": 7.62,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 378,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 2.38
+       },
+       {
+        "keyword": "sippy cup for 1 year old",
+        "spend": 18.48,
+        "sales": 0.0,
+        "clicks": 20,
+        "impressions": 1196,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 1.67
+       },
+       {
+        "keyword": "munchkin sippy cup",
+        "spend": 15.26,
+        "sales": 0.0,
+        "clicks": 16,
+        "impressions": 1566,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 1.02
+       },
+       {
+        "keyword": "munchkin cup",
+        "spend": 6.46,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 697,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 1.0
+       },
+       {
+        "keyword": "milk sippy cup for toddlers 1-3",
+        "spend": 14.21,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 319,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 4.39
+       },
+       {
+        "keyword": "hegen straw cup",
+        "spend": 8.59,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 330,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 2.73
+       },
+       {
+        "keyword": "grosmimi insulated straw cup",
+        "spend": 6.05,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 66,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.86,
+        "ctr": 10.61
+       },
+       {
+        "keyword": "glass straw cup baby",
+        "spend": 15.59,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 1999,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.3,
+        "ctr": 0.6
+       },
+       {
+        "keyword": "evorie straw cup",
+        "spend": 9.03,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 1447,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.82,
+        "ctr": 0.76
+       },
+       {
+        "keyword": "cups for toddlers 1-3",
+        "spend": 7.0,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 433,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.88,
+        "ctr": 1.85
+       },
+       {
+        "keyword": "bottles for babies from 12 to 24 months",
+        "spend": 13.95,
+        "sales": 0.0,
+        "clicks": 18,
+        "impressions": 215,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.78,
+        "ctr": 8.37
+       },
+       {
+        "keyword": "beaba stainless steel straw sippy cup",
+        "spend": 5.71,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 70,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 7.14
+       },
+       {
+        "keyword": "baby sippy cup with straw",
+        "spend": 7.1,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 4420,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 0.18
+       },
+       {
+        "keyword": "baby cups 6-12 months",
+        "spend": 11.05,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 172,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 6.4
+       },
+       {
+        "keyword": "baby cups",
+        "spend": 8.49,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 357,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 2.8
+       },
+       {
+        "keyword": "b0fkfn91x9",
+        "spend": 12.96,
+        "sales": 0.0,
+        "clicks": 54,
+        "impressions": 234,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.24,
+        "ctr": 23.08
+       },
+       {
+        "keyword": "b0cngy8xgd",
+        "spend": 8.62,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 182,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.08,
+        "ctr": 4.4
+       },
+       {
+        "keyword": "1 year old straw cup",
+        "spend": 11.68,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 141,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 8.51
+       },
+       {
+        "keyword": "weighted straw cup baby",
+        "spend": 12.59,
+        "sales": 0.0,
+        "clicks": 15,
+        "impressions": 1328,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 1.13
+       },
+       {
+        "keyword": "water cup for baby",
+        "spend": 9.3,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 71,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.16,
+        "ctr": 11.27
+       },
+       {
+        "keyword": "tommee tippee sippy cup",
+        "spend": 6.87,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 310,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.98,
+        "ctr": 2.26
+       },
+       {
+        "keyword": "toddler water bottle stainless steel",
+        "spend": 6.61,
+        "sales": 0.0,
+        "clicks": 24,
+        "impressions": 143,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.28,
+        "ctr": 16.78
+       },
+       {
+        "keyword": "toddler sippy cups 2+ year old",
+        "spend": 5.36,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 317,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 1.89
+       },
+       {
+        "keyword": "toddler sippy cups",
+        "spend": 24.0,
+        "sales": 0.0,
+        "clicks": 27,
+        "impressions": 8565,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 0.32
+       },
+       {
+        "keyword": "straw cups for toddlers",
+        "spend": 11.11,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 802,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 1.37
+       },
+       {
+        "keyword": "straw bottle for toddlers 1-3",
+        "spend": 11.98,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 168,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.09,
+        "ctr": 6.55
+       },
+       {
+        "keyword": "stainless steel straw cup toddler",
+        "spend": 61.89,
+        "sales": 0.0,
+        "clicks": 197,
+        "impressions": 2582,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.31,
+        "ctr": 7.63
+       },
+       {
+        "keyword": "stainless steel straw cup baby",
+        "spend": 5.5,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 207,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 3.38
+       },
+       {
+        "keyword": "spill proof sippy cups for toddlers",
+        "spend": 15.06,
+        "sales": 0.0,
+        "clicks": 15,
+        "impressions": 430,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 3.49
+       },
+       {
+        "keyword": "sippy cup for 6+ month old",
+        "spend": 22.81,
+        "sales": 0.0,
+        "clicks": 29,
+        "impressions": 676,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 4.29
+       },
+       {
+        "keyword": "pigeon straw cup",
+        "spend": 7.76,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 670,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.78,
+        "ctr": 1.49
+       },
+       {
+        "keyword": "oxo tot cup",
+        "spend": 12.49,
+        "sales": 0.0,
+        "clicks": 33,
+        "impressions": 450,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.38,
+        "ctr": 7.33
+       },
+       {
+        "keyword": "owala kids water bottle",
+        "spend": 10.15,
+        "sales": 0.0,
+        "clicks": 38,
+        "impressions": 735,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.27,
+        "ctr": 5.17
+       },
+       {
+        "keyword": "owala kids tumbler",
+        "spend": 22.92,
+        "sales": 0.0,
+        "clicks": 62,
+        "impressions": 2119,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.37,
+        "ctr": 2.93
+       },
+       {
+        "keyword": "nuk bottles",
+        "spend": 5.05,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 531,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.51,
+        "ctr": 1.88
+       },
+       {
+        "keyword": "grow mimi cup",
+        "spend": 18.47,
+        "sales": 0.0,
+        "clicks": 23,
+        "impressions": 181,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.8,
+        "ctr": 12.71
+       },
+       {
+        "keyword": "gossimini straw cup",
+        "spend": 5.5,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 35,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.69,
+        "ctr": 22.86
+       },
+       {
+        "keyword": "glass bear cup with straw",
+        "spend": 7.19,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 15199,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.8,
+        "ctr": 0.06
+       },
+       {
+        "keyword": "dr isla sippy cup",
+        "spend": 8.94,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 293,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 3.41
+       },
+       {
+        "keyword": "bottles for toddlers 1-3",
+        "spend": 12.46,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 316,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 4.43
+       },
+       {
+        "keyword": "bottle for toddlers 1-3",
+        "spend": 5.61,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 193,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.93,
+        "ctr": 3.11
+       },
+       {
+        "keyword": "baby cup with straw",
+        "spend": 13.06,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 967,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 1.34
+       },
+       {
+        "keyword": "1 year old water bottle",
+        "spend": 6.2,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 28,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "1 year old cup",
+        "spend": 6.09,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 82,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 7.32
+       },
+       {
+        "keyword": "straw training cups for babies",
+        "spend": 7.08,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 230,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 3.04
        },
        {
         "keyword": "straw cup for toddlers",
@@ -4189,158 +4750,59 @@ const FIN_DATA = {
         "ctr": 1.34
        },
        {
-        "keyword": "straw cup for 6 month old",
-        "spend": 13.74,
+        "keyword": "straw bottle for milk",
+        "spend": 5.7,
         "sales": 0.0,
-        "clicks": 13,
-        "impressions": 688,
+        "clicks": 6,
+        "impressions": 51,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 1.89
+        "cpc": 0.95,
+        "ctr": 11.76
        },
        {
-        "keyword": "straw baby cup",
-        "spend": 7.66,
+        "keyword": "non toxic sippy cup",
+        "spend": 5.37,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 99,
+        "clicks": 4,
+        "impressions": 16,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 7.07
-       },
-       {
-        "keyword": "spill proof sippy cups for toddlers",
-        "spend": 14.09,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 403,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 3.47
-       },
-       {
-        "keyword": "sippy cup for 1+ year old",
-        "spend": 9.12,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 408,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 2.45
-       },
-       {
-        "keyword": "sippy cup for 1 year old",
-        "spend": 20.73,
-        "sales": 0.0,
-        "clicks": 23,
-        "impressions": 1330,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 1.73
-       },
-       {
-        "keyword": "pigeon straw cup",
-        "spend": 8.76,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 768,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.73,
-        "ctr": 1.56
-       },
-       {
-        "keyword": "oxo tot cup",
-        "spend": 13.37,
-        "sales": 0.0,
-        "clicks": 34,
-        "impressions": 406,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.39,
-        "ctr": 8.37
-       },
-       {
-        "keyword": "owala kids water bottle",
-        "spend": 12.35,
-        "sales": 0.0,
-        "clicks": 40,
-        "impressions": 680,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.31,
-        "ctr": 5.88
+        "cpc": 1.34,
+        "ctr": 25.0
        },
        {
         "keyword": "munchkin straw cup",
-        "spend": 6.53,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 335,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 1.79
-       },
-       {
-        "keyword": "munchkin sippy cup",
-        "spend": 19.73,
-        "sales": 0.0,
-        "clicks": 21,
-        "impressions": 1692,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 1.24
-       },
-       {
-        "keyword": "grow mimi cup",
-        "spend": 17.86,
-        "sales": 0.0,
-        "clicks": 22,
-        "impressions": 170,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.81,
-        "ctr": 12.94
-       },
-       {
-        "keyword": "grosmimi weighted straw kit",
-        "spend": 5.34,
+        "spend": 7.46,
         "sales": 0.0,
         "clicks": 7,
-        "impressions": 27,
+        "impressions": 755,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.76,
-        "ctr": 25.93
+        "cpc": 1.07,
+        "ctr": 0.93
        },
        {
-        "keyword": "cups for toddlers 1-3",
-        "spend": 7.15,
+        "keyword": "milk bottle for toddlers 1-3 years",
+        "spend": 12.93,
         "sales": 0.0,
-        "clicks": 8,
-        "impressions": 445,
+        "clicks": 14,
+        "impressions": 282,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 1.8
+        "cpc": 0.92,
+        "ctr": 4.96
        },
        {
         "keyword": "cups for 2 year-old kids",
-        "spend": 5.1,
+        "spend": 7.99,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 101,
+        "clicks": 8,
+        "impressions": 88,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 4.95
+        "cpc": 1.0,
+        "ctr": 9.09
        },
        {
         "keyword": "cup for 1 year old",
@@ -4354,28 +4816,6 @@ const FIN_DATA = {
         "ctr": 8.22
        },
        {
-        "keyword": "bottles for children 2 years",
-        "spend": 5.08,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 39,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 15.38
-       },
-       {
-        "keyword": "bottles for babies from 12 to 24 months",
-        "spend": 15.43,
-        "sales": 0.0,
-        "clicks": 20,
-        "impressions": 253,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.77,
-        "ctr": 7.91
-       },
-       {
         "keyword": "bottle transition sippy cup for milk 1 year old",
         "spend": 6.08,
         "sales": 0.0,
@@ -4387,543 +4827,169 @@ const FIN_DATA = {
         "ctr": 12.24
        },
        {
-        "keyword": "bottle for toddlers 1-3",
-        "spend": 6.6,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 228,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 3.07
-       },
-       {
-        "keyword": "baby cups 6-12 months",
-        "spend": 9.23,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 471,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.92,
-        "ctr": 2.12
-       },
-       {
-        "keyword": "baby cup with straw",
-        "spend": 11.1,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 832,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 1.32
-       },
-       {
-        "keyword": "b0cngy8xgd",
-        "spend": 5.43,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 103,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 4.85
-       },
-       {
-        "keyword": "1 year old straw cup",
-        "spend": 11.68,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 128,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 9.38
-       },
-       {
-        "keyword": "water cup for baby",
-        "spend": 8.1,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 70,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.16,
-        "ctr": 10.0
-       },
-       {
-        "keyword": "transition sippy cup",
-        "spend": 18.95,
-        "sales": 0.0,
-        "clicks": 22,
-        "impressions": 1753,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 1.25
-       },
-       {
-        "keyword": "training cups for kids",
-        "spend": 5.78,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 94,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.96,
-        "ctr": 6.38
-       },
-       {
-        "keyword": "toddler water bottle stainless steel",
-        "spend": 5.69,
-        "sales": 0.0,
-        "clicks": 20,
-        "impressions": 159,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.28,
-        "ctr": 12.58
-       },
-       {
         "keyword": "straw cup for baby",
-        "spend": 8.95,
+        "spend": 6.97,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 859,
+        "clicks": 8,
+        "impressions": 564,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 1.16
-       },
-       {
-        "keyword": "stainless steel straw cup toddler",
-        "spend": 66.78,
-        "sales": 0.0,
-        "clicks": 220,
-        "impressions": 3139,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.3,
-        "ctr": 7.01
-       },
-       {
-        "keyword": "stainless steel baby cup",
-        "spend": 6.01,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 119,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 5.04
+        "cpc": 0.87,
+        "ctr": 1.42
        },
        {
         "keyword": "sippy cup with weighted straw",
         "spend": 8.56,
         "sales": 0.0,
         "clicks": 10,
-        "impressions": 518,
+        "impressions": 528,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.86,
-        "ctr": 1.93
-       },
-       {
-        "keyword": "nuk learner cup",
-        "spend": 5.95,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 225,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 3.11
+        "ctr": 1.89
        },
        {
         "keyword": "milk transition cup for 1 year old",
-        "spend": 7.97,
+        "spend": 7.64,
         "sales": 0.0,
         "clicks": 8,
-        "impressions": 140,
+        "impressions": 142,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 5.71
+        "cpc": 0.95,
+        "ctr": 5.63
        },
        {
         "keyword": "insulated cup with straw",
         "spend": 6.17,
         "sales": 0.0,
         "clicks": 8,
-        "impressions": 341,
+        "impressions": 397,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.77,
-        "ctr": 2.35
+        "ctr": 2.02
        },
        {
-        "keyword": "grownsy cup",
-        "spend": 5.61,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 28,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 21.43
-       },
-       {
-        "keyword": "glass straw cup baby",
-        "spend": 11.4,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 2006,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.27,
-        "ctr": 0.45
-       },
-       {
-        "keyword": "glass bear cup with straw",
-        "spend": 7.81,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 14391,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.78,
-        "ctr": 0.07
-       },
-       {
-        "keyword": "cup for toddlers 1-3",
-        "spend": 15.37,
-        "sales": 0.0,
-        "clicks": 16,
-        "impressions": 391,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.96,
-        "ctr": 4.09
-       },
-       {
-        "keyword": "beaba stainless steel straw sippy cup",
-        "spend": 7.74,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 192,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 3.65
-       },
-       {
-        "keyword": "baby sippy cup with straw",
-        "spend": 8.23,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 2010,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 0.45
-       },
-       {
-        "keyword": "baby first sippy cup",
-        "spend": 6.75,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 218,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 3.67
-       },
-       {
-        "keyword": "baby cups",
-        "spend": 12.65,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 485,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 2.89
-       },
-       {
-        "keyword": "b0fkfn91x9",
-        "spend": 7.72,
-        "sales": 0.0,
-        "clicks": 32,
-        "impressions": 174,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.24,
-        "ctr": 18.39
-       },
-       {
-        "keyword": "b0clhgd922",
-        "spend": 6.05,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 280,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 2.14
-       },
-       {
-        "keyword": "b0b27nf4kq",
-        "spend": 7.7,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 143,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.1,
-        "ctr": 4.9
-       },
-       {
-        "keyword": "1 year old water bottle",
-        "spend": 8.41,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 49,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.93,
-        "ctr": 18.37
-       },
-       {
-        "keyword": "weighted straw sippy cup",
-        "spend": 10.32,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 4827,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 0.25
-       },
-       {
-        "keyword": "water bottle toddler",
-        "spend": 5.78,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 44,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.72,
-        "ctr": 18.18
-       },
-       {
-        "keyword": "valveless straw cup baby",
-        "spend": 5.47,
+        "keyword": "glass baby straw cup",
+        "spend": 5.34,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 177,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 2.82
-       },
-       {
-        "keyword": "training straw cups for babies",
-        "spend": 5.68,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 311,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.42,
-        "ctr": 1.29
-       },
-       {
-        "keyword": "trainer cup for 1 year old baby",
-        "spend": 8.84,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 154,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 5.84
-       },
-       {
-        "keyword": "tommee tippee sippy cup",
-        "spend": 7.72,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 474,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 1.69
-       },
-       {
-        "keyword": "toddler sippy cups 1+ year old",
-        "spend": 6.8,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 219,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 3.65
-       },
-       {
-        "keyword": "straw sippy cup for 1 year old",
-        "spend": 6.17,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 447,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.88,
-        "ctr": 1.57
-       },
-       {
-        "keyword": "stainless steel weighted straw cup",
-        "spend": 5.37,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 95,
+        "impressions": 242,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.07,
-        "ctr": 5.26
+        "ctr": 2.07
        },
        {
-        "keyword": "stainless steel straw cup baby",
-        "spend": 11.59,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 387,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.16,
-        "ctr": 2.58
-       },
-       {
-        "keyword": "nuk sippy cup straw",
-        "spend": 7.74,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 1365,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 0.66
-       },
-       {
-        "keyword": "milk sippy cup for toddlers 1-3",
-        "spend": 12.56,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 277,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 4.33
-       },
-       {
-        "keyword": "milk cup toddler",
-        "spend": 9.42,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 21,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 42.86
-       },
-       {
-        "keyword": "mam sippy cup",
-        "spend": 5.28,
+        "keyword": "evorie straw cup stainless steel",
+        "spend": 5.58,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 157,
+        "impressions": 128,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.88,
-        "ctr": 3.82
+        "cpc": 0.93,
+        "ctr": 4.69
        },
        {
-        "keyword": "evorie straw cup",
-        "spend": 9.6,
+        "keyword": "baby straw bottle",
+        "spend": 9.18,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 110,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 8.18
+       },
+       {
+        "keyword": "b0b27nf4kq",
+        "spend": 11.0,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 220,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.1,
+        "ctr": 4.55
+       },
+       {
+        "keyword": "toddler sippy cups 1+ year old",
+        "spend": 9.39,
         "sales": 0.0,
         "clicks": 11,
-        "impressions": 1594,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.87,
-        "ctr": 0.69
-       },
-       {
-        "keyword": "dr isla sippy cup",
-        "spend": 7.53,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 236,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 3.39
-       },
-       {
-        "keyword": "bottles for toddlers 1-3",
-        "spend": 12.47,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 271,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 5.17
-       },
-       {
-        "keyword": "bbox straw cup",
-        "spend": 5.97,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 674,
+        "impressions": 206,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.85,
-        "ctr": 1.04
+        "ctr": 5.34
+       },
+       {
+        "keyword": "spill proof straw cups for toddlers",
+        "spend": 5.06,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 180,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 2.78
+       },
+       {
+        "keyword": "milk cup toddler",
+        "spend": 7.04,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 18,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 38.89
+       },
+       {
+        "keyword": "glass sippy cups for toddlers",
+        "spend": 5.69,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 30,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 20.0
        },
        {
         "keyword": "baby bottle 2 years",
-        "spend": 5.44,
+        "spend": 6.03,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 11,
+        "impressions": 7,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 54.55
+        "cpc": 1.0,
+        "ctr": 85.71
+       },
+       {
+        "keyword": "b0db7spp2p",
+        "spend": 7.71,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 297,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.77,
+        "ctr": 3.37
        },
        {
         "keyword": "toddler cups spill proof",
-        "spend": 8.98,
+        "spend": 6.7,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 1646,
+        "clicks": 8,
+        "impressions": 730,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 0.61
-       },
-       {
-        "keyword": "starter sippy cups for baby 6 months",
-        "spend": 5.16,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 366,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.29,
-        "ctr": 1.09
+        "cpc": 0.84,
+        "ctr": 1.1
        },
        {
         "keyword": "best straw cup for 1 year old",
@@ -4948,202 +5014,147 @@ const FIN_DATA = {
         "ctr": 0.51
        },
        {
-        "keyword": "sippy cup for milk 1+ year old",
-        "spend": 5.53,
+        "keyword": "baby transition cup",
+        "spend": 6.09,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 51,
+        "clicks": 7,
+        "impressions": 38,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.92,
-        "ctr": 11.76
-       },
-       {
-        "keyword": "oxo straw cup",
-        "spend": 6.74,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 719,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 1.11
-       },
-       {
-        "keyword": "grosmimi stainless straw cup",
-        "spend": 5.63,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 26,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 19.23
-       },
-       {
-        "keyword": "grosmimi bottle",
-        "spend": 5.86,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 44,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.73,
-        "ctr": 18.18
+        "cpc": 0.87,
+        "ctr": 18.42
        },
        {
         "keyword": "silicone straw cup for baby",
-        "spend": 10.49,
+        "spend": 5.92,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 1267,
+        "clicks": 4,
+        "impressions": 701,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.5,
-        "ctr": 0.55
+        "cpc": 1.48,
+        "ctr": 0.57
        },
        {
-        "keyword": "kids straw cups",
-        "spend": 5.4,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 405,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 1.48
-       },
-       {
-        "keyword": "straw sippy cup 6+ months",
-        "spend": 5.15,
+        "keyword": "slow flow straw cup for babies",
+        "spend": 7.15,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 41,
+        "impressions": 2425,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 12.2
-       },
-       {
-        "keyword": "glass straw cup for baby",
-        "spend": 5.05,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 41,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.68,
-        "ctr": 7.32
-       },
-       {
-        "keyword": "weighted straw cup",
-        "spend": 43.68,
-        "sales": 28.7,
-        "clicks": 48,
-        "impressions": 18765,
-        "purchases": 1,
-        "roas": 0.66,
-        "cpc": 0.91,
-        "ctr": 0.26
-       },
-       {
-        "keyword": "toddler cups",
-        "spend": 34.24,
-        "sales": 28.7,
-        "clicks": 39,
-        "impressions": 7058,
-        "purchases": 1,
-        "roas": 0.84,
-        "cpc": 0.88,
-        "ctr": 0.55
-       },
-       {
-        "keyword": "weighted straw cups for toddlers",
-        "spend": 74.2,
-        "sales": 73.52,
-        "clicks": 178,
-        "impressions": 5052,
-        "purchases": 3,
-        "roas": 0.99,
-        "cpc": 0.42,
-        "ctr": 3.52
+        "cpc": 1.43,
+        "ctr": 0.21
        },
        {
         "keyword": "sippy cups for toddlers 1-3",
-        "spend": 108.74,
-        "sales": 112.6,
-        "clicks": 117,
-        "impressions": 18221,
-        "purchases": 4,
-        "roas": 1.04,
+        "spend": 113.82,
+        "sales": 50.8,
+        "clicks": 122,
+        "impressions": 13213,
+        "purchases": 2,
+        "roas": 0.45,
         "cpc": 0.93,
-        "ctr": 0.64
+        "ctr": 0.92
+       },
+       {
+        "keyword": "ppsu toddler cups",
+        "spend": 25.5,
+        "sales": 25.9,
+        "clicks": 52,
+        "impressions": 1401,
+        "purchases": 1,
+        "roas": 1.02,
+        "cpc": 0.49,
+        "ctr": 3.71
+       },
+       {
+        "keyword": "toddler bottle",
+        "spend": 15.08,
+        "sales": 15.5,
+        "clicks": 16,
+        "impressions": 156,
+        "purchases": 1,
+        "roas": 1.03,
+        "cpc": 0.94,
+        "ctr": 10.26
+       },
+       {
+        "keyword": "dr browns sippy cup",
+        "spend": 20.95,
+        "sales": 22.8,
+        "clicks": 23,
+        "impressions": 1374,
+        "purchases": 1,
+        "roas": 1.09,
+        "cpc": 0.91,
+        "ctr": 1.67
        },
        {
         "keyword": "baby cup",
-        "spend": 18.94,
+        "spend": 17.07,
         "sales": 22.8,
-        "clicks": 21,
-        "impressions": 1178,
+        "clicks": 18,
+        "impressions": 737,
         "purchases": 1,
-        "roas": 1.2,
-        "cpc": 0.9,
-        "ctr": 1.78
+        "roas": 1.34,
+        "cpc": 0.95,
+        "ctr": 2.44
        },
        {
-        "keyword": "sippy cup for 6+ month old",
-        "spend": 21.29,
-        "sales": 28.7,
-        "clicks": 27,
-        "impressions": 1218,
-        "purchases": 1,
+        "keyword": "weighted straw cups for toddlers",
+        "spend": 73.39,
+        "sales": 99.1,
+        "clicks": 183,
+        "impressions": 4949,
+        "purchases": 3,
         "roas": 1.35,
-        "cpc": 0.79,
-        "ctr": 2.22
+        "cpc": 0.4,
+        "ctr": 3.7
        },
        {
-        "keyword": "sippy cup for milk",
-        "spend": 17.83,
-        "sales": 24.9,
-        "clicks": 19,
-        "impressions": 549,
+        "keyword": "toddler milk bottle",
+        "spend": 20.56,
+        "sales": 28.7,
+        "clicks": 22,
+        "impressions": 320,
         "purchases": 1,
         "roas": 1.4,
-        "cpc": 0.94,
-        "ctr": 3.46
+        "cpc": 0.93,
+        "ctr": 6.88
        },
        {
-        "keyword": "baby sippy cups 6-12 months",
-        "spend": 32.4,
-        "sales": 52.5,
-        "clicks": 38,
-        "impressions": 6461,
-        "purchases": 2,
-        "roas": 1.62,
-        "cpc": 0.85,
-        "ctr": 0.59
-       },
-       {
-        "keyword": "owala kids tumbler",
-        "spend": 22.2,
-        "sales": 39.78,
-        "clicks": 59,
-        "impressions": 2966,
+        "keyword": "milk straw cup",
+        "spend": 17.94,
+        "sales": 28.7,
+        "clicks": 19,
+        "impressions": 647,
         "purchases": 1,
-        "roas": 1.79,
-        "cpc": 0.38,
-        "ctr": 1.99
+        "roas": 1.6,
+        "cpc": 0.94,
+        "ctr": 2.94
        },
        {
         "keyword": "straw sippy cup",
-        "spend": 61.54,
-        "sales": 110.65,
-        "clicks": 68,
-        "impressions": 19976,
-        "purchases": 5,
-        "roas": 1.8,
-        "cpc": 0.91,
+        "spend": 57.36,
+        "sales": 96.24,
+        "clicks": 62,
+        "impressions": 18452,
+        "purchases": 4,
+        "roas": 1.68,
+        "cpc": 0.93,
         "ctr": 0.34
+       },
+       {
+        "keyword": "milk cup for toddlers 1-3",
+        "spend": 28.08,
+        "sales": 51.5,
+        "clicks": 28,
+        "impressions": 745,
+        "purchases": 2,
+        "roas": 1.83,
+        "cpc": 1.0,
+        "ctr": 3.76
        },
        {
         "keyword": "baby first cup",
@@ -5157,75 +5168,53 @@ const FIN_DATA = {
         "ctr": 12.62
        },
        {
-        "keyword": "nuk straw sippy cup",
-        "spend": 13.35,
-        "sales": 25.8,
-        "clicks": 14,
-        "impressions": 4476,
-        "purchases": 1,
-        "roas": 1.93,
-        "cpc": 0.95,
-        "ctr": 0.31
+        "keyword": "sippy cup",
+        "spend": 415.82,
+        "sales": 781.67,
+        "clicks": 373,
+        "impressions": 135313,
+        "purchases": 27,
+        "roas": 1.88,
+        "cpc": 1.11,
+        "ctr": 0.28
        },
        {
-        "keyword": "baby bottles",
-        "spend": 7.29,
-        "sales": 15.5,
-        "clicks": 11,
-        "impressions": 225,
-        "purchases": 1,
-        "roas": 2.13,
-        "cpc": 0.66,
-        "ctr": 4.89
-       },
-       {
-        "keyword": "straw cups for babies",
-        "spend": 10.98,
-        "sales": 23.8,
-        "clicks": 12,
-        "impressions": 476,
-        "purchases": 1,
-        "roas": 2.17,
-        "cpc": 0.91,
-        "ctr": 2.52
+        "keyword": "baby sippy cups 6-12 months",
+        "spend": 27.85,
+        "sales": 52.5,
+        "clicks": 33,
+        "impressions": 6138,
+        "purchases": 2,
+        "roas": 1.89,
+        "cpc": 0.84,
+        "ctr": 0.54
        },
        {
         "keyword": "grosmimi weighted straw cup",
-        "spend": 11.39,
+        "spend": 12.07,
         "sales": 24.9,
         "clicks": 14,
-        "impressions": 233,
+        "impressions": 231,
         "purchases": 1,
-        "roas": 2.19,
-        "cpc": 0.81,
-        "ctr": 6.01
+        "roas": 2.06,
+        "cpc": 0.86,
+        "ctr": 6.06
        },
        {
         "keyword": "baby first straw cup",
-        "spend": 10.35,
+        "spend": 10.62,
         "sales": 22.8,
-        "clicks": 16,
-        "impressions": 1802,
+        "clicks": 17,
+        "impressions": 1382,
         "purchases": 1,
-        "roas": 2.2,
-        "cpc": 0.65,
-        "ctr": 0.89
+        "roas": 2.15,
+        "cpc": 0.62,
+        "ctr": 1.23
        }
       ]
      },
      "Naeiae": {
       "top": [
-       {
-        "keyword": "reflux pillow for baby",
-        "spend": 0.79,
-        "sales": 54.9,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 69.49,
-        "cpc": 0.79,
-        "ctr": 50.0
-       },
        {
         "keyword": "b0g4dss1g8",
         "spend": 0.5,
@@ -5238,6 +5227,17 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "b0hct3sv51",
+        "spend": 0.71,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 34.65,
+        "cpc": 0.71,
+        "ctr": 16.67
+       },
+       {
         "keyword": "low calorie high volume snacks",
         "spend": 0.79,
         "sales": 24.6,
@@ -5247,6 +5247,17 @@ const FIN_DATA = {
         "roas": 31.14,
         "cpc": 0.79,
         "ctr": 50.0
+       },
+       {
+        "keyword": "microwavable sticky rice",
+        "spend": 0.79,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 31.14,
+        "cpc": 0.79,
+        "ctr": 16.67
        },
        {
         "keyword": "japanese premium rice",
@@ -5304,29 +5315,18 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
-        "keyword": "떡뻐ㅇ",
-        "spend": 1.07,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 22.99,
-        "cpc": 1.07,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "baby rice cracker korean",
-        "spend": 1.07,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 22.99,
-        "cpc": 1.07,
-        "ctr": 100.0
-       },
-       {
         "keyword": "naelae rice crackers",
+        "spend": 1.07,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 22.99,
+        "cpc": 1.07,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "떡뻐ㅇ",
         "spend": 1.07,
         "sales": 24.6,
         "clicks": 1,
@@ -5359,26 +5359,15 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "rice cake snacks",
-        "spend": 1.82,
-        "sales": 24.6,
-        "clicks": 2,
-        "impressions": 23,
-        "purchases": 1,
-        "roas": 13.52,
-        "cpc": 0.91,
-        "ctr": 8.7
-       },
-       {
         "keyword": "떡뻥",
-        "spend": 5.68,
+        "spend": 4.61,
         "sales": 73.8,
-        "clicks": 6,
-        "impressions": 43,
+        "clicks": 5,
+        "impressions": 31,
         "purchases": 3,
-        "roas": 12.99,
-        "cpc": 0.95,
-        "ctr": 13.95
+        "roas": 16.01,
+        "cpc": 0.92,
+        "ctr": 16.13
        },
        {
         "keyword": "b0hlp1bh43",
@@ -5392,17 +5381,6 @@ const FIN_DATA = {
         "ctr": 22.22
        },
        {
-        "keyword": "b0f98fdd6w",
-        "spend": 2.24,
-        "sales": 24.6,
-        "clicks": 2,
-        "impressions": 16,
-        "purchases": 1,
-        "roas": 10.98,
-        "cpc": 1.12,
-        "ctr": 12.5
-       },
-       {
         "keyword": "unsalted rice cakes",
         "spend": 2.28,
         "sales": 24.6,
@@ -5412,39 +5390,6 @@ const FIN_DATA = {
         "roas": 10.79,
         "cpc": 1.14,
         "ctr": 25.0
-       },
-       {
-        "keyword": "baby snacks",
-        "spend": 5.24,
-        "sales": 46.74,
-        "clicks": 5,
-        "impressions": 353,
-        "purchases": 2,
-        "roas": 8.92,
-        "cpc": 1.05,
-        "ctr": 1.42
-       },
-       {
-        "keyword": "pop rice snack",
-        "spend": 3.1,
-        "sales": 24.6,
-        "clicks": 3,
-        "impressions": 226,
-        "purchases": 1,
-        "roas": 7.94,
-        "cpc": 1.03,
-        "ctr": 1.33
-       },
-       {
-        "keyword": "뻥튀기",
-        "spend": 3.14,
-        "sales": 24.6,
-        "clicks": 3,
-        "impressions": 7,
-        "purchases": 1,
-        "roas": 7.83,
-        "cpc": 1.05,
-        "ctr": 42.86
        },
        {
         "keyword": "rice snacks",
@@ -5458,26 +5403,81 @@ const FIN_DATA = {
         "ctr": 3.75
        },
        {
-        "keyword": "b0hd9nftqq",
-        "spend": 4.4,
+        "keyword": "rice cake snacks",
+        "spend": 3.66,
         "sales": 24.6,
         "clicks": 4,
-        "impressions": 124,
+        "impressions": 28,
         "purchases": 1,
-        "roas": 5.59,
-        "cpc": 1.1,
-        "ctr": 3.23
+        "roas": 6.72,
+        "cpc": 0.92,
+        "ctr": 14.29
+       },
+       {
+        "keyword": "rice cracker",
+        "spend": 11.34,
+        "sales": 24.6,
+        "clicks": 10,
+        "impressions": 783,
+        "purchases": 1,
+        "roas": 2.17,
+        "cpc": 1.13,
+        "ctr": 1.28
        },
        {
         "keyword": "rice crackers",
-        "spend": 21.96,
+        "spend": 27.65,
         "sales": 49.2,
-        "clicks": 19,
-        "impressions": 5506,
+        "clicks": 24,
+        "impressions": 5513,
         "purchases": 2,
-        "roas": 2.24,
-        "cpc": 1.16,
-        "ctr": 0.35
+        "roas": 1.78,
+        "cpc": 1.15,
+        "ctr": 0.44
+       },
+       {
+        "keyword": "떡국 떡",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "white rice crackers",
+        "spend": 1.07,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 11,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.07,
+        "ctr": 9.09
+       },
+       {
+        "keyword": "sticky single serve rice",
+        "spend": 1.14,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "snack light",
+        "spend": 0.84,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 25.0
        },
        {
         "keyword": "rice popcorn",
@@ -5491,161 +5491,40 @@ const FIN_DATA = {
         "ctr": 10.0
        },
        {
-        "keyword": "rice krispies",
-        "spend": 1.58,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 73,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 2.74
-       },
-       {
-        "keyword": "rice crispy",
-        "spend": 1.98,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 48,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.99,
-        "ctr": 4.17
-       },
-       {
-        "keyword": "rice cracker korean",
-        "spend": 1.07,
+        "keyword": "rice dumplings",
+        "spend": 0.97,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.07,
+        "cpc": 0.97,
         "ctr": 100.0
        },
        {
-        "keyword": "mini rice cakes",
-        "spend": 3.36,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 79,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 5.06
-       },
-       {
-        "keyword": "low calorie snacks",
-        "spend": 6.75,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 129,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 6.2
-       },
-       {
-        "keyword": "low calorie korean snacks",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "like air puffcorn",
-        "spend": 1.07,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 6,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 16.67
-       },
-       {
-        "keyword": "korean rice crackers",
-        "spend": 1.76,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 87,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.88,
-        "ctr": 2.3
-       },
-       {
-        "keyword": "korean deli",
-        "spend": 0.79,
+        "keyword": "organic rice snacks",
+        "spend": 1.14,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.79,
+        "cpc": 1.14,
         "ctr": 100.0
        },
        {
-        "keyword": "emergency food",
-        "spend": 0.79,
+        "keyword": "obleas kalan",
+        "spend": 1.06,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.79,
+        "cpc": 1.06,
         "ctr": 100.0
        },
        {
-        "keyword": "drizzilicious mini rice cakes",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "delicious rice treats marshmallow",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "crispy rice",
-        "spend": 6.64,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 90,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 6.67
-       },
-       {
-        "keyword": "crackers",
-        "spend": 1.73,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 33,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 6.06
-       },
-       {
-        "keyword": "coco pop cakes",
+        "keyword": "nurungji snack",
         "spend": 0.84,
         "sales": 0.0,
         "clicks": 1,
@@ -5656,40 +5535,194 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "b0h9zt9qqc",
-        "spend": 1.12,
+        "keyword": "no salt snacks",
+        "spend": 0.84,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.12,
+        "cpc": 0.84,
         "ctr": 100.0
        },
        {
-        "keyword": "b0h86k11wy",
-        "spend": 1.12,
+        "keyword": "mini rice cakes",
+        "spend": 4.15,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 100,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.83,
+        "ctr": 5.0
+       },
+       {
+        "keyword": "low carb rice puffs",
+        "spend": 0.53,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.12,
+        "cpc": 0.53,
         "ctr": 100.0
        },
        {
-        "keyword": "b0h2yjg22b",
-        "spend": 1.12,
+        "keyword": "low calorie snacks",
+        "spend": 8.48,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 137,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 7.3
+       },
+       {
+        "keyword": "korea cookies",
+        "spend": 0.79,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 2,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.12,
+        "cpc": 0.79,
         "ctr": 50.0
        },
        {
-        "keyword": "b0gh2lm74d",
+        "keyword": "healthy snacks for toddlers 1-3",
+        "spend": 0.79,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "halal snacks for kids",
+        "spend": 0.79,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "frozen çooked chitt",
+        "spend": 0.79,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "edward & sons organic lightly salted brown rice snaps",
+        "spend": 0.84,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "crispy snacks",
+        "spend": 0.84,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "crispy rice",
+        "spend": 6.64,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 109,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.11,
+        "ctr": 5.5
+       },
+       {
+        "keyword": "bibigo sticky rice",
+        "spend": 0.84,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 7,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 14.29
+       },
+       {
+        "keyword": "baby korean snack",
+        "spend": 1.14,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0hd9nftqq",
+        "spend": 2.16,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 63,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.08,
+        "ctr": 3.17
+       },
+       {
+        "keyword": "b0h7wy5x95",
+        "spend": 3.16,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 37,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.05,
+        "ctr": 8.11
+       },
+       {
+        "keyword": "b0h6b91qfv",
+        "spend": 2.24,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 6,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "b0h1skzmfw",
+        "spend": 1.98,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 52,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.99,
+        "ctr": 3.85
+       },
+       {
+        "keyword": "b0grmsczkk",
         "spend": 1.12,
         "sales": 0.0,
         "clicks": 1,
@@ -5700,18 +5733,18 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "b0gdpn9hx6",
+        "keyword": "b0gf9zwjzm",
         "spend": 1.12,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 6,
+        "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
-        "ctr": 16.67
+        "ctr": 100.0
        },
        {
-        "keyword": "b0fq5lq24d",
+        "keyword": "b0f98fdd6w",
         "spend": 1.12,
         "sales": 0.0,
         "clicks": 1,
@@ -5722,103 +5755,125 @@ const FIN_DATA = {
         "ctr": 7.69
        },
        {
-        "keyword": "b0fdlgssnl",
+        "keyword": "b0f94r694j",
         "spend": 1.12,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 3,
+        "impressions": 22,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
-        "ctr": 33.33
+        "ctr": 4.55
        },
        {
-        "keyword": "b0d4tqbq7z",
+        "keyword": "b0dvnfcpdn",
         "spend": 1.12,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 1,
+        "impressions": 2,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
-        "ctr": 100.0
+        "ctr": 50.0
        },
        {
-        "keyword": "b0cpstd9rx",
+        "keyword": "b0dflwkfz7",
         "spend": 1.12,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 5,
+        "impressions": 13,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "b0cmbb8nwk",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0bvgj2vvp",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b09s23jpj1",
-        "spend": 1.68,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 26,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
         "ctr": 7.69
        },
        {
-        "keyword": "tummy time pillow",
-        "spend": 1.78,
+        "keyword": "b0cdc428zn",
+        "spend": 0.8,
         "sales": 0.0,
-        "clicks": 2,
+        "clicks": 1,
+        "impressions": 16,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.8,
+        "ctr": 6.25
+       },
+       {
+        "keyword": "b0bycsqs4l",
+        "spend": 2.84,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 264,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 1.14
+       },
+       {
+        "keyword": "b0b6jl43qb",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b06xrq9mx4",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b000pwniji",
+        "spend": 0.43,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 10,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.43,
+        "ctr": 10.0
+       },
+       {
+        "keyword": "air puff popcorn",
+        "spend": 0.84,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "바삭 누룽지칩",
+        "spend": 1.0,
+        "sales": 0.0,
+        "clicks": 1,
         "impressions": 3,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 66.67
+        "cpc": 1.0,
+        "ctr": 33.33
        },
        {
-        "keyword": "rice puffs",
-        "spend": 1.03,
+        "keyword": "sns breastfeeding system",
+        "spend": 0.97,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 20,
+        "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 5.0
-       },
-       {
-        "keyword": "rice crisps",
-        "spend": 2.17,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 117,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.08,
-        "ctr": 1.71
+        "cpc": 0.97,
+        "ctr": 100.0
        },
        {
         "keyword": "puffed rice snacks",
@@ -5832,18 +5887,7 @@ const FIN_DATA = {
         "ctr": 6.25
        },
        {
-        "keyword": "pop rice cake",
-        "spend": 2.4,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 7,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.2,
-        "ctr": 28.57
-       },
-       {
-        "keyword": "hands free bottle",
+        "keyword": "infant support pillow",
         "spend": 0.97,
         "sales": 0.0,
         "clicks": 1,
@@ -5854,172 +5898,348 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "baby pillow",
-        "spend": 0.5,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.5,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "baby bottles",
-        "spend": 0.5,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 42,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.5,
-        "ctr": 2.38
-       },
-       {
-        "keyword": "baby bottle",
-        "spend": 5.43,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 171,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.78,
-        "ctr": 4.09
-       },
-       {
-        "keyword": "b0hq7twsdh",
-        "spend": 0.61,
+        "keyword": "bottle holder for baby",
+        "spend": 1.3,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.61,
+        "cpc": 1.3,
         "ctr": 100.0
        },
        {
-        "keyword": "b0hgrlw3mp",
-        "spend": 0.59,
+        "keyword": "baby teething snacks",
+        "spend": 1.15,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.15,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "baby snacks",
+        "spend": 4.74,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 375,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 1.33
+       },
+       {
+        "keyword": "baby lounger pillow",
+        "spend": 1.19,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 17,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.59,
+        "ctr": 11.76
+       },
+       {
+        "keyword": "b0hk8j8lwc",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "b0hfyng1d1",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0h6fj5t66",
+        "spend": 0.72,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.72,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0h1lhh3qw",
+        "spend": 0.5,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.5,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0gy2rpkh9",
+        "spend": 0.86,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.86,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0gjv1ff9f",
+        "spend": 0.74,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.74,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0gg9lytjq",
+        "spend": 0.65,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.65,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "b0g5fn2b7s",
+        "spend": 0.55,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.55,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0fxhjy6z7",
+        "spend": 1.51,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 22,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.76,
+        "ctr": 9.09
+       },
+       {
+        "keyword": "b0fvlr6hdm",
+        "spend": 0.64,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.64,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "b0frxzm99y",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0fk9w1rbz",
+        "spend": 2.15,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 31,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.72,
+        "ctr": 9.68
+       },
+       {
+        "keyword": "b0dxqfqx6c",
+        "spend": 0.54,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.54,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0dwwywhpb",
+        "spend": 1.4,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 14,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.7,
+        "ctr": 14.29
+       },
+       {
+        "keyword": "b0dm6mj28l",
+        "spend": 0.44,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 2,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.59,
+        "cpc": 0.44,
         "ctr": 50.0
        },
        {
-        "keyword": "b0h1slc637",
-        "spend": 0.78,
+        "keyword": "b0d9jvl1hn",
+        "spend": 0.92,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 41,
+        "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.78,
-        "ctr": 2.44
+        "cpc": 0.92,
+        "ctr": 100.0
        },
        {
-        "keyword": "b0gntps3lj",
-        "spend": 1.87,
+        "keyword": "b0d7hgfvcm",
+        "spend": 3.19,
+        "sales": 0.0,
+        "clicks": 4,
+        "impressions": 26,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.8,
+        "ctr": 15.38
+       },
+       {
+        "keyword": "b0d4b4v7rz",
+        "spend": 0.56,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.56,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b0czblnntv",
+        "spend": 0.7,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.7,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "b0cg6gg9lz",
+        "spend": 0.6,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.6,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0bmjcwyb6",
+        "spend": 1.02,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "b0blv77t49",
+        "spend": 0.67,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.67,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b0b8skn9r1",
+        "spend": 0.44,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.44,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b09xhgg4b8",
+        "spend": 0.57,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.57,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b099fk72pw",
+        "spend": 1.62,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.81,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "뻥튀기",
+        "spend": 2.07,
         "sales": 0.0,
         "clicks": 2,
         "impressions": 6,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.94,
+        "cpc": 1.03,
         "ctr": 33.33
        },
        {
-        "keyword": "b0fg2nh6ty",
-        "spend": 0.97,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0f6t8ghtw",
-        "spend": 0.45,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.45,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0f5wwbsgx",
-        "spend": 0.48,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.48,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0f2gfxmp7",
-        "spend": 0.53,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.53,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0d6b229wg",
-        "spend": 0.25,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.25,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0ctj578zg",
-        "spend": 0.38,
+        "keyword": "zero calories korean snacks",
+        "spend": 0.79,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 2,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.38,
+        "cpc": 0.79,
         "ctr": 50.0
        },
        {
-        "keyword": "b075r8bxxc",
-        "spend": 0.54,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.54,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "b0716kn18z",
-        "spend": 0.51,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.51,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "rice puffs no soy",
+        "keyword": "rice teethers",
         "spend": 1.07,
         "sales": 0.0,
         "clicks": 1,
@@ -6030,398 +6250,167 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "rice cakes unsalted thin",
-        "spend": 0.84,
+        "keyword": "rice baby korean",
+        "spend": 0.99,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 2,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
+        "cpc": 0.99,
         "ctr": 50.0
        },
        {
-        "keyword": "puffed rice crackers",
-        "spend": 2.28,
+        "keyword": "popped quinoa",
+        "spend": 1.68,
         "sales": 0.0,
         "clicks": 2,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.14,
-        "ctr": 66.67
-       },
-       {
-        "keyword": "mango sticky rice",
-        "spend": 1.14,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.14,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "kirimochi",
-        "spend": 1.07,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "japanese rice crackers",
-        "spend": 4.36,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 458,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.87,
-        "ctr": 1.09
-       },
-       {
-        "keyword": "b0h1skzmfw",
-        "spend": 3.1,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 80,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 3.75
-       },
-       {
-        "keyword": "b0gms5rtjf",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "b0gjty1jtc",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "b09zvmzglm",
-        "spend": 0.68,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 7,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.68,
-        "ctr": 14.29
-       },
-       {
-        "keyword": "b08s1cd33w",
-        "spend": 0.5,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.5,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "b07k54fyzl",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "asian food",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 5,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "누룽지 스낵",
-        "spend": 0.78,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.78,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "travel pillows for babies",
-        "spend": 0.65,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.65,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "rice chip",
-        "spend": 0.89,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "puffed rice",
-        "spend": 11.14,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 1071,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 0.93
-       },
-       {
-        "keyword": "b0g1hql8zc",
-        "spend": 0.72,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.72,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0g12l2k93",
-        "spend": 0.61,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.61,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0dwx3k35c",
-        "spend": 2.59,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 22,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 13.64
-       },
-       {
-        "keyword": "b0bgplgl4f",
-        "spend": 0.65,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.65,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b071wddblm",
-        "spend": 0.28,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.28,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "rice sticky beans",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "rice puff for baby",
-        "spend": 0.84,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
+        "impressions": 25,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.84,
-        "ctr": 100.0
+        "ctr": 8.0
        },
        {
-        "keyword": "rice crackets kosher",
-        "spend": 0.79,
+        "keyword": "organic white rice snacks",
+        "spend": 1.07,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.79,
+        "cpc": 1.07,
         "ctr": 100.0
        },
        {
-        "keyword": "popcorn lesser evil",
-        "spend": 1.0,
+        "keyword": "low cal korean food",
+        "spend": 1.07,
         "sales": 0.0,
         "clicks": 1,
         "impressions": 2,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.0,
+        "cpc": 1.07,
         "ctr": 50.0
        },
        {
-        "keyword": "mochi rice nuggets",
+        "keyword": "bouncy rice",
         "spend": 1.07,
         "sales": 0.0,
         "clicks": 1,
-        "impressions": 5,
+        "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.07,
-        "ctr": 20.0
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0h93zn5sv",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 47,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 2.13
        }
       ],
       "worst": [
        {
         "keyword": "low calorie snacks",
-        "spend": 6.75,
+        "spend": 8.48,
         "sales": 0.0,
-        "clicks": 8,
-        "impressions": 129,
+        "clicks": 10,
+        "impressions": 137,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 6.2
+        "cpc": 0.85,
+        "ctr": 7.3
        },
        {
         "keyword": "crispy rice",
         "spend": 6.64,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 90,
+        "impressions": 109,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.11,
-        "ctr": 6.67
-       },
-       {
-        "keyword": "baby bottle",
-        "spend": 5.43,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 171,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.78,
-        "ctr": 4.09
+        "ctr": 5.5
        },
        {
         "keyword": "puffed rice",
-        "spend": 11.14,
+        "spend": 13.28,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 1071,
+        "clicks": 12,
+        "impressions": 1557,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.11,
-        "ctr": 0.93
+        "ctr": 0.77
        },
        {
-        "keyword": "rice cracker",
-        "spend": 11.34,
+        "keyword": "baby bottle",
+        "spend": 6.35,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 768,
+        "clicks": 8,
+        "impressions": 233,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 1.3
+        "cpc": 0.79,
+        "ctr": 3.43
+       },
+       {
+        "keyword": "pop rice snack",
+        "spend": 6.07,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 254,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 2.36
        },
        {
         "keyword": "b0f9y5ct63",
         "spend": 5.6,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 110,
+        "impressions": 111,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
-        "ctr": 4.55
+        "ctr": 4.5
        },
        {
         "keyword": "rice crackers",
-        "spend": 21.96,
+        "spend": 27.65,
         "sales": 49.2,
-        "clicks": 19,
-        "impressions": 5506,
+        "clicks": 24,
+        "impressions": 5513,
         "purchases": 2,
-        "roas": 2.24,
-        "cpc": 1.16,
-        "ctr": 0.35
+        "roas": 1.78,
+        "cpc": 1.15,
+        "ctr": 0.44
        },
        {
-        "keyword": "baby snacks",
-        "spend": 5.24,
-        "sales": 46.74,
-        "clicks": 5,
-        "impressions": 353,
-        "purchases": 2,
-        "roas": 8.92,
-        "cpc": 1.05,
-        "ctr": 1.42
-       },
-       {
-        "keyword": "떡뻥",
-        "spend": 5.68,
-        "sales": 73.8,
-        "clicks": 6,
-        "impressions": 43,
-        "purchases": 3,
-        "roas": 12.99,
-        "cpc": 0.95,
-        "ctr": 13.95
+        "keyword": "rice cracker",
+        "spend": 11.34,
+        "sales": 24.6,
+        "clicks": 10,
+        "impressions": 783,
+        "purchases": 1,
+        "roas": 2.17,
+        "cpc": 1.13,
+        "ctr": 1.28
        }
       ]
      }
     },
     "actual": {
-     "from": "2026-11-30",
-     "to": "2026-12-06",
+     "from": "2026-12-01",
+     "to": "2026-12-07",
      "days": 7
     }
    },
@@ -6451,6 +6440,17 @@ const FIN_DATA = {
         "roas": 478.33,
         "cpc": 0.06,
         "ctr": 33.33
+       },
+       {
+        "keyword": "grosmimi straw stage 2 replacement",
+        "spend": 0.06,
+        "sales": 15.5,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 258.33,
+        "cpc": 0.06,
+        "ctr": 100.0
        },
        {
         "keyword": "grosmimi straw cup stage 2 air balloon",
@@ -6497,17 +6497,6 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "grosmimi10 oz",
-        "spend": 0.48,
-        "sales": 86.2,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 3,
-        "roas": 179.58,
-        "cpc": 0.48,
-        "ctr": 50.0
-       },
-       {
         "keyword": "open cup training for toddler",
         "spend": 0.43,
         "sales": 75.04,
@@ -6541,17 +6530,6 @@ const FIN_DATA = {
         "ctr": 16.67
        },
        {
-        "keyword": "grosini straw replacement",
-        "spend": 0.1,
-        "sales": 15.5,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 155.0,
-        "cpc": 0.1,
-        "ctr": 50.0
-       },
-       {
         "keyword": "grossini replacement straw",
         "spend": 0.1,
         "sales": 15.5,
@@ -6574,15 +6552,15 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
-        "keyword": "315 stainless steel bottle for kids",
-        "spend": 0.55,
-        "sales": 79.56,
+        "keyword": "gosimi replacement straw",
+        "spend": 0.1,
+        "sales": 15.5,
         "clicks": 1,
-        "impressions": 2,
-        "purchases": 2,
-        "roas": 144.65,
-        "cpc": 0.55,
-        "ctr": 50.0
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 155.0,
+        "cpc": 0.1,
+        "ctr": 100.0
        },
        {
         "keyword": "kids steel water bottle",
@@ -6640,17 +6618,6 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "baby bottles bibs fast flow",
-        "spend": 0.51,
-        "sales": 53.1,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 2,
-        "roas": 104.12,
-        "cpc": 0.51,
-        "ctr": 50.0
-       },
-       {
         "keyword": "crossmimi stage 2",
         "spend": 0.48,
         "sales": 48.8,
@@ -6671,6 +6638,17 @@ const FIN_DATA = {
         "roas": 95.2,
         "cpc": 0.5,
         "ctr": 20.0
+       },
+       {
+        "keyword": "grosmimi cap and ring",
+        "spend": 0.28,
+        "sales": 25.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 92.5,
+        "cpc": 0.28,
+        "ctr": 50.0
        },
        {
         "keyword": "gross mimi dinosaur",
@@ -6772,17 +6750,6 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "richell",
-        "spend": 1.1,
-        "sales": 83.56,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 3,
-        "roas": 75.96,
-        "cpc": 1.1,
-        "ctr": 50.0
-       },
-       {
         "keyword": "toddler cup 12 months",
         "spend": 0.82,
         "sales": 60.94,
@@ -6814,6 +6781,28 @@ const FIN_DATA = {
         "roas": 73.59,
         "cpc": 0.39,
         "ctr": 50.0
+       },
+       {
+        "keyword": "grosmimi stainless steel cup cherries",
+        "spend": 0.55,
+        "sales": 39.78,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 1,
+        "roas": 72.33,
+        "cpc": 0.55,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "b09qcvts8p",
+        "spend": 0.55,
+        "sales": 39.78,
+        "clicks": 1,
+        "impressions": 8,
+        "purchases": 1,
+        "roas": 72.33,
+        "cpc": 0.55,
+        "ctr": 12.5
        },
        {
         "keyword": "stainless steel cups for 15month",
@@ -6860,26 +6849,15 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "grosmimi stainless steel cup cherries",
-        "spend": 0.55,
-        "sales": 39.78,
+        "keyword": "straw grosmimi big bottle",
+        "spend": 0.54,
+        "sales": 38.49,
         "clicks": 1,
-        "impressions": 5,
-        "purchases": 1,
-        "roas": 72.33,
-        "cpc": 0.55,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "b09qcvts8p",
-        "spend": 0.55,
-        "sales": 39.78,
-        "clicks": 1,
-        "impressions": 8,
-        "purchases": 1,
-        "roas": 72.33,
-        "cpc": 0.55,
-        "ctr": 12.5
+        "impressions": 3,
+        "purchases": 2,
+        "roas": 71.28,
+        "cpc": 0.54,
+        "ctr": 33.33
        },
        {
         "keyword": "water cup for 2 year old",
@@ -6891,17 +6869,6 @@ const FIN_DATA = {
         "roas": 70.22,
         "cpc": 0.93,
         "ctr": 50.0
-       },
-       {
-        "keyword": "glass drinking cup baby",
-        "spend": 0.6,
-        "sales": 40.54,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 2,
-        "roas": 67.57,
-        "cpc": 0.6,
-        "ctr": 33.33
        },
        {
         "keyword": "water bottle baby ppsu",
@@ -6926,15 +6893,15 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
-        "keyword": "grosmimi straw cup stage 2 for 12 months and up",
-        "spend": 0.33,
-        "sales": 22.02,
+        "keyword": "grosmimi ppsu premium straw cup, 10 oz (300 ml), stage 1, for ages 6 months and older.",
+        "spend": 0.66,
+        "sales": 43.86,
         "clicks": 1,
-        "impressions": 6,
+        "impressions": 3,
         "purchases": 1,
-        "roas": 66.73,
-        "cpc": 0.33,
-        "ctr": 16.67
+        "roas": 66.45,
+        "cpc": 0.66,
+        "ctr": 33.33
        },
        {
         "keyword": "bottle drinking toddler grosmimi",
@@ -6948,28 +6915,6 @@ const FIN_DATA = {
         "ctr": 25.0
        },
        {
-        "keyword": "grosmimi ppsu premium straw cup, 10 oz (300 ml), stage 1, for ages 6 months and older.",
-        "spend": 0.66,
-        "sales": 43.86,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 1,
-        "roas": 66.45,
-        "cpc": 0.66,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "stainless straw sippy cup",
-        "spend": 1.1,
-        "sales": 72.84,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 2,
-        "roas": 66.22,
-        "cpc": 1.1,
-        "ctr": 100.0
-       },
-       {
         "keyword": "grosmimi 不鏽鋼",
         "spend": 1.1,
         "sales": 72.84,
@@ -6979,6 +6924,17 @@ const FIN_DATA = {
         "roas": 66.22,
         "cpc": 1.1,
         "ctr": 100.0
+       },
+       {
+        "keyword": "toddler stanley",
+        "spend": 0.37,
+        "sales": 24.4,
+        "clicks": 1,
+        "impressions": 11,
+        "purchases": 1,
+        "roas": 65.95,
+        "cpc": 0.37,
+        "ctr": 9.09
        },
        {
         "keyword": "baby utensils",
@@ -7003,6 +6959,17 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "water cup with straw for kids",
+        "spend": 0.86,
+        "sales": 56.54,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 2,
+        "roas": 65.74,
+        "cpc": 0.86,
+        "ctr": 50.0
+       },
+       {
         "keyword": "baby water bottle no spill",
         "spend": 0.59,
         "sales": 38.76,
@@ -7012,17 +6979,6 @@ const FIN_DATA = {
         "roas": 65.69,
         "cpc": 0.59,
         "ctr": 50.0
-       },
-       {
-        "keyword": "grosmimi straw cup 10 dark",
-        "spend": 0.66,
-        "sales": 43.09,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 2,
-        "roas": 65.29,
-        "cpc": 0.66,
-        "ctr": 100.0
        },
        {
         "keyword": "grosmimi state 2",
@@ -7047,6 +7003,17 @@ const FIN_DATA = {
         "ctr": 16.67
        },
        {
+        "keyword": "bottle milk",
+        "spend": 0.83,
+        "sales": 53.6,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 2,
+        "roas": 64.58,
+        "cpc": 0.83,
+        "ctr": 25.0
+       },
+       {
         "keyword": "b0c54cydn9",
         "spend": 0.39,
         "sales": 24.9,
@@ -7056,6 +7023,17 @@ const FIN_DATA = {
         "roas": 63.85,
         "cpc": 0.39,
         "ctr": 12.5
+       },
+       {
+        "keyword": "squeeze sippy cup handles",
+        "spend": 0.72,
+        "sales": 45.6,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 63.33,
+        "cpc": 0.72,
+        "ctr": 100.0
        },
        {
         "keyword": "gumion baby straw bottle",
@@ -7223,17 +7201,6 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "grosmimi spill proof no spill magic sippy cup",
-        "spend": 0.66,
-        "sales": 38.2,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 2,
-        "roas": 57.88,
-        "cpc": 0.66,
-        "ctr": 50.0
-       },
-       {
         "keyword": "grosmimi ppsu straw cup stage 2, 12m+ bite-ready, 6oz (dinosaur)",
         "spend": 0.45,
         "sales": 25.9,
@@ -7254,6 +7221,17 @@ const FIN_DATA = {
         "roas": 57.47,
         "cpc": 0.4,
         "ctr": 50.0
+       },
+       {
+        "keyword": "anti-colic bottles for babies 0-6",
+        "spend": 0.85,
+        "sales": 48.8,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 2,
+        "roas": 57.41,
+        "cpc": 0.85,
+        "ctr": 33.33
        },
        {
         "keyword": "toddler sip cups milk",
@@ -7298,17 +7276,6 @@ const FIN_DATA = {
         "roas": 56.27,
         "cpc": 0.51,
         "ctr": 100.0
-       },
-       {
-        "keyword": "sippy cup with straw spill proof",
-        "spend": 1.92,
-        "sales": 107.34,
-        "clicks": 2,
-        "impressions": 20,
-        "purchases": 2,
-        "roas": 55.91,
-        "cpc": 0.96,
-        "ctr": 10.0
        },
        {
         "keyword": "tetas para bebe 1 año",
@@ -7410,6 +7377,28 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "microwave straw cup for milk",
+        "spend": 1.03,
+        "sales": 53.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 2,
+        "roas": 52.04,
+        "cpc": 1.03,
+        "ctr": 16.67
+       },
+       {
+        "keyword": "b0f4d28mc3",
+        "spend": 0.85,
+        "sales": 44.04,
+        "clicks": 2,
+        "impressions": 38,
+        "purchases": 2,
+        "roas": 51.81,
+        "cpc": 0.42,
+        "ctr": 5.26
+       },
+       {
         "keyword": "milk bottle for toddlers 3-5 weight stawer",
         "spend": 0.5,
         "sales": 25.8,
@@ -7465,15 +7454,15 @@ const FIN_DATA = {
         "ctr": 33.33
        },
        {
-        "keyword": "stainless steel kids bowls",
-        "spend": 0.4,
-        "sales": 20.23,
-        "clicks": 1,
-        "impressions": 36,
+        "keyword": "grossini spout cup",
+        "spend": 0.99,
+        "sales": 49.8,
+        "clicks": 2,
+        "impressions": 3,
         "purchases": 1,
-        "roas": 50.57,
-        "cpc": 0.4,
-        "ctr": 2.78
+        "roas": 50.3,
+        "cpc": 0.49,
+        "ctr": 66.67
        },
        {
         "keyword": "straw sippy cup with measurements for milk",
@@ -7533,92 +7522,59 @@ const FIN_DATA = {
       ],
       "worst": [
        {
-        "keyword": "water cup for 9 month old",
-        "spend": 5.54,
+        "keyword": "weighted straw cup baby",
+        "spend": 28.61,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 31,
+        "clicks": 32,
+        "impressions": 3518,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.92,
-        "ctr": 19.35
+        "cpc": 0.89,
+        "ctr": 0.91
        },
        {
-        "keyword": "water cup for 6 month old",
-        "spend": 6.87,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 49,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 14.29
-       },
-       {
-        "keyword": "valve free straw cups toddler",
-        "spend": 5.74,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 15,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.44,
-        "ctr": 26.67
-       },
-       {
-        "keyword": "transition cups for baby from bottle",
-        "spend": 7.58,
+        "keyword": "water bottle for toddlers 1-3",
+        "spend": 8.21,
         "sales": 0.0,
         "clicks": 9,
-        "impressions": 134,
+        "impressions": 147,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 6.72
+        "cpc": 0.91,
+        "ctr": 6.12
        },
        {
-        "keyword": "transition cups for 1+ year old",
-        "spend": 6.89,
+        "keyword": "vaso entrenador para bebe de 1 año",
+        "spend": 6.03,
         "sales": 0.0,
-        "clicks": 7,
+        "clicks": 6,
         "impressions": 44,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 15.91
-       },
-       {
-        "keyword": "training cups for kids",
-        "spend": 11.03,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 254,
-        "purchases": 0,
-        "roas": 0.0,
         "cpc": 1.0,
-        "ctr": 4.33
+        "ctr": 13.64
        },
        {
-        "keyword": "trainer cup for 1 year old baby",
-        "spend": 20.55,
+        "keyword": "training sippy cup",
+        "spend": 5.51,
         "sales": 0.0,
-        "clicks": 21,
-        "impressions": 504,
+        "clicks": 6,
+        "impressions": 46,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 4.17
+        "cpc": 0.92,
+        "ctr": 13.04
        },
        {
-        "keyword": "tommy tippee straw cup",
-        "spend": 6.03,
+        "keyword": "trainer cup for 2 year old baby",
+        "spend": 9.51,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 155,
+        "clicks": 10,
+        "impressions": 212,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.21,
-        "ctr": 3.23
+        "cpc": 0.95,
+        "ctr": 4.72
        },
        {
         "keyword": "toddler straw cup with handles",
@@ -7632,70 +7588,114 @@ const FIN_DATA = {
         "ctr": 4.81
        },
        {
-        "keyword": "toddler stainless steel cup",
-        "spend": 9.72,
+        "keyword": "toddler straw cup for milk",
+        "spend": 8.42,
         "sales": 0.0,
-        "clicks": 8,
-        "impressions": 185,
+        "clicks": 7,
+        "impressions": 198,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.21,
-        "ctr": 4.32
+        "cpc": 1.2,
+        "ctr": 3.54
        },
        {
-        "keyword": "toddler leak proof water bottle",
-        "spend": 5.66,
+        "keyword": "toddler milk cup with straw",
+        "spend": 7.44,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 15,
+        "clicks": 6,
+        "impressions": 55,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 33.33
+        "cpc": 1.24,
+        "ctr": 10.91
+       },
+       {
+        "keyword": "toddler drinking cups ages 2-4",
+        "spend": 8.16,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 44,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 18.18
+       },
+       {
+        "keyword": "toddler cup with straw",
+        "spend": 16.09,
+        "sales": 0.0,
+        "clicks": 16,
+        "impressions": 2246,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 0.71
+       },
+       {
+        "keyword": "toddler cup straw",
+        "spend": 10.8,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 211,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 5.4,
+        "ctr": 0.95
+       },
+       {
+        "keyword": "toddler cup for milk",
+        "spend": 7.98,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 40,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 20.0
        },
        {
         "keyword": "toddler bottles",
-        "spend": 13.66,
+        "spend": 10.78,
         "sales": 0.0,
-        "clicks": 15,
-        "impressions": 223,
+        "clicks": 12,
+        "impressions": 175,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 6.73
+        "cpc": 0.9,
+        "ctr": 6.86
        },
        {
-        "keyword": "the first years sippy cups",
-        "spend": 5.48,
+        "keyword": "straw training cups for babies",
+        "spend": 11.73,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 580,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.07,
+        "ctr": 1.9
+       },
+       {
+        "keyword": "straw sippy cup for 1 year old",
+        "spend": 16.42,
+        "sales": 0.0,
+        "clicks": 17,
+        "impressions": 1654,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 1.03
+       },
+       {
+        "keyword": "straw cups for toddlers 1-3 for milk",
+        "spend": 5.44,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 77,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.1,
-        "ctr": 6.49
-       },
-       {
-        "keyword": "straw cups for 1+ year old",
-        "spend": 8.92,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 158,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 5.06
-       },
-       {
-        "keyword": "straw cup toddler 1-3",
-        "spend": 8.14,
-        "sales": 0.0,
-        "clicks": 6,
         "impressions": 41,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.36,
-        "ctr": 14.63
+        "cpc": 1.09,
+        "ctr": 12.2
        },
        {
         "keyword": "straw cup for milk",
@@ -7709,92 +7709,37 @@ const FIN_DATA = {
         "ctr": 3.81
        },
        {
-        "keyword": "stainless steel sippy cups for baby",
-        "spend": 5.45,
+        "keyword": "straw bottle",
+        "spend": 9.59,
         "sales": 0.0,
-        "clicks": 4,
-        "impressions": 15,
+        "clicks": 11,
+        "impressions": 84,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.36,
-        "ctr": 26.67
-       },
-       {
-        "keyword": "stainless steel baby straw cup",
-        "spend": 10.34,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 217,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.48,
-        "ctr": 3.23
+        "cpc": 0.87,
+        "ctr": 13.1
        },
        {
         "keyword": "stainless steel baby sippy cup",
-        "spend": 11.94,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 377,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 2.92
-       },
-       {
-        "keyword": "stainless steel baby bottle",
-        "spend": 5.11,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 46,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.73,
-        "ctr": 15.22
-       },
-       {
-        "keyword": "squeeze and sip straw cup",
-        "spend": 10.46,
+        "spend": 11.18,
         "sales": 0.0,
         "clicks": 10,
-        "impressions": 1032,
+        "impressions": 330,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 0.97
-       },
-       {
-        "keyword": "spill proof toddler cup with straw",
-        "spend": 5.96,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 95,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.19,
-        "ctr": 5.26
+        "cpc": 1.12,
+        "ctr": 3.03
        },
        {
         "keyword": "spill proof straw cups for toddlers",
-        "spend": 11.42,
+        "spend": 10.73,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 1099,
+        "clicks": 11,
+        "impressions": 885,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 1.09
-       },
-       {
-        "keyword": "spill proof straw cups for babies",
-        "spend": 5.88,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 53,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.47,
-        "ctr": 7.55
+        "cpc": 0.98,
+        "ctr": 1.24
        },
        {
         "keyword": "slow flow straw cup",
@@ -7808,125 +7753,81 @@ const FIN_DATA = {
         "ctr": 11.94
        },
        {
-        "keyword": "sippy cups for milk 1+ year old",
-        "spend": 5.5,
+        "keyword": "sippy cups for toddlers 1-3 bedtime",
+        "spend": 6.98,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 13,
+        "clicks": 7,
+        "impressions": 71,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.1,
-        "ctr": 38.46
+        "cpc": 1.0,
+        "ctr": 9.86
        },
        {
         "keyword": "sippy cups for 1+ year old",
-        "spend": 14.37,
+        "spend": 13.35,
         "sales": 0.0,
-        "clicks": 15,
-        "impressions": 325,
+        "clicks": 14,
+        "impressions": 262,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.96,
-        "ctr": 4.62
+        "cpc": 0.95,
+        "ctr": 5.34
        },
        {
         "keyword": "sippy cup with weighted straw",
-        "spend": 15.78,
+        "spend": 13.2,
         "sales": 0.0,
-        "clicks": 19,
-        "impressions": 1007,
+        "clicks": 16,
+        "impressions": 872,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.83,
-        "ctr": 1.89
+        "cpc": 0.82,
+        "ctr": 1.83
        },
        {
         "keyword": "sippy cup stainless steel",
-        "spend": 10.21,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 160,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 5.62
-       },
-       {
-        "keyword": "sippy cup for babies",
-        "spend": 6.73,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 70,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 8.57
-       },
-       {
-        "keyword": "sippy cup for 12-18 months",
-        "spend": 8.02,
+        "spend": 7.41,
         "sales": 0.0,
         "clicks": 7,
-        "impressions": 38,
+        "impressions": 107,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.15,
-        "ctr": 18.42
+        "cpc": 1.06,
+        "ctr": 6.54
+       },
+       {
+        "keyword": "sippy cup for baby 6 months",
+        "spend": 8.46,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 72,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 11.11
        },
        {
         "keyword": "sippy cup baby",
-        "spend": 11.42,
+        "spend": 10.84,
         "sales": 0.0,
-        "clicks": 9,
-        "impressions": 159,
+        "clicks": 8,
+        "impressions": 180,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.27,
-        "ctr": 5.66
-       },
-       {
-        "keyword": "sippy bottle",
-        "spend": 13.16,
-        "sales": 0.0,
-        "clicks": 13,
-        "impressions": 569,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 2.28
+        "cpc": 1.35,
+        "ctr": 4.44
        },
        {
         "keyword": "sipping cups for toddlers 1-3",
-        "spend": 13.17,
+        "spend": 10.08,
         "sales": 0.0,
-        "clicks": 13,
-        "impressions": 248,
+        "clicks": 10,
+        "impressions": 179,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.01,
-        "ctr": 5.24
-       },
-       {
-        "keyword": "quark straw cup",
-        "spend": 9.99,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 149,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 7.38
-       },
-       {
-        "keyword": "pura sippy cup",
-        "spend": 8.25,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 196,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 4.08
+        "ctr": 5.59
        },
        {
         "keyword": "pura kiki stainless steel sippy cup",
@@ -7940,28 +7841,6 @@ const FIN_DATA = {
         "ctr": 6.06
        },
        {
-        "keyword": "owala baby cup",
-        "spend": 10.24,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 124,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 2.05,
-        "ctr": 4.03
-       },
-       {
-        "keyword": "open straw cup toddler",
-        "spend": 5.84,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 27,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.17,
-        "ctr": 18.52
-       },
-       {
         "keyword": "ola baby straw cup",
         "spend": 12.04,
         "sales": 0.0,
@@ -7973,48 +7852,48 @@ const FIN_DATA = {
         "ctr": 0.48
        },
        {
-        "keyword": "oberni sippy cups",
-        "spend": 10.41,
+        "keyword": "nuk bottles",
+        "spend": 9.45,
         "sales": 0.0,
-        "clicks": 15,
-        "impressions": 441,
+        "clicks": 19,
+        "impressions": 889,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.69,
-        "ctr": 3.4
-       },
-       {
-        "keyword": "nuuk sippy cups",
-        "spend": 5.85,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 41,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 14.63
-       },
-       {
-        "keyword": "nuk learner sippy cup",
-        "spend": 5.81,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 242,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.83,
-        "ctr": 2.89
+        "cpc": 0.5,
+        "ctr": 2.14
        },
        {
         "keyword": "nuk",
-        "spend": 10.21,
+        "spend": 8.37,
         "sales": 0.0,
-        "clicks": 16,
-        "impressions": 1025,
+        "clicks": 13,
+        "impressions": 1140,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.64,
-        "ctr": 1.56
+        "ctr": 1.14
+       },
+       {
+        "keyword": "non toxic toddler cups",
+        "spend": 6.65,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 52,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 13.46
+       },
+       {
+        "keyword": "non toxic straw cups for toddlers 1-3",
+        "spend": 5.02,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 26,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 19.23
        },
        {
         "keyword": "non toxic sippy cups for toddlers 1-3",
@@ -8028,158 +7907,125 @@ const FIN_DATA = {
         "ctr": 23.33
        },
        {
-        "keyword": "no valve straw cup toddler",
-        "spend": 11.52,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 1201,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.15,
-        "ctr": 0.83
-       },
-       {
-        "keyword": "no spill straw cup",
-        "spend": 6.51,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 1968,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.3,
-        "ctr": 0.25
-       },
-       {
-        "keyword": "no leak straw cups for toddlers 1-3",
-        "spend": 8.52,
+        "keyword": "mushie straw cup",
+        "spend": 5.75,
         "sales": 0.0,
         "clicks": 8,
-        "impressions": 80,
+        "impressions": 1129,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 10.0
+        "cpc": 0.72,
+        "ctr": 0.71
        },
        {
-        "keyword": "munchkin perfect angle straw cup",
-        "spend": 9.64,
+        "keyword": "moonkie straw cup",
+        "spend": 12.69,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 1015,
+        "clicks": 13,
+        "impressions": 2989,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.96,
-        "ctr": 0.99
+        "cpc": 0.98,
+        "ctr": 0.43
        },
        {
-        "keyword": "moyuum straw cup",
-        "spend": 9.63,
+        "keyword": "milk sippy cup for toddlers 1-3",
+        "spend": 32.63,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 261,
+        "clicks": 31,
+        "impressions": 790,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.8,
-        "ctr": 4.6
+        "cpc": 1.05,
+        "ctr": 3.92
        },
        {
-        "keyword": "milk cups for toddlers 1-3",
-        "spend": 10.26,
+        "keyword": "milk cup",
+        "spend": 9.49,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 202,
+        "clicks": 9,
+        "impressions": 204,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.05,
+        "ctr": 4.41
+       },
+       {
+        "keyword": "grosmimi straw cup 12+ months",
+        "spend": 6.2,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 69,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.03,
-        "ctr": 4.95
+        "ctr": 8.7
        },
        {
-        "keyword": "milk cup for 1+ year old",
-        "spend": 8.42,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 68,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 13.24
-       },
-       {
-        "keyword": "learner straw cup",
-        "spend": 8.86,
+        "keyword": "grosmimi stainless",
+        "spend": 6.87,
         "sales": 0.0,
         "clicks": 7,
-        "impressions": 183,
+        "impressions": 27,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.27,
-        "ctr": 3.83
+        "cpc": 0.98,
+        "ctr": 25.93
        },
        {
-        "keyword": "leak proof baby straw cup",
-        "spend": 6.15,
+        "keyword": "gosmini cup straw",
+        "spend": 14.83,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 601,
+        "clicks": 13,
+        "impressions": 118,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.23,
-        "ctr": 0.83
+        "cpc": 1.14,
+        "ctr": 11.02
        },
        {
-        "keyword": "glasses for baby milk 1 year",
-        "spend": 5.7,
+        "keyword": "glass sippy cup",
+        "spend": 10.63,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 40,
+        "clicks": 13,
+        "impressions": 342,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.81,
-        "ctr": 17.5
+        "cpc": 0.82,
+        "ctr": 3.8
        },
        {
-        "keyword": "glass sippy cups for babies",
-        "spend": 5.15,
+        "keyword": "geosmimi straw cup",
+        "spend": 7.45,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 109,
+        "clicks": 8,
+        "impressions": 31,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 5.5
+        "cpc": 0.93,
+        "ctr": 25.81
        },
        {
-        "keyword": "glass sippy cups",
-        "spend": 5.19,
+        "keyword": "evorie straw cup stainless steel",
+        "spend": 10.42,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 60,
+        "clicks": 12,
+        "impressions": 271,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.87,
-        "ctr": 10.0
+        "ctr": 4.43
        },
        {
-        "keyword": "first water cup for baby",
-        "spend": 6.64,
+        "keyword": "dr isla sippy cup",
+        "spend": 22.14,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 77,
+        "clicks": 23,
+        "impressions": 912,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 7.79
-       },
-       {
-        "keyword": "elk and friends glass straw cup",
-        "spend": 5.31,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 546,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 0.92
+        "cpc": 0.96,
+        "ctr": 2.52
        },
        {
         "keyword": "dr browns weighted straw cup",
@@ -8194,333 +8040,278 @@ const FIN_DATA = {
        },
        {
         "keyword": "dr browns straw cup conversion kit",
-        "spend": 8.84,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 3439,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.88,
-        "ctr": 0.29
-       },
-       {
-        "keyword": "cups for babies 1 to 2 years",
-        "spend": 8.31,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 327,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.04,
-        "ctr": 2.45
-       },
-       {
-        "keyword": "cup with straw for toddler",
-        "spend": 6.53,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 170,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 3.53
-       },
-       {
-        "keyword": "cup with lid and straw",
-        "spend": 6.21,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 2159,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 0.32
-       },
-       {
-        "keyword": "cup baby",
-        "spend": 5.4,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 12,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.35,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "bottles for toddlers 1-3",
-        "spend": 21.91,
-        "sales": 0.0,
-        "clicks": 24,
-        "impressions": 1008,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 2.38
-       },
-       {
-        "keyword": "bottles for babies from 12 to 24 months",
-        "spend": 41.76,
-        "sales": 0.0,
-        "clicks": 50,
-        "impressions": 621,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 8.05
-       },
-       {
-        "keyword": "bottles for 3 year-old kids",
-        "spend": 9.56,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 38,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.87,
-        "ctr": 28.95
-       },
-       {
-        "keyword": "bottle for milk 1 year old",
-        "spend": 5.15,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 12,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 41.67
-       },
-       {
-        "keyword": "beaba straw cup",
-        "spend": 7.9,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 57,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.32,
-        "ctr": 10.53
-       },
-       {
-        "keyword": "baby tumbler",
-        "spend": 5.51,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 37,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.1,
-        "ctr": 13.51
-       },
-       {
-        "keyword": "baby transition cup",
-        "spend": 7.52,
+        "spend": 8.08,
         "sales": 0.0,
         "clicks": 9,
-        "impressions": 94,
+        "impressions": 3209,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 9.57
+        "cpc": 0.9,
+        "ctr": 0.28
        },
        {
-        "keyword": "baby straw sippy cup",
-        "spend": 5.63,
+        "keyword": "dr brown straw bottle",
+        "spend": 6.58,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 655,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 0.92
-       },
-       {
-        "keyword": "baby straw cup to go",
-        "spend": 5.02,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 14,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.26,
-        "ctr": 28.57
-       },
-       {
-        "keyword": "baby straw cup spill proof",
-        "spend": 5.83,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 63,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.17,
-        "ctr": 7.94
-       },
-       {
-        "keyword": "baby stainless steel straw cup",
-        "spend": 6.73,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 20,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.35,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "baby girl straw cup",
-        "spend": 5.56,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 135,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 3.7
-       },
-       {
-        "keyword": "baby first sippy cup",
-        "spend": 14.59,
-        "sales": 0.0,
-        "clicks": 16,
-        "impressions": 392,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 4.08
-       },
-       {
-        "keyword": "baby drinking cups 6-12 months",
-        "spend": 5.34,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 42,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 11.9
-       },
-       {
-        "keyword": "baby cups 6-12 months",
-        "spend": 23.78,
-        "sales": 0.0,
-        "clicks": 25,
-        "impressions": 1010,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 2.48
-       },
-       {
-        "keyword": "baby bottle straw cups",
-        "spend": 7.96,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 1030,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 0.78
-       },
-       {
-        "keyword": "b0f22q4vqk",
-        "spend": 6.6,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 173,
+        "impressions": 278,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.1,
-        "ctr": 3.47
+        "ctr": 2.16
        },
        {
-        "keyword": "b0d9m49kls",
-        "spend": 9.3,
+        "keyword": "cups for 2 year-old kids",
+        "spend": 11.9,
         "sales": 0.0,
-        "clicks": 11,
-        "impressions": 194,
+        "clicks": 12,
+        "impressions": 228,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.99,
+        "ctr": 5.26
+       },
+       {
+        "keyword": "cups for 1 year-old babies",
+        "spend": 5.07,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 60,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 8.33
+       },
+       {
+        "keyword": "bottles for children 2 years",
+        "spend": 11.01,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 99,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.85,
-        "ctr": 5.67
+        "ctr": 13.13
        },
        {
-        "keyword": "b0c7699wjt",
-        "spend": 11.48,
+        "keyword": "bottles for 3 year-old kids",
+        "spend": 8.46,
         "sales": 0.0,
-        "clicks": 14,
-        "impressions": 574,
+        "clicks": 10,
+        "impressions": 34,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.82,
-        "ctr": 2.44
+        "cpc": 0.85,
+        "ctr": 29.41
        },
        {
-        "keyword": "b0842d5z17",
-        "spend": 5.05,
+        "keyword": "bottle with straw for toddler",
+        "spend": 5.35,
         "sales": 0.0,
-        "clicks": 9,
-        "impressions": 184,
+        "clicks": 5,
+        "impressions": 36,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.56,
-        "ctr": 4.89
+        "cpc": 1.07,
+        "ctr": 13.89
        },
        {
-        "keyword": "b00dyoqjv8",
-        "spend": 5.82,
+        "keyword": "bottle for toddlers 1-3",
+        "spend": 16.41,
         "sales": 0.0,
-        "clicks": 15,
-        "impressions": 533,
+        "clicks": 17,
+        "impressions": 400,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 4.25
+       },
+       {
+        "keyword": "beaba straw cup",
+        "spend": 8.9,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 65,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.27,
+        "ctr": 10.77
+       },
+       {
+        "keyword": "baby water sippy cup",
+        "spend": 7.75,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 42,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.11,
+        "ctr": 16.67
+       },
+       {
+        "keyword": "baby transition cup",
+        "spend": 10.81,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 84,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.83,
+        "ctr": 15.48
+       },
+       {
+        "keyword": "baby straw milk cup",
+        "spend": 14.61,
+        "sales": 0.0,
+        "clicks": 16,
+        "impressions": 3131,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.91,
+        "ctr": 0.51
+       },
+       {
+        "keyword": "baby sippy cups",
+        "spend": 6.25,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 263,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.04,
+        "ctr": 2.28
+       },
+       {
+        "keyword": "baby hydrojug",
+        "spend": 6.86,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 90,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 6.67
+       },
+       {
+        "keyword": "baby feeding essentials",
+        "spend": 5.52,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 71,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 9.86
+       },
+       {
+        "keyword": "baby cups 6-12 months+",
+        "spend": 6.58,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 58,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.1,
+        "ctr": 10.34
+       },
+       {
+        "keyword": "baby cups 6-12 months",
+        "spend": 28.99,
+        "sales": 0.0,
+        "clicks": 30,
+        "impressions": 1059,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 2.83
+       },
+       {
+        "keyword": "baby bottle transition cup for milk",
+        "spend": 5.25,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 18,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.05,
+        "ctr": 27.78
+       },
+       {
+        "keyword": "baby bottle 1 year",
+        "spend": 5.02,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 11,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 45.45
+       },
+       {
+        "keyword": "b0ct3xv2mc",
+        "spend": 5.06,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 135,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.39,
-        "ctr": 2.81
+        "ctr": 9.63
        },
        {
-        "keyword": "360 cups for toddlers",
-        "spend": 10.7,
+        "keyword": "b0c7699wjt",
+        "spend": 10.9,
         "sales": 0.0,
         "clicks": 13,
-        "impressions": 386,
+        "impressions": 572,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.82,
-        "ctr": 3.37
+        "cpc": 0.84,
+        "ctr": 2.27
        },
        {
-        "keyword": "12 month old water bottle",
-        "spend": 6.26,
+        "keyword": "b07tt29mp9",
+        "spend": 5.01,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 43,
+        "clicks": 5,
+        "impressions": 56,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 16.28
+        "cpc": 1.0,
+        "ctr": 8.93
        },
        {
-        "keyword": "12 month old cup",
-        "spend": 7.5,
+        "keyword": "b box straw sippy cup",
+        "spend": 10.18,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 55,
+        "clicks": 8,
+        "impressions": 592,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.25,
-        "ctr": 10.91
+        "cpc": 1.27,
+        "ctr": 1.35
        },
        {
-        "keyword": "1 year old water cup",
-        "spend": 9.82,
+        "keyword": "6 month old sippy cup",
+        "spend": 7.21,
         "sales": 0.0,
-        "clicks": 9,
-        "impressions": 118,
+        "clicks": 8,
+        "impressions": 79,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 7.63
+        "cpc": 0.9,
+        "ctr": 10.13
+       },
+       {
+        "keyword": "1 year old straw cup",
+        "spend": 17.5,
+        "sales": 0.0,
+        "clicks": 17,
+        "impressions": 300,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.03,
+        "ctr": 5.67
        },
        {
         "keyword": "1 year old milk cup",
@@ -8534,103 +8325,301 @@ const FIN_DATA = {
         "ctr": 14.63
        },
        {
-        "keyword": "1 year old cups",
-        "spend": 9.27,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 117,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 7.69
-       },
-       {
-        "keyword": "1 year old cup",
-        "spend": 14.42,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 264,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 5.3
-       },
-       {
-        "keyword": "1 year old bottle",
-        "spend": 7.18,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 99,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 8.08
-       },
-       {
-        "keyword": "zak leak proof straw cup",
-        "spend": 6.57,
+        "keyword": "1 year old baby milk tumbler",
+        "spend": 5.89,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 1383,
+        "impressions": 109,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 0.43
+        "cpc": 0.98,
+        "ctr": 5.5
        },
        {
-        "keyword": "weighted straw cup baby",
-        "spend": 29.14,
+        "keyword": "whole milk transition straw cup",
+        "spend": 5.71,
         "sales": 0.0,
-        "clicks": 32,
-        "impressions": 3411,
+        "clicks": 6,
+        "impressions": 75,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 0.94
+        "cpc": 0.95,
+        "ctr": 8.0
+       },
+       {
+        "keyword": "valve free straw cup baby",
+        "spend": 5.47,
+        "sales": 0.0,
+        "clicks": 4,
+        "impressions": 47,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.37,
+        "ctr": 8.51
+       },
+       {
+        "keyword": "transitioning bottles for toddlers",
+        "spend": 5.57,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 37,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.93,
+        "ctr": 16.22
        },
        {
         "keyword": "transition sippy cup",
-        "spend": 33.18,
+        "spend": 28.72,
         "sales": 0.0,
-        "clicks": 39,
-        "impressions": 2905,
+        "clicks": 34,
+        "impressions": 2774,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 1.34
+        "cpc": 0.84,
+        "ctr": 1.23
        },
        {
-        "keyword": "toddler straw cup with lid",
-        "spend": 9.94,
+        "keyword": "trainer cup for 1 year old baby",
+        "spend": 18.51,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 203,
+        "clicks": 19,
+        "impressions": 454,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.99,
-        "ctr": 4.93
+        "cpc": 0.97,
+        "ctr": 4.19
        },
        {
-        "keyword": "toddler straw cup for milk",
-        "spend": 8.42,
+        "keyword": "toddler water bottles",
+        "spend": 6.87,
         "sales": 0.0,
         "clicks": 7,
-        "impressions": 198,
+        "impressions": 205,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.2,
-        "ctr": 3.54
+        "cpc": 0.98,
+        "ctr": 3.41
        },
        {
         "keyword": "toddler sippy cups 1+ year old",
-        "spend": 15.49,
+        "spend": 19.77,
         "sales": 0.0,
-        "clicks": 17,
-        "impressions": 517,
+        "clicks": 22,
+        "impressions": 579,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.9,
+        "ctr": 3.8
+       },
+       {
+        "keyword": "strawcups for toddlers 1-3",
+        "spend": 9.26,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 81,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.03,
+        "ctr": 11.11
+       },
+       {
+        "keyword": "straw cup with handles",
+        "spend": 8.65,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 140,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.08,
+        "ctr": 5.71
+       },
+       {
+        "keyword": "stainless steel weighted straw cup",
+        "spend": 12.47,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 279,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.13,
+        "ctr": 3.94
+       },
+       {
+        "keyword": "stainless steel toddler cups",
+        "spend": 15.26,
+        "sales": 0.0,
+        "clicks": 16,
+        "impressions": 439,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 3.64
+       },
+       {
+        "keyword": "stainless steel grosmimi straw cup",
+        "spend": 5.0,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 56,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 8.93
+       },
+       {
+        "keyword": "squeeze and sip straw cup",
+        "spend": 11.22,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 1210,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 0.91
+       },
+       {
+        "keyword": "sippy bottle",
+        "spend": 13.16,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 569,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 2.28
+       },
+       {
+        "keyword": "owala kids water bottle",
+        "spend": 22.63,
+        "sales": 0.0,
+        "clicks": 63,
+        "impressions": 3979,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.36,
+        "ctr": 1.58
+       },
+       {
+        "keyword": "nuk straw cup 12 months",
+        "spend": 5.92,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 74,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.99,
+        "ctr": 8.11
+       },
+       {
+        "keyword": "munchkin simple clean straw cup",
+        "spend": 5.61,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 174,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.93,
+        "ctr": 3.45
+       },
+       {
+        "keyword": "milk sippy cup for 1 year old",
+        "spend": 7.03,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 133,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 5.26
+       },
+       {
+        "keyword": "learner straw cup",
+        "spend": 8.86,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 183,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.27,
+        "ctr": 3.83
+       },
+       {
+        "keyword": "kids straw cups",
+        "spend": 8.91,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 1481,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 0.68
+       },
+       {
+        "keyword": "infant sippy cups 6-12 months",
+        "spend": 7.29,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 208,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.91,
-        "ctr": 3.29
+        "ctr": 3.85
+       },
+       {
+        "keyword": "glass straw cup baby",
+        "spend": 38.12,
+        "sales": 0.0,
+        "clicks": 28,
+        "impressions": 4059,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.36,
+        "ctr": 0.69
+       },
+       {
+        "keyword": "glass sippy cups for babies",
+        "spend": 7.1,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 114,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 7.02
+       },
+       {
+        "keyword": "bottles for toddlers 1-3",
+        "spend": 23.08,
+        "sales": 0.0,
+        "clicks": 25,
+        "impressions": 809,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 3.09
+       },
+       {
+        "keyword": "bottles for babies from 12 to 24 months",
+        "spend": 40.27,
+        "sales": 0.0,
+        "clicks": 49,
+        "impressions": 589,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.82,
+        "ctr": 8.32
+       },
+       {
+        "keyword": "baby stainless steel water bottle",
+        "spend": 7.52,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 49,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.25,
+        "ctr": 12.24
        }
       ]
      },
@@ -8659,6 +8648,17 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
+        "keyword": "reflux pillow for baby",
+        "spend": 0.79,
+        "sales": 54.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 69.49,
+        "cpc": 0.79,
+        "ctr": 50.0
+       },
+       {
         "keyword": "b0g4dss1g8",
         "spend": 0.5,
         "sales": 24.6,
@@ -8670,26 +8670,15 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "rice cakes",
-        "spend": 1.56,
-        "sales": 73.8,
-        "clicks": 2,
-        "impressions": 16,
+        "keyword": "b0hct3sv51",
+        "spend": 0.71,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 6,
         "purchases": 1,
-        "roas": 47.31,
-        "cpc": 0.78,
-        "ctr": 12.5
-       },
-       {
-        "keyword": "reflux pillow for baby",
-        "spend": 1.76,
-        "sales": 54.9,
-        "clicks": 2,
-        "impressions": 18,
-        "purchases": 1,
-        "roas": 31.19,
-        "cpc": 0.88,
-        "ctr": 11.11
+        "roas": 34.65,
+        "cpc": 0.71,
+        "ctr": 16.67
        },
        {
         "keyword": "low calorie high volume snacks",
@@ -8701,6 +8690,17 @@ const FIN_DATA = {
         "roas": 31.14,
         "cpc": 0.79,
         "ctr": 50.0
+       },
+       {
+        "keyword": "microwavable sticky rice",
+        "spend": 0.79,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 31.14,
+        "cpc": 0.79,
+        "ctr": 16.67
        },
        {
         "keyword": "japanese premium rice",
@@ -8747,6 +8747,17 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
+        "keyword": "naelae rice crackers",
+        "spend": 1.07,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 22.99,
+        "cpc": 1.07,
+        "ctr": 100.0
+       },
+       {
         "keyword": "떡뻐ㅇ",
         "spend": 1.07,
         "sales": 24.6,
@@ -8759,17 +8770,6 @@ const FIN_DATA = {
        },
        {
         "keyword": "baby rice cracker korean",
-        "spend": 1.07,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 22.99,
-        "cpc": 1.07,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "naelae rice crackers",
         "spend": 1.07,
         "sales": 24.6,
         "clicks": 1,
@@ -8824,17 +8824,6 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "b0hlp1bh43",
-        "spend": 2.24,
-        "sales": 24.6,
-        "clicks": 2,
-        "impressions": 9,
-        "purchases": 1,
-        "roas": 10.98,
-        "cpc": 1.12,
-        "ctr": 22.22
-       },
-       {
         "keyword": "b0f98fdd6w",
         "spend": 2.24,
         "sales": 24.6,
@@ -8846,37 +8835,26 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
-        "keyword": "b0g3myqvbd",
-        "spend": 4.81,
-        "sales": 49.2,
-        "clicks": 5,
-        "impressions": 113,
-        "purchases": 2,
-        "roas": 10.23,
-        "cpc": 0.96,
-        "ctr": 4.42
+        "keyword": "b0hlp1bh43",
+        "spend": 2.24,
+        "sales": 24.6,
+        "clicks": 2,
+        "impressions": 9,
+        "purchases": 1,
+        "roas": 10.98,
+        "cpc": 1.12,
+        "ctr": 22.22
        },
        {
-        "keyword": "rice cake snacks",
-        "spend": 2.56,
+        "keyword": "b0g3myqvbd",
+        "spend": 2.83,
         "sales": 24.6,
         "clicks": 3,
-        "impressions": 26,
+        "impressions": 93,
         "purchases": 1,
-        "roas": 9.61,
-        "cpc": 0.85,
-        "ctr": 11.54
-       },
-       {
-        "keyword": "rice puffs",
-        "spend": 5.63,
-        "sales": 49.2,
-        "clicks": 5,
-        "impressions": 87,
-        "purchases": 2,
-        "roas": 8.74,
-        "cpc": 1.13,
-        "ctr": 5.75
+        "roas": 8.69,
+        "cpc": 0.94,
+        "ctr": 3.23
        },
        {
         "keyword": "unsalted rice cakes",
@@ -8902,14 +8880,47 @@ const FIN_DATA = {
        },
        {
         "keyword": "떡뻥",
-        "spend": 11.85,
+        "spend": 9.87,
         "sales": 73.8,
-        "clicks": 12,
-        "impressions": 80,
+        "clicks": 10,
+        "impressions": 65,
         "purchases": 3,
-        "roas": 6.23,
+        "roas": 7.48,
         "cpc": 0.99,
-        "ctr": 15.0
+        "ctr": 15.38
+       },
+       {
+        "keyword": "rice puffs",
+        "spend": 3.33,
+        "sales": 24.6,
+        "clicks": 3,
+        "impressions": 57,
+        "purchases": 1,
+        "roas": 7.39,
+        "cpc": 1.11,
+        "ctr": 5.26
+       },
+       {
+        "keyword": "rice cake snacks",
+        "spend": 4.4,
+        "sales": 24.6,
+        "clicks": 5,
+        "impressions": 31,
+        "purchases": 1,
+        "roas": 5.59,
+        "cpc": 0.88,
+        "ctr": 16.13
+       },
+       {
+        "keyword": "rice cracker snacks",
+        "spend": 4.48,
+        "sales": 24.6,
+        "clicks": 4,
+        "impressions": 622,
+        "purchases": 1,
+        "roas": 5.49,
+        "cpc": 1.12,
+        "ctr": 0.64
        },
        {
         "keyword": "rice snacks",
@@ -8924,25 +8935,14 @@ const FIN_DATA = {
        },
        {
         "keyword": "baby snacks",
-        "spend": 16.24,
+        "spend": 17.02,
         "sales": 71.34,
-        "clicks": 15,
-        "impressions": 1161,
+        "clicks": 16,
+        "impressions": 1343,
         "purchases": 3,
-        "roas": 4.39,
-        "cpc": 1.08,
-        "ctr": 1.29
-       },
-       {
-        "keyword": "rice cracker snacks",
-        "spend": 6.39,
-        "sales": 24.6,
-        "clicks": 6,
-        "impressions": 728,
-        "purchases": 1,
-        "roas": 3.85,
+        "roas": 4.19,
         "cpc": 1.06,
-        "ctr": 0.82
+        "ctr": 1.19
        },
        {
         "keyword": "b0hd9nftqq",
@@ -8957,36 +8957,47 @@ const FIN_DATA = {
        },
        {
         "keyword": "pop rice snack",
-        "spend": 8.63,
+        "spend": 12.3,
         "sales": 24.6,
-        "clicks": 8,
-        "impressions": 483,
+        "clicks": 12,
+        "impressions": 617,
         "purchases": 1,
-        "roas": 2.85,
-        "cpc": 1.08,
-        "ctr": 1.66
+        "roas": 2.0,
+        "cpc": 1.03,
+        "ctr": 1.94
        },
        {
         "keyword": "rice crackers",
-        "spend": 38.09,
+        "spend": 44.27,
         "sales": 73.8,
-        "clicks": 33,
-        "impressions": 9127,
+        "clicks": 38,
+        "impressions": 9362,
         "purchases": 3,
-        "roas": 1.94,
-        "cpc": 1.15,
-        "ctr": 0.36
+        "roas": 1.67,
+        "cpc": 1.16,
+        "ctr": 0.41
        },
        {
-        "keyword": "thin rice cakes",
-        "spend": 5.06,
+        "keyword": "rice cracker",
+        "spend": 16.14,
+        "sales": 24.6,
+        "clicks": 14,
+        "impressions": 1069,
+        "purchases": 1,
+        "roas": 1.52,
+        "cpc": 1.15,
+        "ctr": 1.31
+       },
+       {
+        "keyword": "tiny frozen rice dessert",
+        "spend": 1.07,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 400,
+        "clicks": 1,
+        "impressions": 1,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 1.5
+        "cpc": 1.07,
+        "ctr": 100.0
        },
        {
         "keyword": "rice paper chips",
@@ -8998,6 +9009,699 @@ const FIN_DATA = {
         "roas": 0.0,
         "cpc": 1.1,
         "ctr": 66.67
+       },
+       {
+        "keyword": "popped rice",
+        "spend": 2.28,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 7,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 28.57
+       },
+       {
+        "keyword": "mango sticky rice",
+        "spend": 1.93,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 8,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.96,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "low calories korean lolipop",
+        "spend": 1.07,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.07,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "low calorie snacks",
+        "spend": 16.33,
+        "sales": 0.0,
+        "clicks": 20,
+        "impressions": 203,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.82,
+        "ctr": 9.85
+       },
+       {
+        "keyword": "b0h2yjg22b",
+        "spend": 2.24,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 66.67
+       },
+       {
+        "keyword": "b0h24wmjdn",
+        "spend": 3.36,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 150,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 2.0
+       },
+       {
+        "keyword": "b0gxzpq4r2",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "b0g4t1shrr",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 7,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 14.29
+       },
+       {
+        "keyword": "b0fqhx4qz2",
+        "spend": 1.97,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 17,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.66,
+        "ctr": 17.65
+       },
+       {
+        "keyword": "b0fn4qrgzw",
+        "spend": 4.16,
+        "sales": 0.0,
+        "clicks": 4,
+        "impressions": 213,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.04,
+        "ctr": 1.88
+       },
+       {
+        "keyword": "b0f9y6dz34",
+        "spend": 7.28,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 455,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.04,
+        "ctr": 1.54
+       },
+       {
+        "keyword": "b0f9y5ct63",
+        "spend": 8.96,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 405,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 1.98
+       },
+       {
+        "keyword": "b0f96gmskf",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 16,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 6.25
+       },
+       {
+        "keyword": "b0f94r694j",
+        "spend": 6.72,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 335,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 1.79
+       },
+       {
+        "keyword": "b0dwt4g82b",
+        "spend": 0.5,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.5,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0dmvwcyc4",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b0d2z4md36",
+        "spend": 0.5,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.5,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0bzhvzswq",
+        "spend": 7.76,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 472,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.11,
+        "ctr": 1.48
+       },
+       {
+        "keyword": "b09pqcfh6s",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 19,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 5.26
+       },
+       {
+        "keyword": "b09k52nwdy",
+        "spend": 2.24,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 5,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 40.0
+       },
+       {
+        "keyword": "b07mxmz9z6",
+        "spend": 2.24,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 66.67
+       },
+       {
+        "keyword": "b00lbiva2m",
+        "spend": 0.56,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.56,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "pop corners",
+        "spend": 1.15,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.15,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "organic baby snacks 6+ months",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 12,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 8.33
+       },
+       {
+        "keyword": "b0hfk3gxzk",
+        "spend": 0.34,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.34,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0h8d4l823",
+        "spend": 0.34,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.34,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0c888dmrr",
+        "spend": 0.74,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 17,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.74,
+        "ctr": 5.88
+       },
+       {
+        "keyword": "b0bfg6d2vm",
+        "spend": 0.34,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.34,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b09qrhy95g",
+        "spend": 0.65,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.65,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b09knxsmpp",
+        "spend": 0.23,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.23,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b01js58s42",
+        "spend": 0.58,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.58,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b01hrekv32",
+        "spend": 0.98,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 12,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.49,
+        "ctr": 16.67
+       },
+       {
+        "keyword": "b01et1l3g0",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b00m0dwqyi",
+        "spend": 0.75,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.75,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "almohada para alimentar a bebes",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "稻香村糕点",
+        "spend": 0.84,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "rice rolls",
+        "spend": 0.79,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "rice flakes",
+        "spend": 0.79,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.79,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "japanese rice crackers",
+        "spend": 7.88,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 1034,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.88,
+        "ctr": 0.87
+       },
+       {
+        "keyword": "b0hm5bm39v",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0g5xs69gl",
+        "spend": 1.12,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 8,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.56,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0f14xns3w",
+        "spend": 0.5,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.5,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0dsfvlv4x",
+        "spend": 1.06,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 8,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 12.5
+       },
+       {
+        "keyword": "b0cmq1rstb",
+        "spend": 0.5,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.5,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "puffed rice",
+        "spend": 24.79,
+        "sales": 0.0,
+        "clicks": 22,
+        "impressions": 2832,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.13,
+        "ctr": 0.78
+       },
+       {
+        "keyword": "korean rice snacks",
+        "spend": 0.52,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 43,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.52,
+        "ctr": 2.33
+       },
+       {
+        "keyword": "bubu arare rice pearls",
+        "spend": 3.45,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 7,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.15,
+        "ctr": 42.86
+       },
+       {
+        "keyword": "bottles for breastfeeding babies",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 20.0
+       },
+       {
+        "keyword": "baby snack",
+        "spend": 6.38,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 855,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 0.7
+       },
+       {
+        "keyword": "baby lounger pillow",
+        "spend": 2.16,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 30,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.72,
+        "ctr": 10.0
+       },
+       {
+        "keyword": "b0hrjlzsjy",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0hdfxz5wb",
+        "spend": 0.92,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0h7tlnqt8",
+        "spend": 0.91,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 3,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.91,
+        "ctr": 33.33
+       },
+       {
+        "keyword": "b0g6417bm1",
+        "spend": 0.78,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.78,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0g1hql8zc",
+        "spend": 2.64,
+        "sales": 0.0,
+        "clicks": 3,
+        "impressions": 14,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.88,
+        "ctr": 21.43
+       },
+       {
+        "keyword": "b0fnqt66t7",
+        "spend": 0.65,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.65,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b0fmyrcccj",
+        "spend": 0.87,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.87,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b0flnhr7q4",
+        "spend": 1.72,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 4,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.86,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b0cjclhsxv",
+        "spend": 1.38,
+        "sales": 0.0,
+        "clicks": 2,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.69,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b08xq6z81d",
+        "spend": 0.97,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 50.0
+       },
+       {
+        "keyword": "b08wr3c5fc",
+        "spend": 0.91,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.91,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "b01j94k9oy",
+        "spend": 0.56,
+        "sales": 0.0,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.56,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "thin rice cakes",
+        "spend": 4.18,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 352,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 1.42
        },
        {
         "keyword": "rice chips",
@@ -9020,811 +9724,85 @@ const FIN_DATA = {
         "roas": 0.0,
         "cpc": 0.89,
         "ctr": 7.69
-       },
-       {
-        "keyword": "low fat crackers",
-        "spend": 0.84,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "fried rice pouches",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "crispy rice sticks for lettuce wraps",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "b0hpmc93qz",
-        "spend": 1.98,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 15,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.99,
-        "ctr": 13.33
-       },
-       {
-        "keyword": "b0hkf9nl9k",
-        "spend": 0.56,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.56,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "b0h93zn5sv",
-        "spend": 3.02,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 93,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 3.23
-       },
-       {
-        "keyword": "b0h89zl2h6",
-        "spend": 2.58,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 43,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.52,
-        "ctr": 11.63
-       },
-       {
-        "keyword": "b0g4n852mn",
-        "spend": 0.42,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.42,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "b0fvghbn6k",
-        "spend": 1.63,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 8,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.82,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "b0fr7qb6sl",
-        "spend": 5.6,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 84,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 5.95
-       },
-       {
-        "keyword": "b0d186f2j6",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0bzhvzswq",
-        "spend": 5.52,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 400,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.1,
-        "ctr": 1.25
-       },
-       {
-        "keyword": "b0bgxcxgrf",
-        "spend": 0.56,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.56,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b09k52nwdy",
-        "spend": 2.24,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 5,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 40.0
-       },
-       {
-        "keyword": "b09j9xjcnr",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b08vw8rtrs",
-        "spend": 2.24,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 5,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 40.0
-       },
-       {
-        "keyword": "b00jqkitp8",
-        "spend": 1.36,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 70,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.68,
-        "ctr": 2.86
-       },
-       {
-        "keyword": "puffed snacks",
-        "spend": 3.52,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 83,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.17,
-        "ctr": 3.61
-       },
-       {
-        "keyword": "b0hg7m1fzd",
-        "spend": 0.34,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.34,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0fzm6kwlr",
-        "spend": 0.62,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 7,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.31,
-        "ctr": 28.57
-       },
-       {
-        "keyword": "b0fqhx4qz2",
-        "spend": 3.09,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 21,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.77,
-        "ctr": 19.05
-       },
-       {
-        "keyword": "b0f23mpvkq",
-        "spend": 0.42,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.42,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0d4b357f1",
-        "spend": 0.39,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.39,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b09b71r5yk",
-        "spend": 0.56,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.56,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b08yjh4bv1",
-        "spend": 0.97,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b08czch216",
-        "spend": 0.34,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.34,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "organic mini sea salt rice cakes",
-        "spend": 0.84,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 0,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 0
-       },
-       {
-        "keyword": "big xl tteok rice cakes korean",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0h8b8cbgq",
-        "spend": 0.9,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 5,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "b0h1ltfdj3",
-        "spend": 1.01,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 135,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 0.74
-       },
-       {
-        "keyword": "b0g3mzx6dx",
-        "spend": 1.98,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 48,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.99,
-        "ctr": 4.17
-       },
-       {
-        "keyword": "b0fvkq1yy4",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0f9y5ct63",
-        "spend": 8.96,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 404,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 1.98
-       },
-       {
-        "keyword": "b0f5wf3qyj",
-        "spend": 0.99,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 22,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.99,
-        "ctr": 4.55
-       },
-       {
-        "keyword": "b0bycsqs4l",
-        "spend": 11.74,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 1686,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 0.71
-       },
-       {
-        "keyword": "b011575ql4",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b00lmgow4q",
-        "spend": 1.62,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 47,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.81,
-        "ctr": 4.26
-       },
-       {
-        "keyword": "b000fqsi3u",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 5,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "rice krispies",
-        "spend": 2.36,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 74,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 4.05
-       },
-       {
-        "keyword": "puffed rice",
-        "spend": 22.65,
-        "sales": 0.0,
-        "clicks": 20,
-        "impressions": 2336,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 0.86
-       },
-       {
-        "keyword": "mochi rice snack",
-        "spend": 1.0,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 5,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 20.0
-       },
-       {
-        "keyword": "baby bottle",
-        "spend": 6.4,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 183,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.8,
-        "ctr": 4.37
-       },
-       {
-        "keyword": "b0gs6rjjmk",
-        "spend": 0.46,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.46,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "b0gckd66vg",
-        "spend": 0.65,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.65,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0fp2bv7by",
-        "spend": 3.53,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 31,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.71,
-        "ctr": 16.13
-       },
-       {
-        "keyword": "b0dwsdjjn1",
-        "spend": 2.27,
-        "sales": 0.0,
-        "clicks": 3,
-        "impressions": 41,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.76,
-        "ctr": 7.32
-       },
-       {
-        "keyword": "b0dhtr1ztv",
-        "spend": 1.3,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.65,
-        "ctr": 66.67
-       },
-       {
-        "keyword": "b0d7hgfvcm",
-        "spend": 3.36,
-        "sales": 0.0,
-        "clicks": 4,
-        "impressions": 18,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 22.22
-       },
-       {
-        "keyword": "b07zdkh6rd",
-        "spend": 0.26,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.26,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "rice vermicelli",
-        "spend": 1.07,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "mamuko",
-        "spend": 0.84,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "healthy rice crackers individual packs",
-        "spend": 0.79,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "h mart korean grocery",
-        "spend": 1.07,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "dehydrated rice flakes",
-        "spend": 1.07,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "chinese rice crackers",
-        "spend": 1.14,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 3,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.14,
-        "ctr": 33.33
-       },
-       {
-        "keyword": "b0h8lwhrks",
-        "spend": 0.56,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.56,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0h2d1kb96",
-        "spend": 2.24,
-        "sales": 0.0,
-        "clicks": 2,
-        "impressions": 45,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 4.44
-       },
-       {
-        "keyword": "b0h1q9y35l",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0fs98lzy6",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 8,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 12.5
-       },
-       {
-        "keyword": "b0fljkf287",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0fh5rkmsb",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0fgddv8m3",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0f94r694j",
-        "spend": 8.96,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 375,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 2.13
-       },
-       {
-        "keyword": "b0dh6m9y7g",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "b0cn3pw5ck",
-        "spend": 1.12,
-        "sales": 0.0,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 50.0
        }
       ],
       "worst": [
        {
-        "keyword": "thin rice cakes",
-        "spend": 5.06,
+        "keyword": "low calorie snacks",
+        "spend": 16.33,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 400,
+        "clicks": 20,
+        "impressions": 203,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 1.5
+        "cpc": 0.82,
+        "ctr": 9.85
        },
        {
-        "keyword": "b0fr7qb6sl",
-        "spend": 5.6,
+        "keyword": "b0f9y6dz34",
+        "spend": 7.28,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 84,
+        "clicks": 7,
+        "impressions": 455,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 5.95
-       },
-       {
-        "keyword": "b0bzhvzswq",
-        "spend": 5.52,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 400,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.1,
-        "ctr": 1.25
+        "cpc": 1.04,
+        "ctr": 1.54
        },
        {
         "keyword": "b0f9y5ct63",
         "spend": 8.96,
         "sales": 0.0,
         "clicks": 8,
-        "impressions": 404,
+        "impressions": 405,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
         "ctr": 1.98
        },
        {
-        "keyword": "b0bycsqs4l",
-        "spend": 11.74,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 1686,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 0.71
-       },
-       {
-        "keyword": "puffed rice",
-        "spend": 22.65,
-        "sales": 0.0,
-        "clicks": 20,
-        "impressions": 2336,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 0.86
-       },
-       {
-        "keyword": "baby bottle",
-        "spend": 6.4,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 183,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.8,
-        "ctr": 4.37
-       },
-       {
         "keyword": "b0f94r694j",
-        "spend": 8.96,
+        "spend": 6.72,
         "sales": 0.0,
-        "clicks": 8,
-        "impressions": 375,
+        "clicks": 6,
+        "impressions": 335,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
-        "ctr": 2.13
+        "ctr": 1.79
+       },
+       {
+        "keyword": "b0bzhvzswq",
+        "spend": 7.76,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 472,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.11,
+        "ctr": 1.48
+       },
+       {
+        "keyword": "japanese rice crackers",
+        "spend": 7.88,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 1034,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.88,
+        "ctr": 0.87
+       },
+       {
+        "keyword": "puffed rice",
+        "spend": 24.79,
+        "sales": 0.0,
+        "clicks": 22,
+        "impressions": 2832,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.13,
+        "ctr": 0.78
        },
        {
         "keyword": "baby snack",
@@ -9838,48 +9816,48 @@ const FIN_DATA = {
         "ctr": 0.7
        },
        {
-        "keyword": "japanese rice crackers",
-        "spend": 9.64,
+        "keyword": "b0bycsqs4l",
+        "spend": 11.34,
         "sales": 0.0,
         "clicks": 11,
-        "impressions": 1296,
+        "impressions": 1658,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.88,
-        "ctr": 0.85
+        "cpc": 1.03,
+        "ctr": 0.66
        },
        {
-        "keyword": "korean rice snack",
-        "spend": 5.54,
+        "keyword": "baby bottle",
+        "spend": 7.99,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 266,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.8,
+        "ctr": 3.76
+       },
+       {
+        "keyword": "rice sticks",
+        "spend": 5.38,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 212,
+        "impressions": 39,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.11,
-        "ctr": 2.36
+        "cpc": 1.08,
+        "ctr": 12.82
        },
        {
-        "keyword": "low calorie snacks",
-        "spend": 16.15,
+        "keyword": "b0g4t2fkqg",
+        "spend": 5.6,
         "sales": 0.0,
-        "clicks": 20,
-        "impressions": 210,
+        "clicks": 5,
+        "impressions": 154,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.81,
-        "ctr": 9.52
-       },
-       {
-        "keyword": "b0f9y6dz34",
-        "spend": 8.4,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 601,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 1.33
+        "cpc": 1.12,
+        "ctr": 3.25
        },
        {
         "keyword": "rice popcorn",
@@ -9893,48 +9871,48 @@ const FIN_DATA = {
         "ctr": 11.9
        },
        {
-        "keyword": "rice cracker",
-        "spend": 14.94,
-        "sales": 0.0,
-        "clicks": 13,
-        "impressions": 957,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.15,
-        "ctr": 1.36
-       },
-       {
         "keyword": "crispy rice",
         "spend": 6.64,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 90,
+        "impressions": 109,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.11,
-        "ctr": 6.67
+        "ctr": 5.5
+       },
+       {
+        "keyword": "rice cracker",
+        "spend": 16.14,
+        "sales": 24.6,
+        "clicks": 14,
+        "impressions": 1069,
+        "purchases": 1,
+        "roas": 1.52,
+        "cpc": 1.15,
+        "ctr": 1.31
        },
        {
         "keyword": "rice crackers",
-        "spend": 38.09,
+        "spend": 44.27,
         "sales": 73.8,
-        "clicks": 33,
-        "impressions": 9127,
+        "clicks": 38,
+        "impressions": 9362,
         "purchases": 3,
-        "roas": 1.94,
-        "cpc": 1.15,
-        "ctr": 0.36
+        "roas": 1.67,
+        "cpc": 1.16,
+        "ctr": 0.41
        },
        {
         "keyword": "pop rice snack",
-        "spend": 8.63,
+        "spend": 12.3,
         "sales": 24.6,
-        "clicks": 8,
-        "impressions": 483,
+        "clicks": 12,
+        "impressions": 617,
         "purchases": 1,
-        "roas": 2.85,
-        "cpc": 1.08,
-        "ctr": 1.66
+        "roas": 2.0,
+        "cpc": 1.03,
+        "ctr": 1.94
        },
        {
         "keyword": "b0hd9nftqq",
@@ -9948,55 +9926,33 @@ const FIN_DATA = {
         "ctr": 3.27
        },
        {
-        "keyword": "rice cracker snacks",
-        "spend": 6.39,
-        "sales": 24.6,
-        "clicks": 6,
-        "impressions": 728,
-        "purchases": 1,
-        "roas": 3.85,
-        "cpc": 1.06,
-        "ctr": 0.82
-       },
-       {
         "keyword": "baby snacks",
-        "spend": 16.24,
+        "spend": 17.02,
         "sales": 71.34,
-        "clicks": 15,
-        "impressions": 1161,
+        "clicks": 16,
+        "impressions": 1343,
         "purchases": 3,
-        "roas": 4.39,
-        "cpc": 1.08,
-        "ctr": 1.29
+        "roas": 4.19,
+        "cpc": 1.06,
+        "ctr": 1.19
        },
        {
         "keyword": "떡뻥",
-        "spend": 11.85,
+        "spend": 9.87,
         "sales": 73.8,
-        "clicks": 12,
-        "impressions": 80,
+        "clicks": 10,
+        "impressions": 65,
         "purchases": 3,
-        "roas": 6.23,
+        "roas": 7.48,
         "cpc": 0.99,
-        "ctr": 15.0
-       },
-       {
-        "keyword": "rice puffs",
-        "spend": 5.63,
-        "sales": 49.2,
-        "clicks": 5,
-        "impressions": 87,
-        "purchases": 2,
-        "roas": 8.74,
-        "cpc": 1.13,
-        "ctr": 5.75
+        "ctr": 15.38
        }
       ]
      }
     },
     "actual": {
-     "from": "2026-11-23",
-     "to": "2026-12-06",
+     "from": "2026-11-24",
+     "to": "2026-12-07",
      "days": 14
     }
    },
@@ -10248,6 +10204,17 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
+        "keyword": "gross mimi straw replacement",
+        "spend": 0.2,
+        "sales": 31.0,
+        "clicks": 2,
+        "impressions": 4,
+        "purchases": 2,
+        "roas": 155.0,
+        "cpc": 0.1,
+        "ctr": 50.0
+       },
+       {
         "keyword": "grosslini straw",
         "spend": 0.1,
         "sales": 15.5,
@@ -10265,17 +10232,6 @@ const FIN_DATA = {
         "clicks": 1,
         "impressions": 2,
         "purchases": 1,
-        "roas": 155.0,
-        "cpc": 0.1,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "gross mimi straw replacement",
-        "spend": 0.2,
-        "sales": 31.0,
-        "clicks": 2,
-        "impressions": 4,
-        "purchases": 2,
         "roas": 155.0,
         "cpc": 0.1,
         "ctr": 50.0
@@ -10303,6 +10259,17 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "gosimi replacement straw",
+        "spend": 0.1,
+        "sales": 15.5,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 155.0,
+        "cpc": 0.1,
+        "ctr": 100.0
+       },
+       {
         "keyword": "grosmimi 2 year",
         "spend": 1.27,
         "sales": 195.1,
@@ -10312,17 +10279,6 @@ const FIN_DATA = {
         "roas": 153.62,
         "cpc": 0.42,
         "ctr": 33.33
-       },
-       {
-        "keyword": "stage 1 grosmimi straw",
-        "spend": 0.15,
-        "sales": 22.8,
-        "clicks": 1,
-        "impressions": 7,
-        "purchases": 1,
-        "roas": 152.0,
-        "cpc": 0.15,
-        "ctr": 14.29
        },
        {
         "keyword": "grosmimi with straw",
@@ -10402,17 +10358,6 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
-        "keyword": "bottle grosmimi",
-        "spend": 0.45,
-        "sales": 51.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 114.67,
-        "cpc": 0.45,
-        "ctr": 100.0
-       },
-       {
         "keyword": "grosmimi two pack",
         "spend": 0.45,
         "sales": 49.8,
@@ -10455,6 +10400,17 @@ const FIN_DATA = {
         "roas": 107.5,
         "cpc": 0.48,
         "ctr": 33.33
+       },
+       {
+        "keyword": "b0c54cydn9",
+        "spend": 0.78,
+        "sales": 82.3,
+        "clicks": 2,
+        "impressions": 36,
+        "purchases": 3,
+        "roas": 105.51,
+        "cpc": 0.39,
+        "ctr": 5.56
        },
        {
         "keyword": "grossini straw replacement",
@@ -10677,17 +10633,6 @@ const FIN_DATA = {
         "ctr": 12.5
        },
        {
-        "keyword": "grosmimi 8 ounce sippy cups whole milk",
-        "spend": 0.33,
-        "sales": 28.7,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 86.97,
-        "cpc": 0.33,
-        "ctr": 100.0
-       },
-       {
         "keyword": "grosmimi straws stage 1",
         "spend": 1.2,
         "sales": 103.6,
@@ -10744,17 +10689,6 @@ const FIN_DATA = {
        },
        {
         "keyword": "double walled stainless sippy cup toddler",
-        "spend": 0.55,
-        "sales": 46.8,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 85.09,
-        "cpc": 0.55,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "grosmimi baby water bottle",
         "spend": 0.55,
         "sales": 46.8,
         "clicks": 1,
@@ -10897,17 +10831,6 @@ const FIN_DATA = {
         "ctr": 25.0
        },
        {
-        "keyword": "gros mimi insulated straw cup",
-        "spend": 1.24,
-        "sales": 93.6,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 2,
-        "roas": 75.48,
-        "cpc": 1.24,
-        "ctr": 50.0
-       },
-       {
         "keyword": "grosmimi premium straw cup stainless",
         "spend": 1.24,
         "sales": 93.6,
@@ -10917,6 +10840,17 @@ const FIN_DATA = {
         "roas": 75.48,
         "cpc": 1.24,
         "ctr": 33.33
+       },
+       {
+        "keyword": "gros mimi insulated straw cup",
+        "spend": 1.24,
+        "sales": 93.6,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 2,
+        "roas": 75.48,
+        "cpc": 1.24,
+        "ctr": 50.0
        },
        {
         "keyword": "sippy cup to go",
@@ -10939,6 +10873,17 @@ const FIN_DATA = {
         "roas": 74.32,
         "cpc": 0.82,
         "ctr": 33.33
+       },
+       {
+        "keyword": "grosmimi cap and ring",
+        "spend": 0.61,
+        "sales": 45.28,
+        "clicks": 2,
+        "impressions": 5,
+        "purchases": 2,
+        "roas": 74.23,
+        "cpc": 0.31,
+        "ctr": 40.0
        },
        {
         "keyword": "baby spoon",
@@ -10996,17 +10941,6 @@ const FIN_DATA = {
         "ctr": 50.0
        },
        {
-        "keyword": "b0c54cydn9",
-        "spend": 1.13,
-        "sales": 82.3,
-        "clicks": 3,
-        "impressions": 56,
-        "purchases": 3,
-        "roas": 72.83,
-        "cpc": 0.38,
-        "ctr": 5.36
-       },
-       {
         "keyword": "grosmimi cup top",
         "spend": 0.55,
         "sales": 39.78,
@@ -11049,6 +10983,17 @@ const FIN_DATA = {
         "roas": 72.33,
         "cpc": 0.55,
         "ctr": 100.0
+       },
+       {
+        "keyword": "grosmimi stainless steel cup cherries",
+        "spend": 0.55,
+        "sales": 39.78,
+        "clicks": 1,
+        "impressions": 5,
+        "purchases": 1,
+        "roas": 72.33,
+        "cpc": 0.55,
+        "ctr": 20.0
        },
        {
         "keyword": "stainless steel cups for 15month",
@@ -11104,635 +11049,52 @@ const FIN_DATA = {
         "roas": 72.33,
         "cpc": 0.55,
         "ctr": 100.0
+       },
+       {
+        "keyword": "purex 2 cup",
+        "spend": 0.55,
+        "sales": 39.78,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 72.33,
+        "cpc": 0.55,
+        "ctr": 50.0
        }
       ],
       "worst": [
        {
-        "keyword": "zak toddler cup with straw princess",
-        "spend": 5.78,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 1518,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.83,
-        "ctr": 0.46
-       },
-       {
-        "keyword": "vaso para bebe de 1 año",
-        "spend": 7.6,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 55,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 14.55
-       },
-       {
-        "keyword": "vaso entrenador para bebe de 1 año",
-        "spend": 16.0,
-        "sales": 0.0,
-        "clicks": 16,
-        "impressions": 144,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 11.11
-       },
-       {
-        "keyword": "transition bottle for 2 year old",
-        "spend": 6.4,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 45,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 13.33
-       },
-       {
-        "keyword": "toddler cup with straw",
-        "spend": 24.9,
-        "sales": 0.0,
-        "clicks": 25,
-        "impressions": 3228,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 0.77
-       },
-       {
-        "keyword": "steel sippy cup",
-        "spend": 10.3,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 60,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 18.33
-       },
-       {
-        "keyword": "sippy cups for milk",
-        "spend": 15.18,
+        "keyword": "zippy cups for 1 year old",
+        "spend": 16.74,
         "sales": 0.0,
         "clicks": 17,
-        "impressions": 260,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 6.54
-       },
-       {
-        "keyword": "sippy cup for baby 6 months",
-        "spend": 16.26,
-        "sales": 0.0,
-        "clicks": 17,
-        "impressions": 189,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.96,
-        "ctr": 8.99
-       },
-       {
-        "keyword": "sippy bottle",
-        "spend": 24.61,
-        "sales": 0.0,
-        "clicks": 25,
-        "impressions": 870,
+        "impressions": 326,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.98,
-        "ctr": 2.87
-       },
-       {
-        "keyword": "philips avent sippy cup",
-        "spend": 6.1,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 121,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.76,
-        "ctr": 6.61
-       },
-       {
-        "keyword": "one year old cups",
-        "spend": 6.02,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 75,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 9.33
-       },
-       {
-        "keyword": "milk sippy cup for 1 year old",
-        "spend": 18.4,
-        "sales": 0.0,
-        "clicks": 18,
-        "impressions": 289,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 6.23
-       },
-       {
-        "keyword": "glass bear cup with straw",
-        "spend": 40.81,
-        "sales": 0.0,
-        "clicks": 51,
-        "impressions": 46290,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.8,
-        "ctr": 0.11
-       },
-       {
-        "keyword": "elk and friends",
-        "spend": 6.0,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 164,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.55,
-        "ctr": 6.71
-       },
-       {
-        "keyword": "cups for 1 year-old babies",
-        "spend": 11.65,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 73,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 15.07
-       },
-       {
-        "keyword": "cup for 9 month old baby",
-        "spend": 5.71,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 32,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 18.75
-       },
-       {
-        "keyword": "bottles for babies from 12 to 24 months",
-        "spend": 78.96,
-        "sales": 0.0,
-        "clicks": 104,
-        "impressions": 1614,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.76,
-        "ctr": 6.44
-       },
-       {
-        "keyword": "bottles for 1 year-old kids",
-        "spend": 7.64,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 36,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 25.0
-       },
-       {
-        "keyword": "bottle for 2 year old boy",
-        "spend": 7.18,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 35,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 22.86
-       },
-       {
-        "keyword": "baby sippy cups 2-3 years old",
-        "spend": 5.08,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 46,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 10.87
-       },
-       {
-        "keyword": "baby bottle straw cups",
-        "spend": 11.82,
-        "sales": 0.0,
-        "clicks": 13,
-        "impressions": 1390,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 0.94
-       },
-       {
-        "keyword": "b0cngy8xgd",
-        "spend": 38.35,
-        "sales": 0.0,
-        "clicks": 41,
-        "impressions": 1282,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 3.2
-       },
-       {
-        "keyword": "b09zzzb4fy",
-        "spend": 8.09,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 173,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 5.2
-       },
-       {
-        "keyword": "avent sippy cup",
-        "spend": 5.0,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 248,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.83,
-        "ctr": 2.42
-       },
-       {
-        "keyword": "1 year old stainless steel water bottle",
-        "spend": 6.2,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 9,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.24,
-        "ctr": 55.56
-       },
-       {
-        "keyword": "weighted straw cup baby",
-        "spend": 45.19,
-        "sales": 0.0,
-        "clicks": 51,
-        "impressions": 4874,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 1.05
-       },
-       {
-        "keyword": "valve free straw cup toddler",
-        "spend": 20.46,
-        "sales": 0.0,
-        "clicks": 20,
-        "impressions": 610,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 3.28
-       },
-       {
-        "keyword": "transition straw cups for baby",
-        "spend": 22.16,
-        "sales": 0.0,
-        "clicks": 16,
-        "impressions": 1410,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.38,
-        "ctr": 1.13
-       },
-       {
-        "keyword": "transition cups",
-        "spend": 6.4,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 15,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 46.67
-       },
-       {
-        "keyword": "toddler water bottles",
-        "spend": 7.77,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 222,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 3.6
-       },
-       {
-        "keyword": "toddler bottle with straw",
-        "spend": 8.24,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 65,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.18,
-        "ctr": 10.77
-       },
-       {
-        "keyword": "straw bottle for toddlers",
-        "spend": 5.33,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 27,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 18.52
-       },
-       {
-        "keyword": "stainless steel sippy",
-        "spend": 7.34,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 133,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.92,
-        "ctr": 6.02
-       },
-       {
-        "keyword": "sippy cup for babies",
-        "spend": 11.54,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 192,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.15,
         "ctr": 5.21
        },
        {
-        "keyword": "sippy cup for 2+ year old",
-        "spend": 6.37,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 65,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 10.77
-       },
-       {
-        "keyword": "pura kiki sippy cup",
-        "spend": 7.5,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 110,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.25,
-        "ctr": 5.45
-       },
-       {
-        "keyword": "organic non toxic sippy cup",
-        "spend": 14.68,
-        "sales": 0.0,
-        "clicks": 17,
-        "impressions": 217,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 7.83
-       },
-       {
-        "keyword": "nuk sippy cup 12 months and up",
-        "spend": 7.6,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 112,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.69,
-        "ctr": 9.82
-       },
-       {
-        "keyword": "no spill straw cup baby",
-        "spend": 9.76,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 61,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.39,
-        "ctr": 11.48
-       },
-       {
-        "keyword": "munchkin stainless steel sippy cup",
-        "spend": 10.76,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 59,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 18.64
-       },
-       {
-        "keyword": "milk cups for kids 4-6",
-        "spend": 5.38,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 28,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 21.43
-       },
-       {
-        "keyword": "leak proof milk cup for toddlers",
-        "spend": 10.22,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 47,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 21.28
-       },
-       {
-        "keyword": "kid water bottle",
-        "spend": 6.19,
+        "keyword": "toddler tumbler",
+        "spend": 6.5,
         "sales": 0.0,
         "clicks": 8,
-        "impressions": 28,
+        "impressions": 86,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.77,
-        "ctr": 28.57
+        "cpc": 0.81,
+        "ctr": 9.3
        },
        {
-        "keyword": "evorie straw cup stainless steel",
-        "spend": 11.21,
-        "sales": 0.0,
-        "clicks": 13,
-        "impressions": 299,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 4.35
-       },
-       {
-        "keyword": "elderly sippy cup",
-        "spend": 9.1,
-        "sales": 0.0,
-        "clicks": 13,
-        "impressions": 723,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.7,
-        "ctr": 1.8
-       },
-       {
-        "keyword": "cups for 2 year-old kids for milk",
-        "spend": 5.78,
+        "keyword": "toddler sippy cups 3+ year old",
+        "spend": 5.79,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 59,
+        "impressions": 38,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.96,
-        "ctr": 10.17
-       },
-       {
-        "keyword": "cups for 2 year-old kids",
-        "spend": 20.71,
-        "sales": 0.0,
-        "clicks": 22,
-        "impressions": 527,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 4.17
-       },
-       {
-        "keyword": "brumate kids",
-        "spend": 6.98,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 185,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 3.78
-       },
-       {
-        "keyword": "best sippy cups for 1 year old",
-        "spend": 10.13,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 81,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 12.35
-       },
-       {
-        "keyword": "beaba straw cup",
-        "spend": 10.79,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 83,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.2,
-        "ctr": 10.84
-       },
-       {
-        "keyword": "baby water bottle straw",
-        "spend": 11.64,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 95,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 11.58
-       },
-       {
-        "keyword": "baby sippy cups",
-        "spend": 19.55,
-        "sales": 0.0,
-        "clicks": 19,
-        "impressions": 1136,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 1.67
-       },
-       {
-        "keyword": "baby cups 6-12 months+",
-        "spend": 12.19,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 89,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 13.48
-       },
-       {
-        "keyword": "b0c7699wjt",
-        "spend": 29.0,
-        "sales": 0.0,
-        "clicks": 35,
-        "impressions": 1391,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.83,
-        "ctr": 2.52
-       },
-       {
-        "keyword": "1 year old baby milk tumbler",
-        "spend": 12.25,
-        "sales": 0.0,
-        "clicks": 13,
-        "impressions": 168,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 7.74
-       },
-       {
-        "keyword": "training cup for baby",
-        "spend": 11.31,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 134,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 8.96
-       },
-       {
-        "keyword": "trainer cup for 2 year old baby",
-        "spend": 26.26,
-        "sales": 0.0,
-        "clicks": 27,
-        "impressions": 568,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 4.75
+        "ctr": 15.79
        },
        {
         "keyword": "toddler sippy cups 2 year old",
@@ -11746,444 +11108,422 @@ const FIN_DATA = {
         "ctr": 9.92
        },
        {
-        "keyword": "straw milk bottle",
-        "spend": 11.29,
+        "keyword": "straw sippy cup with handles",
+        "spend": 5.65,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 67,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 17.91
-       },
-       {
-        "keyword": "straw cup no spill",
-        "spend": 6.79,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 63,
+        "clicks": 5,
+        "impressions": 87,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.13,
-        "ctr": 9.52
+        "ctr": 5.75
        },
        {
-        "keyword": "stainless steel toddler cups",
-        "spend": 42.51,
+        "keyword": "straw cup toddlers",
+        "spend": 8.53,
         "sales": 0.0,
-        "clicks": 40,
-        "impressions": 1851,
+        "clicks": 8,
+        "impressions": 378,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 2.16
+        "cpc": 1.07,
+        "ctr": 2.12
+       },
+       {
+        "keyword": "stainless steel weighted straw cup",
+        "spend": 22.66,
+        "sales": 0.0,
+        "clicks": 21,
+        "impressions": 446,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.08,
+        "ctr": 4.71
        },
        {
         "keyword": "stainless steel sippy cups for toddlers",
-        "spend": 21.91,
+        "spend": 21.97,
         "sales": 0.0,
         "clicks": 19,
-        "impressions": 237,
+        "impressions": 197,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.15,
-        "ctr": 8.02
+        "cpc": 1.16,
+        "ctr": 9.64
        },
        {
-        "keyword": "stainless steel baby cup with straw",
-        "spend": 10.84,
+        "keyword": "stainless steel sippy cups for baby",
+        "spend": 13.63,
         "sales": 0.0,
-        "clicks": 9,
-        "impressions": 51,
+        "clicks": 11,
+        "impressions": 42,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.2,
-        "ctr": 17.65
+        "cpc": 1.24,
+        "ctr": 26.19
        },
        {
-        "keyword": "stainless steel baby bottle",
-        "spend": 11.83,
+        "keyword": "stainless steel kids cups",
+        "spend": 5.26,
         "sales": 0.0,
-        "clicks": 15,
-        "impressions": 122,
+        "clicks": 5,
+        "impressions": 22,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.79,
-        "ctr": 12.3
+        "cpc": 1.05,
+        "ctr": 22.73
        },
        {
-        "keyword": "sipping cup",
-        "spend": 6.51,
+        "keyword": "stainless steel infant cup",
+        "spend": 5.18,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 139,
+        "clicks": 5,
+        "impressions": 26,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.93,
-        "ctr": 5.04
+        "cpc": 1.04,
+        "ctr": 19.23
        },
        {
-        "keyword": "quark baby straw cup",
-        "spend": 8.03,
+        "keyword": "stainless steel baby sippy cup",
+        "spend": 21.14,
         "sales": 0.0,
-        "clicks": 8,
-        "impressions": 151,
+        "clicks": 20,
+        "impressions": 557,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 3.59
+       },
+       {
+        "keyword": "sippy cups for toddlers 1-3 for milk",
+        "spend": 11.01,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 175,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.0,
-        "ctr": 5.3
+        "ctr": 6.29
        },
        {
-        "keyword": "plastic free sippy cup",
-        "spend": 11.86,
+        "keyword": "sippy cups 18-24 months",
+        "spend": 6.08,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 121,
+        "clicks": 7,
+        "impressions": 162,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.99,
-        "ctr": 9.92
+        "cpc": 0.87,
+        "ctr": 4.32
+       },
+       {
+        "keyword": "sippy cup with lid",
+        "spend": 12.75,
+        "sales": 0.0,
+        "clicks": 15,
+        "impressions": 125,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 12.0
+       },
+       {
+        "keyword": "sippy cup for 2+ year old",
+        "spend": 6.37,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 65,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.91,
+        "ctr": 10.77
+       },
+       {
+        "keyword": "sippy cup baby",
+        "spend": 21.24,
+        "sales": 0.0,
+        "clicks": 17,
+        "impressions": 419,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.25,
+        "ctr": 4.06
        },
        {
         "keyword": "oberni sippy cups",
         "spend": 28.02,
         "sales": 0.0,
         "clicks": 38,
-        "impressions": 1332,
+        "impressions": 1341,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.74,
-        "ctr": 2.85
+        "ctr": 2.83
        },
        {
-        "keyword": "nuk baby sippy cup",
-        "spend": 16.94,
+        "keyword": "nuby straw cup",
+        "spend": 22.52,
         "sales": 0.0,
-        "clicks": 20,
-        "impressions": 8925,
+        "clicks": 24,
+        "impressions": 3788,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 0.22
+        "cpc": 0.94,
+        "ctr": 0.63
        },
        {
-        "keyword": "milk straw cup baby",
-        "spend": 6.5,
+        "keyword": "munchkin stainless steel sippy cup",
+        "spend": 11.26,
         "sales": 0.0,
-        "clicks": 5,
+        "clicks": 12,
+        "impressions": 62,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.94,
+        "ctr": 19.35
+       },
+       {
+        "keyword": "gulicola straw cup",
+        "spend": 9.17,
+        "sales": 0.0,
+        "clicks": 8,
         "impressions": 78,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.3,
-        "ctr": 6.41
+        "cpc": 1.15,
+        "ctr": 10.26
        },
        {
-        "keyword": "milk cups for 1 year old",
-        "spend": 7.23,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 74,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 9.46
-       },
-       {
-        "keyword": "mam sippy cup",
-        "spend": 12.1,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 496,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 2.82
-       },
-       {
-        "keyword": "learner sippy cup",
-        "spend": 9.23,
+        "keyword": "glass straw cup toddler",
+        "spend": 11.37,
         "sales": 0.0,
         "clicks": 10,
-        "impressions": 166,
+        "impressions": 246,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.92,
-        "ctr": 6.02
+        "cpc": 1.14,
+        "ctr": 4.07
        },
        {
-        "keyword": "large sippy cup",
-        "spend": 11.16,
-        "sales": 0.0,
-        "clicks": 36,
-        "impressions": 4188,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.31,
-        "ctr": 0.86
-       },
-       {
-        "keyword": "grosmimi sippy spout",
-        "spend": 5.72,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 15,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 40.0
-       },
-       {
-        "keyword": "grosini straw cup stage 2",
-        "spend": 7.28,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 35,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 22.86
-       },
-       {
-        "keyword": "glasses for baby milk 1 year",
-        "spend": 9.86,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 58,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.82,
-        "ctr": 20.69
-       },
-       {
-        "keyword": "glass for milk for children 2 years",
-        "spend": 7.59,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 55,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.76,
-        "ctr": 18.18
-       },
-       {
-        "keyword": "cup with lid and straw",
-        "spend": 10.46,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 2840,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.87,
-        "ctr": 0.42
-       },
-       {
-        "keyword": "bottles for children 2 years",
-        "spend": 17.02,
-        "sales": 0.0,
-        "clicks": 20,
-        "impressions": 182,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.85,
-        "ctr": 10.99
-       },
-       {
-        "keyword": "bottles for babies",
-        "spend": 7.32,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 153,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.73,
-        "ctr": 6.54
-       },
-       {
-        "keyword": "baby cups with straw",
-        "spend": 15.7,
+        "keyword": "glass sippy cups for babies",
+        "spend": 13.58,
         "sales": 0.0,
         "clicks": 15,
-        "impressions": 180,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 8.33
-       },
-       {
-        "keyword": "baby bottles for 1 year old girl",
-        "spend": 6.27,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 29,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.7,
-        "ctr": 31.03
-       },
-       {
-        "keyword": "b09zzt1g69",
-        "spend": 14.48,
-        "sales": 0.0,
-        "clicks": 16,
-        "impressions": 562,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 2.85
-       },
-       {
-        "keyword": "b07k1jzwvc",
-        "spend": 6.39,
-        "sales": 0.0,
-        "clicks": 7,
-        "impressions": 71,
+        "impressions": 179,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.91,
-        "ctr": 9.86
+        "ctr": 8.38
        },
        {
-        "keyword": "6month sippy cups for baby",
-        "spend": 7.95,
+        "keyword": "glass bear cup with straw",
+        "spend": 41.67,
         "sales": 0.0,
-        "clicks": 6,
-        "impressions": 297,
+        "clicks": 52,
+        "impressions": 48757,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.32,
-        "ctr": 2.02
+        "cpc": 0.8,
+        "ctr": 0.11
        },
        {
-        "keyword": "6 month straw cup",
-        "spend": 5.9,
+        "keyword": "cups for 2 year-old kids",
+        "spend": 23.0,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 38,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.18,
-        "ctr": 13.16
-       },
-       {
-        "keyword": "2 year old sippy cup for milk",
-        "spend": 9.15,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 94,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 10.64
-       },
-       {
-        "keyword": "zippy cups for 1 year old",
-        "spend": 16.74,
-        "sales": 0.0,
-        "clicks": 17,
-        "impressions": 326,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 5.21
-       },
-       {
-        "keyword": "zak straw cup stainless steel",
-        "spend": 5.78,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 279,
+        "clicks": 24,
+        "impressions": 544,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.96,
-        "ctr": 2.15
+        "ctr": 4.41
        },
        {
-        "keyword": "transition cup",
-        "spend": 17.08,
+        "keyword": "brumate kids",
+        "spend": 6.98,
         "sales": 0.0,
-        "clicks": 19,
-        "impressions": 251,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.9,
-        "ctr": 7.57
-       },
-       {
-        "keyword": "transition bottle",
-        "spend": 8.57,
-        "sales": 0.0,
-        "clicks": 15,
-        "impressions": 113,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.57,
-        "ctr": 13.27
-       },
-       {
-        "keyword": "toddler drinking cups",
-        "spend": 5.62,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 91,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 5.49
-       },
-       {
-        "keyword": "toddler cup with handle",
-        "spend": 10.97,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 99,
+        "clicks": 7,
+        "impressions": 185,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.0,
-        "ctr": 11.11
+        "ctr": 3.78
        },
        {
-        "keyword": "the first years sippy cups",
-        "spend": 8.85,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 151,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.98,
-        "ctr": 5.96
-       },
-       {
-        "keyword": "straw sippy cup 6+ months",
-        "spend": 14.55,
+        "keyword": "best straw sippy cup for milk",
+        "spend": 13.95,
         "sales": 0.0,
         "clicks": 14,
-        "impressions": 312,
+        "impressions": 167,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.04,
-        "ctr": 4.49
+        "cpc": 1.0,
+        "ctr": 8.38
        },
        {
-        "keyword": "straw cups for milk for 1 year old",
-        "spend": 15.18,
+        "keyword": "best cup to transition from bottle",
+        "spend": 5.8,
         "sales": 0.0,
-        "clicks": 13,
-        "impressions": 124,
+        "clicks": 6,
+        "impressions": 77,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.17,
-        "ctr": 10.48
+        "cpc": 0.97,
+        "ctr": 7.79
        },
        {
-        "keyword": "squeeze and sip straw cup",
-        "spend": 24.1,
+        "keyword": "baby water bottle straw",
+        "spend": 11.64,
         "sales": 0.0,
-        "clicks": 23,
-        "impressions": 1992,
+        "clicks": 11,
+        "impressions": 95,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 1.15
+        "cpc": 1.06,
+        "ctr": 11.58
+       },
+       {
+        "keyword": "baby straw cup 6 months",
+        "spend": 11.14,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 348,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.39,
+        "ctr": 2.3
+       },
+       {
+        "keyword": "baby bottles 12+ months",
+        "spend": 6.48,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 32,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.81,
+        "ctr": 25.0
+       },
+       {
+        "keyword": "b0db7v1bw3",
+        "spend": 7.3,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 76,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.81,
+        "ctr": 11.84
+       },
+       {
+        "keyword": "b0c76cc69j",
+        "spend": 14.32,
+        "sales": 0.0,
+        "clicks": 16,
+        "impressions": 242,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.9,
+        "ctr": 6.61
+       },
+       {
+        "keyword": "1 year training bottles",
+        "spend": 8.01,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 63,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 14.29
+       },
+       {
+        "keyword": "1 year old water cup",
+        "spend": 14.86,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 187,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 7.49
+       },
+       {
+        "keyword": "toddler owala",
+        "spend": 25.76,
+        "sales": 0.0,
+        "clicks": 21,
+        "impressions": 1044,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.23,
+        "ctr": 2.01
+       },
+       {
+        "keyword": "straw sippy cups",
+        "spend": 15.73,
+        "sales": 0.0,
+        "clicks": 17,
+        "impressions": 905,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.93,
+        "ctr": 1.88
+       },
+       {
+        "keyword": "straw cups for 1+ year old",
+        "spend": 14.46,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 264,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.03,
+        "ctr": 5.3
+       },
+       {
+        "keyword": "straw cup for babies",
+        "spend": 7.62,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 186,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 4.84
+       },
+       {
+        "keyword": "starter sippy cups for baby 6 months",
+        "spend": 11.46,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 1053,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.27,
+        "ctr": 0.85
+       },
+       {
+        "keyword": "stainless steel sippy cups for toddlers 1-3",
+        "spend": 13.06,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 73,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.19,
+        "ctr": 15.07
+       },
+       {
+        "keyword": "stainless steel sippy cups",
+        "spend": 5.35,
+        "sales": 0.0,
+        "clicks": 4,
+        "impressions": 26,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.34,
+        "ctr": 15.38
        },
        {
         "keyword": "spill proof stainless steel toddler cups",
@@ -12197,15 +11537,631 @@ const FIN_DATA = {
         "ctr": 26.32
        },
        {
-        "keyword": "spill proof cups for toddlers 1-3",
-        "spend": 5.05,
+        "keyword": "spill proof baby cup with straw",
+        "spend": 9.03,
         "sales": 0.0,
-        "clicks": 4,
-        "impressions": 25,
+        "clicks": 8,
+        "impressions": 154,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.26,
-        "ctr": 16.0
+        "cpc": 1.13,
+        "ctr": 5.19
+       },
+       {
+        "keyword": "sippy cup for kids",
+        "spend": 5.1,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 21,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 23.81
+       },
+       {
+        "keyword": "sip cups for toddlers 1-3",
+        "spend": 9.61,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 54,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.07,
+        "ctr": 16.67
+       },
+       {
+        "keyword": "pink sippy cup",
+        "spend": 8.03,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 125,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 7.2
+       },
+       {
+        "keyword": "nuk",
+        "spend": 21.23,
+        "sales": 0.0,
+        "clicks": 34,
+        "impressions": 1986,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.62,
+        "ctr": 1.71
+       },
+       {
+        "keyword": "non toxic straw cup for baby",
+        "spend": 7.99,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 242,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.6,
+        "ctr": 2.07
+       },
+       {
+        "keyword": "milk sippy cup for toddlers 2-3",
+        "spend": 10.66,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 91,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 12.09
+       },
+       {
+        "keyword": "klean kanteen kids",
+        "spend": 7.84,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 117,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.98,
+        "ctr": 6.84
+       },
+       {
+        "keyword": "kids straw cups",
+        "spend": 25.17,
+        "sales": 0.0,
+        "clicks": 27,
+        "impressions": 4100,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.93,
+        "ctr": 0.66
+       },
+       {
+        "keyword": "kid water bottle",
+        "spend": 6.19,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 28,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.77,
+        "ctr": 28.57
+       },
+       {
+        "keyword": "glass sippy cups for toddlers",
+        "spend": 14.45,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 113,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.03,
+        "ctr": 12.39
+       },
+       {
+        "keyword": "dr browns weighted straw cup",
+        "spend": 11.04,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 504,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.92,
+        "ctr": 2.38
+       },
+       {
+        "keyword": "dr browns baby first straw cup",
+        "spend": 5.11,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 71,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 8.45
+       },
+       {
+        "keyword": "cups for 1 year-old babies",
+        "spend": 13.66,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 89,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.05,
+        "ctr": 14.61
+       },
+       {
+        "keyword": "bottles for babies",
+        "spend": 8.51,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 167,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.71,
+        "ctr": 7.19
+       },
+       {
+        "keyword": "baby girl straw cup",
+        "spend": 15.88,
+        "sales": 0.0,
+        "clicks": 15,
+        "impressions": 359,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 4.18
+       },
+       {
+        "keyword": "b0gc1jcytj",
+        "spend": 7.58,
+        "sales": 0.0,
+        "clicks": 19,
+        "impressions": 739,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.4,
+        "ctr": 2.57
+       },
+       {
+        "keyword": "b0cngy8xgd",
+        "spend": 39.34,
+        "sales": 0.0,
+        "clicks": 42,
+        "impressions": 1275,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.94,
+        "ctr": 3.29
+       },
+       {
+        "keyword": "b09zzt1g69",
+        "spend": 14.87,
+        "sales": 0.0,
+        "clicks": 17,
+        "impressions": 584,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.87,
+        "ctr": 2.91
+       },
+       {
+        "keyword": "12 month cup",
+        "spend": 13.81,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 165,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.99,
+        "ctr": 8.48
+       },
+       {
+        "keyword": "1 year old transition cup for milk",
+        "spend": 16.67,
+        "sales": 0.0,
+        "clicks": 17,
+        "impressions": 127,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.98,
+        "ctr": 13.39
+       },
+       {
+        "keyword": "zak cup",
+        "spend": 10.04,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 526,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 1.9
+       },
+       {
+        "keyword": "weighted straw cup baby",
+        "spend": 46.45,
+        "sales": 0.0,
+        "clicks": 53,
+        "impressions": 5070,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.88,
+        "ctr": 1.05
+       },
+       {
+        "keyword": "vaso entrenador para bebe de 1 año",
+        "spend": 15.04,
+        "sales": 0.0,
+        "clicks": 15,
+        "impressions": 143,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 10.49
+       },
+       {
+        "keyword": "transitioning bottles for toddlers",
+        "spend": 11.01,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 96,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 13.54
+       },
+       {
+        "keyword": "transition cup for 1 year old baby",
+        "spend": 9.57,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 56,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.96,
+        "ctr": 17.86
+       },
+       {
+        "keyword": "training cups for kids",
+        "spend": 26.17,
+        "sales": 0.0,
+        "clicks": 26,
+        "impressions": 549,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 4.74
+       },
+       {
+        "keyword": "trainer cup for 2 year old baby",
+        "spend": 26.26,
+        "sales": 0.0,
+        "clicks": 27,
+        "impressions": 568,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 4.75
+       },
+       {
+        "keyword": "trainer cup for 1 year old baby",
+        "spend": 35.97,
+        "sales": 0.0,
+        "clicks": 38,
+        "impressions": 886,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 4.29
+       },
+       {
+        "keyword": "toddler water bottle leak proof",
+        "spend": 5.03,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 69,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.72,
+        "ctr": 10.14
+       },
+       {
+        "keyword": "toddler straw cup with handle",
+        "spend": 7.12,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 57,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.02,
+        "ctr": 12.28
+       },
+       {
+        "keyword": "toddler milk bottle straw",
+        "spend": 7.69,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 29,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.1,
+        "ctr": 24.14
+       },
+       {
+        "keyword": "straw sippy cup 6+ months",
+        "spend": 13.09,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 301,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 4.32
+       },
+       {
+        "keyword": "straw sippy cup 6 months",
+        "spend": 6.89,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 77,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.98,
+        "ctr": 9.09
+       },
+       {
+        "keyword": "straw cups for milk for 1 year old",
+        "spend": 12.42,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 118,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.13,
+        "ctr": 9.32
+       },
+       {
+        "keyword": "straw cup ppsu",
+        "spend": 5.31,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 23,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.06,
+        "ctr": 21.74
+       },
+       {
+        "keyword": "straw cup for 2 year old",
+        "spend": 9.1,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 96,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 9.38
+       },
+       {
+        "keyword": "straw cup baby glass",
+        "spend": 6.88,
+        "sales": 0.0,
+        "clicks": 4,
+        "impressions": 59,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.72,
+        "ctr": 6.78
+       },
+       {
+        "keyword": "stainless steel water bottle toddler",
+        "spend": 9.93,
+        "sales": 0.0,
+        "clicks": 20,
+        "impressions": 263,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.5,
+        "ctr": 7.6
+       },
+       {
+        "keyword": "stainless steel straw baby cup",
+        "spend": 5.62,
+        "sales": 0.0,
+        "clicks": 4,
+        "impressions": 26,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.41,
+        "ctr": 15.38
+       },
+       {
+        "keyword": "squeeze and sip straw cup",
+        "spend": 22.56,
+        "sales": 0.0,
+        "clicks": 22,
+        "impressions": 2075,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.03,
+        "ctr": 1.06
+       },
+       {
+        "keyword": "sippy cups for 6 month old",
+        "spend": 11.22,
+        "sales": 0.0,
+        "clicks": 13,
+        "impressions": 1123,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.86,
+        "ctr": 1.16
+       },
+       {
+        "keyword": "sippy cup with weighted straw",
+        "spend": 27.08,
+        "sales": 0.0,
+        "clicks": 32,
+        "impressions": 2035,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.85,
+        "ctr": 1.57
+       },
+       {
+        "keyword": "sippy cup for toddler",
+        "spend": 6.0,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 69,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.0,
+        "ctr": 8.7
+       },
+       {
+        "keyword": "sippy cup for milk 1 year old",
+        "spend": 6.71,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 68,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.96,
+        "ctr": 10.29
+       },
+       {
+        "keyword": "sippy cup for 12 month old",
+        "spend": 7.8,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 36,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.11,
+        "ctr": 19.44
+       },
+       {
+        "keyword": "sippy cup for 1 year old nontoxic",
+        "spend": 5.43,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 62,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.9,
+        "ctr": 9.68
+       },
+       {
+        "keyword": "silicone sippy cup",
+        "spend": 9.75,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 355,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 3.1
+       },
+       {
+        "keyword": "pachas para niños de 2 años",
+        "spend": 7.98,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 89,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.73,
+        "ctr": 12.36
+       },
+       {
+        "keyword": "non valved straw cup toddler",
+        "spend": 11.4,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 85,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 11.76
+       },
+       {
+        "keyword": "no spill toddler cup",
+        "spend": 9.22,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 83,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.15,
+        "ctr": 9.64
+       },
+       {
+        "keyword": "munchkin angle straw cup",
+        "spend": 5.71,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 134,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.14,
+        "ctr": 3.73
+       },
+       {
+        "keyword": "milk sipper for toddlers 1-3",
+        "spend": 7.06,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 26,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 26.92
+       },
+       {
+        "keyword": "milk cup for 1+ year old",
+        "spend": 14.19,
+        "sales": 0.0,
+        "clicks": 15,
+        "impressions": 108,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 13.89
+       },
+       {
+        "keyword": "lollaland lollacup - infant/toddler sippy cup with straw",
+        "spend": 6.87,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 104,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.98,
+        "ctr": 6.73
+       },
+       {
+        "keyword": "leak-proof stainless steel toddler water bottles",
+        "spend": 11.29,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 538,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.81,
+        "ctr": 2.6
+       },
+       {
+        "keyword": "grosmimi stainless steel tumbler kids",
+        "spend": 7.27,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 24,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.21,
+        "ctr": 25.0
        }
       ]
      },
@@ -12311,6 +12267,17 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "b0g29ghnp4",
+        "spend": 1.08,
+        "sales": 54.9,
+        "clicks": 1,
+        "impressions": 2,
+        "purchases": 1,
+        "roas": 50.83,
+        "cpc": 1.08,
+        "ctr": 50.0
+       },
+       {
         "keyword": "feeding pillow for newborn",
         "spend": 1.08,
         "sales": 54.9,
@@ -12323,17 +12290,6 @@ const FIN_DATA = {
        },
        {
         "keyword": "inclined feeding pillow",
-        "spend": 1.08,
-        "sales": 54.9,
-        "clicks": 1,
-        "impressions": 2,
-        "purchases": 1,
-        "roas": 50.83,
-        "cpc": 1.08,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "b0g29ghnp4",
         "spend": 1.08,
         "sales": 54.9,
         "clicks": 1,
@@ -12410,6 +12366,17 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "reflux relief baby pillow",
+        "spend": 1.3,
+        "sales": 54.9,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 42.23,
+        "cpc": 1.3,
+        "ctr": 100.0
+       },
+       {
         "keyword": "alpremio feeding",
         "spend": 1.3,
         "sales": 54.9,
@@ -12432,17 +12399,6 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "reflux relief baby pillow",
-        "spend": 1.3,
-        "sales": 54.9,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 42.23,
-        "cpc": 1.3,
-        "ctr": 100.0
-       },
-       {
         "keyword": "nawaie rice",
         "spend": 0.62,
         "sales": 24.6,
@@ -12452,6 +12408,17 @@ const FIN_DATA = {
         "roas": 39.68,
         "cpc": 0.62,
         "ctr": 100.0
+       },
+       {
+        "keyword": "b0hct3sv51",
+        "spend": 0.71,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 34.65,
+        "cpc": 0.71,
+        "ctr": 16.67
        },
        {
         "keyword": "rice cakes with protein",
@@ -12496,6 +12463,17 @@ const FIN_DATA = {
         "roas": 31.14,
         "cpc": 0.79,
         "ctr": 50.0
+       },
+       {
+        "keyword": "microwavable sticky rice",
+        "spend": 0.79,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 6,
+        "purchases": 1,
+        "roas": 31.14,
+        "cpc": 0.79,
+        "ctr": 16.67
        },
        {
         "keyword": "b0gssp7tz5",
@@ -12630,7 +12608,7 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "b0979vv2bf",
+        "keyword": "korean baby snacks",
         "spend": 1.02,
         "sales": 24.6,
         "clicks": 1,
@@ -12641,7 +12619,7 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "korean baby snacks",
+        "keyword": "b0979vv2bf",
         "spend": 1.02,
         "sales": 24.6,
         "clicks": 1,
@@ -12672,6 +12650,17 @@ const FIN_DATA = {
         "roas": 24.12,
         "cpc": 1.02,
         "ctr": 12.5
+       },
+       {
+        "keyword": "davus crispy sushi rice patties",
+        "spend": 1.07,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 22.99,
+        "cpc": 1.07,
+        "ctr": 100.0
        },
        {
         "keyword": "white rice cakes made with white rice",
@@ -12707,17 +12696,6 @@ const FIN_DATA = {
         "ctr": 25.0
        },
        {
-        "keyword": "davus crispy sushi rice patties",
-        "spend": 1.07,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 22.99,
-        "cpc": 1.07,
-        "ctr": 100.0
-       },
-       {
         "keyword": "crispy rice for lifting weights",
         "spend": 1.07,
         "sales": 24.6,
@@ -12730,6 +12708,17 @@ const FIN_DATA = {
        },
        {
         "keyword": "non tapioca snacks",
+        "spend": 1.07,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 1,
+        "purchases": 1,
+        "roas": 22.99,
+        "cpc": 1.07,
+        "ctr": 100.0
+       },
+       {
+        "keyword": "naelae rice crackers",
         "spend": 1.07,
         "sales": 24.6,
         "clicks": 1,
@@ -12762,15 +12751,15 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "naelae rice crackers",
-        "spend": 1.07,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 22.99,
-        "cpc": 1.07,
-        "ctr": 100.0
+        "keyword": "rice snack",
+        "spend": 4.21,
+        "sales": 95.94,
+        "clicks": 4,
+        "impressions": 11,
+        "purchases": 4,
+        "roas": 22.79,
+        "cpc": 1.05,
+        "ctr": 36.36
        },
        {
         "keyword": "b00n536rjw",
@@ -12782,6 +12771,17 @@ const FIN_DATA = {
         "roas": 22.16,
         "cpc": 1.11,
         "ctr": 100.0
+       },
+       {
+        "keyword": "b0gpfbnvs9",
+        "spend": 1.12,
+        "sales": 24.6,
+        "clicks": 1,
+        "impressions": 4,
+        "purchases": 1,
+        "roas": 21.96,
+        "cpc": 1.12,
+        "ctr": 25.0
        },
        {
         "keyword": "b0gpz4n8b4",
@@ -12806,17 +12806,6 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
-        "keyword": "b0gpfbnvs9",
-        "spend": 1.12,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 4,
-        "purchases": 1,
-        "roas": 21.96,
-        "cpc": 1.12,
-        "ctr": 25.0
-       },
-       {
         "keyword": "naeiae pop rice snack, 100% korean rice, air-popped (pack of 5)",
         "spend": 1.14,
         "sales": 24.6,
@@ -12829,17 +12818,6 @@ const FIN_DATA = {
        },
        {
         "keyword": "rice snacks low sodium",
-        "spend": 1.14,
-        "sales": 24.6,
-        "clicks": 1,
-        "impressions": 1,
-        "purchases": 1,
-        "roas": 21.58,
-        "cpc": 1.14,
-        "ctr": 100.0
-       },
-       {
-        "keyword": "white rice snacks",
         "spend": 1.14,
         "sales": 24.6,
         "clicks": 1,
@@ -12872,37 +12850,15 @@ const FIN_DATA = {
         "ctr": 15.0
        },
        {
-        "keyword": "b0hnvsrc2k",
-        "spend": 2.62,
+        "keyword": "pop rice snack baby",
+        "spend": 3.2,
         "sales": 49.2,
         "clicks": 3,
-        "impressions": 6,
+        "impressions": 13,
         "purchases": 2,
-        "roas": 18.78,
-        "cpc": 0.87,
-        "ctr": 50.0
-       },
-       {
-        "keyword": "rice snack",
-        "spend": 5.21,
-        "sales": 95.94,
-        "clicks": 5,
-        "impressions": 17,
-        "purchases": 4,
-        "roas": 18.41,
-        "cpc": 1.04,
-        "ctr": 29.41
-       },
-       {
-        "keyword": "b06xrs28kq",
-        "spend": 1.62,
-        "sales": 24.6,
-        "clicks": 2,
-        "impressions": 16,
-        "purchases": 1,
-        "roas": 15.19,
-        "cpc": 0.81,
-        "ctr": 12.5
+        "roas": 15.38,
+        "cpc": 1.07,
+        "ctr": 23.08
        },
        {
         "keyword": "white rice crackers",
@@ -12914,17 +12870,6 @@ const FIN_DATA = {
         "roas": 14.75,
         "cpc": 1.04,
         "ctr": 12.9
-       },
-       {
-        "keyword": "pop rice snack baby",
-        "spend": 3.34,
-        "sales": 49.2,
-        "clicks": 4,
-        "impressions": 16,
-        "purchases": 2,
-        "roas": 14.73,
-        "cpc": 0.83,
-        "ctr": 25.0
        },
        {
         "keyword": "rice cakes",
@@ -12993,6 +12938,17 @@ const FIN_DATA = {
         "ctr": 100.0
        },
        {
+        "keyword": "b0hnvsrc2k",
+        "spend": 2.24,
+        "sales": 24.6,
+        "clicks": 2,
+        "impressions": 5,
+        "purchases": 1,
+        "roas": 10.98,
+        "cpc": 1.12,
+        "ctr": 40.0
+       },
+       {
         "keyword": "b0hlp1bh43",
         "spend": 2.24,
         "sales": 24.6,
@@ -13002,6 +12958,17 @@ const FIN_DATA = {
         "roas": 10.98,
         "cpc": 1.12,
         "ctr": 22.22
+       },
+       {
+        "keyword": "white rice snacks",
+        "spend": 2.28,
+        "sales": 24.6,
+        "clicks": 2,
+        "impressions": 4,
+        "purchases": 1,
+        "roas": 10.79,
+        "cpc": 1.14,
+        "ctr": 50.0
        },
        {
         "keyword": "rice pop for baby",
@@ -13074,11 +13041,11 @@ const FIN_DATA = {
         "spend": 5.93,
         "sales": 49.2,
         "clicks": 6,
-        "impressions": 123,
+        "impressions": 128,
         "purchases": 2,
         "roas": 8.3,
         "cpc": 0.99,
-        "ctr": 4.88
+        "ctr": 4.69
        },
        {
         "keyword": "rice puffs snack",
@@ -13092,6 +13059,17 @@ const FIN_DATA = {
         "ctr": 25.0
        },
        {
+        "keyword": "b0f98fdd6w",
+        "spend": 3.31,
+        "sales": 24.6,
+        "clicks": 3,
+        "impressions": 19,
+        "purchases": 1,
+        "roas": 7.43,
+        "cpc": 1.1,
+        "ctr": 15.79
+       },
+       {
         "keyword": "b0gw864r3b",
         "spend": 3.36,
         "sales": 24.6,
@@ -13103,17 +13081,6 @@ const FIN_DATA = {
         "ctr": 27.27
        },
        {
-        "keyword": "rice cake snacks",
-        "spend": 3.4,
-        "sales": 24.6,
-        "clicks": 4,
-        "impressions": 38,
-        "purchases": 1,
-        "roas": 7.24,
-        "cpc": 0.85,
-        "ctr": 10.53
-       },
-       {
         "keyword": "뻥튀기",
         "spend": 3.86,
         "sales": 24.6,
@@ -13121,30 +13088,19 @@ const FIN_DATA = {
         "impressions": 12,
         "purchases": 1,
         "roas": 6.37,
-        "cpc": 0.96,
+        "cpc": 0.97,
         "ctr": 33.33
        },
        {
-        "keyword": "rice balls",
-        "spend": 3.86,
-        "sales": 24.6,
-        "clicks": 4,
-        "impressions": 66,
-        "purchases": 1,
-        "roas": 6.37,
-        "cpc": 0.97,
-        "ctr": 6.06
-       },
-       {
         "keyword": "low calorie snack",
-        "spend": 4.0,
+        "spend": 3.95,
         "sales": 24.6,
         "clicks": 5,
-        "impressions": 12,
+        "impressions": 21,
         "purchases": 1,
-        "roas": 6.15,
-        "cpc": 0.8,
-        "ctr": 41.67
+        "roas": 6.23,
+        "cpc": 0.79,
+        "ctr": 23.81
        },
        {
         "keyword": "b00lmgow4q",
@@ -13169,28 +13125,6 @@ const FIN_DATA = {
         "ctr": 26.67
        },
        {
-        "keyword": "mini rice cakes",
-        "spend": 8.65,
-        "sales": 49.2,
-        "clicks": 11,
-        "impressions": 188,
-        "purchases": 2,
-        "roas": 5.69,
-        "cpc": 0.79,
-        "ctr": 5.85
-       },
-       {
-        "keyword": "b01fgdlvjy",
-        "spend": 4.34,
-        "sales": 24.6,
-        "clicks": 5,
-        "impressions": 38,
-        "purchases": 1,
-        "roas": 5.67,
-        "cpc": 0.87,
-        "ctr": 13.16
-       },
-       {
         "keyword": "rice snacks",
         "spend": 8.78,
         "sales": 49.2,
@@ -13202,26 +13136,48 @@ const FIN_DATA = {
         "ctr": 5.06
        },
        {
-        "keyword": "b0f98fdd6w",
-        "spend": 4.43,
+        "keyword": "rice balls",
+        "spend": 4.74,
         "sales": 24.6,
-        "clicks": 4,
-        "impressions": 22,
+        "clicks": 5,
+        "impressions": 68,
         "purchases": 1,
-        "roas": 5.55,
-        "cpc": 1.11,
-        "ctr": 18.18
+        "roas": 5.19,
+        "cpc": 0.95,
+        "ctr": 7.35
+       },
+       {
+        "keyword": "rice cracker",
+        "spend": 29.73,
+        "sales": 147.6,
+        "clicks": 26,
+        "impressions": 1813,
+        "purchases": 5,
+        "roas": 4.96,
+        "cpc": 1.14,
+        "ctr": 1.43
+       },
+       {
+        "keyword": "rice cake snacks",
+        "spend": 5.24,
+        "sales": 24.6,
+        "clicks": 6,
+        "impressions": 43,
+        "purchases": 1,
+        "roas": 4.69,
+        "cpc": 0.87,
+        "ctr": 13.95
        },
        {
         "keyword": "baby feeding pillow",
-        "spend": 10.98,
+        "spend": 11.92,
         "sales": 54.9,
-        "clicks": 11,
-        "impressions": 167,
+        "clicks": 12,
+        "impressions": 173,
         "purchases": 1,
-        "roas": 5.0,
-        "cpc": 1.0,
-        "ctr": 6.59
+        "roas": 4.61,
+        "cpc": 0.99,
+        "ctr": 6.94
        },
        {
         "keyword": "korean rice snacks",
@@ -13235,26 +13191,15 @@ const FIN_DATA = {
         "ctr": 2.83
        },
        {
-        "keyword": "rice cracker",
-        "spend": 28.53,
-        "sales": 123.0,
-        "clicks": 25,
-        "impressions": 1656,
-        "purchases": 4,
-        "roas": 4.31,
-        "cpc": 1.14,
-        "ctr": 1.51
-       },
-       {
         "keyword": "떡뻥",
-        "spend": 23.21,
+        "spend": 21.89,
         "sales": 98.4,
-        "clicks": 26,
-        "impressions": 137,
+        "clicks": 24,
+        "impressions": 128,
         "purchases": 4,
-        "roas": 4.24,
-        "cpc": 0.89,
-        "ctr": 18.98
+        "roas": 4.5,
+        "cpc": 0.91,
+        "ctr": 18.75
        },
        {
         "keyword": "rice puffs",
@@ -13279,15 +13224,26 @@ const FIN_DATA = {
         "ctr": 2.44
        },
        {
-        "keyword": "b0bmjcwyb6",
-        "spend": 9.86,
+        "keyword": "mini rice cakes",
+        "spend": 8.65,
         "sales": 24.6,
         "clicks": 11,
-        "impressions": 370,
+        "impressions": 192,
         "purchases": 1,
-        "roas": 2.49,
+        "roas": 2.84,
+        "cpc": 0.79,
+        "ctr": 5.73
+       },
+       {
+        "keyword": "b0bmjcwyb6",
+        "spend": 9.01,
+        "sales": 24.6,
+        "clicks": 10,
+        "impressions": 300,
+        "purchases": 1,
+        "roas": 2.73,
         "cpc": 0.9,
-        "ctr": 2.97
+        "ctr": 3.33
        },
        {
         "keyword": "breastfeeding pillow",
@@ -13301,18 +13257,73 @@ const FIN_DATA = {
         "ctr": 0.62
        },
        {
-        "keyword": "pop rice snack",
-        "spend": 12.7,
-        "sales": 24.6,
-        "clicks": 12,
-        "impressions": 562,
-        "purchases": 1,
-        "roas": 1.94,
-        "cpc": 1.06,
-        "ctr": 2.14
+        "keyword": "baby snacks",
+        "spend": 43.05,
+        "sales": 71.34,
+        "clicks": 40,
+        "impressions": 3325,
+        "purchases": 3,
+        "roas": 1.66,
+        "cpc": 1.08,
+        "ctr": 1.2
        }
       ],
       "worst": [
+       {
+        "keyword": "crispy rice",
+        "spend": 11.44,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 213,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.04,
+        "ctr": 5.16
+       },
+       {
+        "keyword": "b08bxcstd5",
+        "spend": 5.71,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 213,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 2.82
+       },
+       {
+        "keyword": "nursing pillow",
+        "spend": 12.13,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 385,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 3.12
+       },
+       {
+        "keyword": "b0ck77sqjw",
+        "spend": 11.1,
+        "sales": 0.0,
+        "clicks": 11,
+        "impressions": 187,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.01,
+        "ctr": 5.88
+       },
+       {
+        "keyword": "b01c5rac5i",
+        "spend": 5.84,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 287,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.65,
+        "ctr": 3.14
+       },
        {
         "keyword": "rice cakes korean",
         "spend": 7.51,
@@ -13323,6 +13334,193 @@ const FIN_DATA = {
         "roas": 0.0,
         "cpc": 1.07,
         "ctr": 19.44
+       },
+       {
+        "keyword": "japanese rice crackers",
+        "spend": 13.96,
+        "sales": 0.0,
+        "clicks": 16,
+        "impressions": 1917,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.87,
+        "ctr": 0.83
+       },
+       {
+        "keyword": "b0h4xrf45t",
+        "spend": 8.52,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 263,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 3.42
+       },
+       {
+        "keyword": "b0gvp3n93y",
+        "spend": 5.68,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 88,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 6.82
+       },
+       {
+        "keyword": "b0g4t2fkqg",
+        "spend": 7.84,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 225,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.12,
+        "ctr": 3.11
+       },
+       {
+        "keyword": "puffed rice",
+        "spend": 59.82,
+        "sales": 0.0,
+        "clicks": 53,
+        "impressions": 7776,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.13,
+        "ctr": 0.68
+       },
+       {
+        "keyword": "popped rice",
+        "spend": 8.18,
+        "sales": 0.0,
+        "clicks": 9,
+        "impressions": 51,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.91,
+        "ctr": 17.65
+       },
+       {
+        "keyword": "b0fk9w1rbz",
+        "spend": 7.14,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 283,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 2.83
+       },
+       {
+        "keyword": "white rice cakes",
+        "spend": 13.36,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 274,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.95,
+        "ctr": 5.11
+       },
+       {
+        "keyword": "crackers",
+        "spend": 10.03,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 561,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.84,
+        "ctr": 2.14
+       },
+       {
+        "keyword": "b0fq5lq24d",
+        "spend": 7.53,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 274,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.94,
+        "ctr": 2.92
+       },
+       {
+        "keyword": "b0bzhvzswq",
+        "spend": 13.33,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 777,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.11,
+        "ctr": 1.54
+       },
+       {
+        "keyword": "b0bycsqs4l",
+        "spend": 28.0,
+        "sales": 0.0,
+        "clicks": 29,
+        "impressions": 3494,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.97,
+        "ctr": 0.83
+       },
+       {
+        "keyword": "rice rolls snack",
+        "spend": 5.48,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 186,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.91,
+        "ctr": 3.23
+       },
+       {
+        "keyword": "bottle feeding pillow",
+        "spend": 8.23,
+        "sales": 0.0,
+        "clicks": 8,
+        "impressions": 72,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.03,
+        "ctr": 11.11
+       },
+       {
+        "keyword": "b0g1hql8zc",
+        "spend": 11.1,
+        "sales": 0.0,
+        "clicks": 12,
+        "impressions": 623,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.93,
+        "ctr": 1.93
+       },
+       {
+        "keyword": "b0dwwywhpb",
+        "spend": 8.88,
+        "sales": 0.0,
+        "clicks": 10,
+        "impressions": 387,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.89,
+        "ctr": 2.58
+       },
+       {
+        "keyword": "b0dwsdjjn1",
+        "spend": 5.15,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 122,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.86,
+        "ctr": 4.92
        },
        {
         "keyword": "puffed rice snacks",
@@ -13347,28 +13545,6 @@ const FIN_DATA = {
         "ctr": 1.75
        },
        {
-        "keyword": "b0fq5lq24d",
-        "spend": 7.53,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 274,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.94,
-        "ctr": 2.92
-       },
-       {
-        "keyword": "b0bycsqs4l",
-        "spend": 29.12,
-        "sales": 0.0,
-        "clicks": 30,
-        "impressions": 3708,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.97,
-        "ctr": 0.81
-       },
-       {
         "keyword": "rice pops",
         "spend": 5.57,
         "sales": 0.0,
@@ -13378,17 +13554,6 @@ const FIN_DATA = {
         "roas": 0.0,
         "cpc": 0.93,
         "ctr": 10.91
-       },
-       {
-        "keyword": "nursing pillow",
-        "spend": 12.13,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 385,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.01,
-        "ctr": 3.12
        },
        {
         "keyword": "한국 과자",
@@ -13413,17 +13578,6 @@ const FIN_DATA = {
         "ctr": 12.68
        },
        {
-        "keyword": "popped rice",
-        "spend": 8.18,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 51,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 17.65
-       },
-       {
         "keyword": "b0h24wmjdn",
         "spend": 7.52,
         "sales": 0.0,
@@ -13436,14 +13590,14 @@ const FIN_DATA = {
        },
        {
         "keyword": "rice crisps",
-        "spend": 13.61,
+        "spend": 11.23,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 816,
+        "clicks": 10,
+        "impressions": 789,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 1.47
+        "cpc": 1.12,
+        "ctr": 1.27
        },
        {
         "keyword": "korean rice crackers snack",
@@ -13468,17 +13622,6 @@ const FIN_DATA = {
         "ctr": 29.41
        },
        {
-        "keyword": "bottle feeding pillow",
-        "spend": 8.23,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 72,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 11.11
-       },
-       {
         "keyword": "b0gxlpc2bv",
         "spend": 5.21,
         "sales": 0.0,
@@ -13491,36 +13634,25 @@ const FIN_DATA = {
        },
        {
         "keyword": "b0gtzhdnkd",
-        "spend": 7.91,
+        "spend": 8.88,
         "sales": 0.0,
-        "clicks": 8,
-        "impressions": 826,
+        "clicks": 9,
+        "impressions": 846,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.99,
-        "ctr": 0.97
+        "ctr": 1.06
        },
        {
-        "keyword": "b0g1hql8zc",
-        "spend": 11.1,
+        "keyword": "b0fwc2pwqr",
+        "spend": 5.6,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 623,
+        "clicks": 5,
+        "impressions": 65,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.92,
-        "ctr": 1.93
-       },
-       {
-        "keyword": "b0fk9w1rbz",
-        "spend": 7.14,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 283,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 2.83
+        "cpc": 1.12,
+        "ctr": 7.69
        },
        {
         "keyword": "b0fd8czhyq",
@@ -13534,28 +13666,6 @@ const FIN_DATA = {
         "ctr": 2.91
        },
        {
-        "keyword": "b0dwwywhpb",
-        "spend": 8.88,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 387,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.89,
-        "ctr": 2.58
-       },
-       {
-        "keyword": "b0ck77sqjw",
-        "spend": 9.98,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 170,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 5.88
-       },
-       {
         "keyword": "b09hbll5xg",
         "spend": 5.42,
         "sales": 0.0,
@@ -13567,37 +13677,26 @@ const FIN_DATA = {
         "ctr": 4.2
        },
        {
-        "keyword": "b0h4xrf45t",
-        "spend": 8.52,
-        "sales": 0.0,
-        "clicks": 9,
-        "impressions": 263,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 3.42
-       },
-       {
         "keyword": "puff rice",
         "spend": 6.0,
         "sales": 0.0,
         "clicks": 5,
-        "impressions": 87,
+        "impressions": 95,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.2,
-        "ctr": 5.75
+        "ctr": 5.26
        },
        {
         "keyword": "korean rice",
-        "spend": 6.98,
+        "spend": 5.78,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 905,
+        "clicks": 6,
+        "impressions": 793,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.0,
-        "ctr": 0.77
+        "cpc": 0.96,
+        "ctr": 0.76
        },
        {
         "keyword": "baby cereal",
@@ -13611,26 +13710,26 @@ const FIN_DATA = {
         "ctr": 4.1
        },
        {
-        "keyword": "japanese snacks",
-        "spend": 9.61,
+        "keyword": "b0h7wy5x95",
+        "spend": 5.06,
         "sales": 0.0,
-        "clicks": 9,
-        "impressions": 352,
+        "clicks": 5,
+        "impressions": 70,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.07,
-        "ctr": 2.56
+        "cpc": 1.01,
+        "ctr": 7.14
        },
        {
-        "keyword": "crackers",
-        "spend": 10.03,
+        "keyword": "japanese snacks",
+        "spend": 10.76,
         "sales": 0.0,
-        "clicks": 12,
-        "impressions": 503,
+        "clicks": 10,
+        "impressions": 475,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.84,
-        "ctr": 2.39
+        "cpc": 1.08,
+        "ctr": 2.11
        },
        {
         "keyword": "baby bottle holder pillow",
@@ -13645,14 +13744,25 @@ const FIN_DATA = {
        },
        {
         "keyword": "baby bottle",
-        "spend": 7.23,
+        "spend": 8.82,
         "sales": 0.0,
-        "clicks": 9,
-        "impressions": 184,
+        "clicks": 11,
+        "impressions": 267,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.8,
-        "ctr": 4.89
+        "ctr": 4.12
+       },
+       {
+        "keyword": "b0fxhjy6z7",
+        "spend": 5.71,
+        "sales": 0.0,
+        "clicks": 7,
+        "impressions": 129,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 0.82,
+        "ctr": 5.43
        },
        {
         "keyword": "b0fg7qzr5g",
@@ -13667,47 +13777,25 @@ const FIN_DATA = {
        },
        {
         "keyword": "b0dwx3k35c",
-        "spend": 6.37,
+        "spend": 7.29,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 156,
+        "clicks": 8,
+        "impressions": 164,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.91,
-        "ctr": 4.49
-       },
-       {
-        "keyword": "b0dwsdjjn1",
-        "spend": 5.15,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 122,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.86,
-        "ctr": 4.92
+        "ctr": 4.88
        },
        {
         "keyword": "rice pudding",
-        "spend": 6.34,
+        "spend": 5.5,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 259,
+        "clicks": 6,
+        "impressions": 231,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 0.91,
-        "ctr": 2.7
-       },
-       {
-        "keyword": "japanese rice crackers",
-        "spend": 14.84,
-        "sales": 0.0,
-        "clicks": 17,
-        "impressions": 2344,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.87,
-        "ctr": 0.73
+        "cpc": 0.92,
+        "ctr": 2.6
        },
        {
         "keyword": "korean rice crackers",
@@ -13721,28 +13809,6 @@ const FIN_DATA = {
         "ctr": 1.93
        },
        {
-        "keyword": "crispy rice",
-        "spend": 12.31,
-        "sales": 0.0,
-        "clicks": 12,
-        "impressions": 199,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.03,
-        "ctr": 6.03
-       },
-       {
-        "keyword": "b01c5rac5i",
-        "spend": 5.25,
-        "sales": 0.0,
-        "clicks": 8,
-        "impressions": 265,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.66,
-        "ctr": 3.02
-       },
-       {
         "keyword": "b0f94r694j",
         "spend": 10.08,
         "sales": 0.0,
@@ -13754,26 +13820,37 @@ const FIN_DATA = {
         "ctr": 2.22
        },
        {
+        "keyword": "puffed snacks",
+        "spend": 5.92,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 186,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.18,
+        "ctr": 2.69
+       },
+       {
         "keyword": "thin rice cakes",
         "spend": 9.85,
         "sales": 0.0,
         "clicks": 12,
-        "impressions": 891,
+        "impressions": 945,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 0.82,
-        "ctr": 1.35
+        "ctr": 1.27
        },
        {
         "keyword": "rice popcorn",
-        "spend": 10.19,
+        "spend": 9.54,
         "sales": 0.0,
-        "clicks": 10,
-        "impressions": 71,
+        "clicks": 9,
+        "impressions": 67,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.02,
-        "ctr": 14.08
+        "cpc": 1.06,
+        "ctr": 13.43
        },
        {
         "keyword": "rice krispies",
@@ -13798,48 +13875,26 @@ const FIN_DATA = {
         "ctr": 7.14
        },
        {
-        "keyword": "white rice cakes",
-        "spend": 13.36,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 274,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 5.11
-       },
-       {
-        "keyword": "popped rice cakes",
-        "spend": 6.53,
+        "keyword": "b0fn4qrgzw",
+        "spend": 6.4,
         "sales": 0.0,
         "clicks": 6,
-        "impressions": 47,
+        "impressions": 244,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.09,
-        "ctr": 12.77
-       },
-       {
-        "keyword": "b0fn4qrgzw",
-        "spend": 5.28,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 235,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 2.13
+        "cpc": 1.07,
+        "ctr": 2.46
        },
        {
         "keyword": "korean rice snack",
-        "spend": 7.94,
+        "spend": 6.74,
         "sales": 0.0,
-        "clicks": 7,
-        "impressions": 445,
+        "clicks": 6,
+        "impressions": 308,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.13,
-        "ctr": 1.57
+        "cpc": 1.12,
+        "ctr": 1.95
        },
        {
         "keyword": "b0gshjc9m7",
@@ -13890,22 +13945,22 @@ const FIN_DATA = {
         "spend": 7.76,
         "sales": 0.0,
         "clicks": 7,
-        "impressions": 269,
+        "impressions": 343,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.11,
-        "ctr": 2.6
+        "ctr": 2.04
        },
        {
         "keyword": "rice cakes mini",
-        "spend": 6.0,
+        "spend": 7.11,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 162,
+        "clicks": 6,
+        "impressions": 250,
         "purchases": 0,
         "roas": 0.0,
-        "cpc": 1.2,
-        "ctr": 3.09
+        "cpc": 1.19,
+        "ctr": 2.4
        },
        {
         "keyword": "baby food",
@@ -13919,37 +13974,26 @@ const FIN_DATA = {
         "ctr": 5.68
        },
        {
-        "keyword": "b0h8bmkztp",
-        "spend": 5.22,
+        "keyword": "travel nursing pillow",
+        "spend": 11.9,
         "sales": 0.0,
-        "clicks": 5,
-        "impressions": 37,
+        "clicks": 10,
+        "impressions": 258,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.19,
+        "ctr": 3.88
+       },
+       {
+        "keyword": "b0f9y6dz34",
+        "spend": 14.52,
+        "sales": 0.0,
+        "clicks": 14,
+        "impressions": 869,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.04,
-        "ctr": 13.51
-       },
-       {
-        "keyword": "b0cdc428zn",
-        "spend": 5.24,
-        "sales": 0.0,
-        "clicks": 5,
-        "impressions": 111,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.05,
-        "ctr": 4.5
-       },
-       {
-        "keyword": "b0bzhvzswq",
-        "spend": 11.65,
-        "sales": 0.0,
-        "clicks": 11,
-        "impressions": 721,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.06,
-        "ctr": 1.53
+        "ctr": 1.61
        },
        {
         "keyword": "nursing pillows for breastfeeding",
@@ -13985,28 +14029,6 @@ const FIN_DATA = {
         "ctr": 2.78
        },
        {
-        "keyword": "b0g4t2fkqg",
-        "spend": 6.72,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 213,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.12,
-        "ctr": 2.82
-       },
-       {
-        "keyword": "travel nursing pillow",
-        "spend": 11.9,
-        "sales": 0.0,
-        "clicks": 10,
-        "impressions": 258,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.19,
-        "ctr": 3.88
-       },
-       {
         "keyword": "toddler snacks",
         "spend": 5.75,
         "sales": 0.0,
@@ -14018,28 +14040,6 @@ const FIN_DATA = {
         "ctr": 9.43
        },
        {
-        "keyword": "b0f9y6dz34",
-        "spend": 14.52,
-        "sales": 0.0,
-        "clicks": 14,
-        "impressions": 869,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 1.04,
-        "ctr": 1.61
-       },
-       {
-        "keyword": "b0gvp3n93y",
-        "spend": 5.68,
-        "sales": 0.0,
-        "clicks": 6,
-        "impressions": 88,
-        "purchases": 0,
-        "roas": 0.0,
-        "cpc": 0.95,
-        "ctr": 6.82
-       },
-       {
         "keyword": "baby seat",
         "spend": 5.66,
         "sales": 0.0,
@@ -14049,6 +14049,17 @@ const FIN_DATA = {
         "roas": 0.0,
         "cpc": 0.94,
         "ctr": 3.9
+       },
+       {
+        "keyword": "b0h8bmkztp",
+        "spend": 5.22,
+        "sales": 0.0,
+        "clicks": 5,
+        "impressions": 30,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.04,
+        "ctr": 16.67
        },
        {
         "keyword": "b0fr7qb6sl",
@@ -14099,33 +14110,44 @@ const FIN_DATA = {
         "spend": 8.96,
         "sales": 0.0,
         "clicks": 8,
-        "impressions": 404,
+        "impressions": 405,
         "purchases": 0,
         "roas": 0.0,
         "cpc": 1.12,
         "ctr": 1.98
        },
        {
+        "keyword": "rice sticks",
+        "spend": 6.53,
+        "sales": 0.0,
+        "clicks": 6,
+        "impressions": 51,
+        "purchases": 0,
+        "roas": 0.0,
+        "cpc": 1.09,
+        "ctr": 11.76
+       },
+       {
         "keyword": "low calorie snacks",
-        "spend": 49.78,
-        "sales": 49.2,
-        "clicks": 62,
-        "impressions": 830,
-        "purchases": 2,
-        "roas": 0.99,
+        "spend": 48.18,
+        "sales": 24.6,
+        "clicks": 60,
+        "impressions": 785,
+        "purchases": 1,
+        "roas": 0.51,
         "cpc": 0.8,
-        "ctr": 7.47
+        "ctr": 7.64
        },
        {
         "keyword": "rice crackers",
-        "spend": 109.32,
+        "spend": 112.32,
         "sales": 147.6,
-        "clicks": 98,
-        "impressions": 24398,
+        "clicks": 99,
+        "impressions": 24189,
         "purchases": 6,
-        "roas": 1.35,
-        "cpc": 1.12,
-        "ctr": 0.4
+        "roas": 1.31,
+        "cpc": 1.13,
+        "ctr": 0.41
        },
        {
         "keyword": "rice cracker snacks",
@@ -14139,37 +14161,26 @@ const FIN_DATA = {
         "ctr": 1.37
        },
        {
-        "keyword": "baby snacks",
-        "spend": 45.42,
-        "sales": 71.34,
-        "clicks": 42,
-        "impressions": 3270,
-        "purchases": 3,
-        "roas": 1.57,
-        "cpc": 1.08,
-        "ctr": 1.28
-       },
-       {
-        "keyword": "puffed rice",
-        "spend": 58.88,
-        "sales": 98.4,
-        "clicks": 52,
-        "impressions": 7845,
-        "purchases": 3,
-        "roas": 1.67,
-        "cpc": 1.13,
-        "ctr": 0.66
-       },
-       {
         "keyword": "pop rice snack",
-        "spend": 12.7,
+        "spend": 16.37,
         "sales": 24.6,
-        "clicks": 12,
-        "impressions": 562,
+        "clicks": 16,
+        "impressions": 696,
         "purchases": 1,
-        "roas": 1.94,
-        "cpc": 1.06,
-        "ctr": 2.14
+        "roas": 1.5,
+        "cpc": 1.02,
+        "ctr": 2.3
+       },
+       {
+        "keyword": "baby snacks",
+        "spend": 43.05,
+        "sales": 71.34,
+        "clicks": 40,
+        "impressions": 3325,
+        "purchases": 3,
+        "roas": 1.66,
+        "cpc": 1.08,
+        "ctr": 1.2
        },
        {
         "keyword": "breastfeeding pillow",
@@ -14184,14 +14195,25 @@ const FIN_DATA = {
        },
        {
         "keyword": "b0bmjcwyb6",
-        "spend": 9.86,
+        "spend": 9.01,
+        "sales": 24.6,
+        "clicks": 10,
+        "impressions": 300,
+        "purchases": 1,
+        "roas": 2.73,
+        "cpc": 0.9,
+        "ctr": 3.33
+       },
+       {
+        "keyword": "mini rice cakes",
+        "spend": 8.65,
         "sales": 24.6,
         "clicks": 11,
-        "impressions": 370,
+        "impressions": 192,
         "purchases": 1,
-        "roas": 2.49,
-        "cpc": 0.9,
-        "ctr": 2.97
+        "roas": 2.84,
+        "cpc": 0.79,
+        "ctr": 5.73
        },
        {
         "keyword": "b0hd9nftqq",
@@ -14217,25 +14239,14 @@ const FIN_DATA = {
        },
        {
         "keyword": "떡뻥",
-        "spend": 23.21,
+        "spend": 21.89,
         "sales": 98.4,
-        "clicks": 26,
-        "impressions": 137,
+        "clicks": 24,
+        "impressions": 128,
         "purchases": 4,
-        "roas": 4.24,
-        "cpc": 0.89,
-        "ctr": 18.98
-       },
-       {
-        "keyword": "rice cracker",
-        "spend": 28.53,
-        "sales": 123.0,
-        "clicks": 25,
-        "impressions": 1656,
-        "purchases": 4,
-        "roas": 4.31,
-        "cpc": 1.14,
-        "ctr": 1.51
+        "roas": 4.5,
+        "cpc": 0.91,
+        "ctr": 18.75
        },
        {
         "keyword": "korean rice snacks",
@@ -14250,14 +14261,36 @@ const FIN_DATA = {
        },
        {
         "keyword": "baby feeding pillow",
-        "spend": 10.98,
+        "spend": 11.92,
         "sales": 54.9,
-        "clicks": 11,
-        "impressions": 167,
+        "clicks": 12,
+        "impressions": 173,
         "purchases": 1,
-        "roas": 5.0,
-        "cpc": 1.0,
-        "ctr": 6.59
+        "roas": 4.61,
+        "cpc": 0.99,
+        "ctr": 6.94
+       },
+       {
+        "keyword": "rice cake snacks",
+        "spend": 5.24,
+        "sales": 24.6,
+        "clicks": 6,
+        "impressions": 43,
+        "purchases": 1,
+        "roas": 4.69,
+        "cpc": 0.87,
+        "ctr": 13.95
+       },
+       {
+        "keyword": "rice cracker",
+        "spend": 29.73,
+        "sales": 147.6,
+        "clicks": 26,
+        "impressions": 1813,
+        "purchases": 5,
+        "roas": 4.96,
+        "cpc": 1.14,
+        "ctr": 1.43
        },
        {
         "keyword": "rice snacks",
@@ -14271,26 +14304,15 @@ const FIN_DATA = {
         "ctr": 5.06
        },
        {
-        "keyword": "mini rice cakes",
-        "spend": 8.65,
-        "sales": 49.2,
-        "clicks": 11,
-        "impressions": 188,
-        "purchases": 2,
-        "roas": 5.69,
-        "cpc": 0.79,
-        "ctr": 5.85
-       },
-       {
         "keyword": "b0g3myqvbd",
         "spend": 5.93,
         "sales": 49.2,
         "clicks": 6,
-        "impressions": 123,
+        "impressions": 128,
         "purchases": 2,
         "roas": 8.3,
         "cpc": 0.99,
-        "ctr": 4.88
+        "ctr": 4.69
        },
        {
         "keyword": "korean baby snack",
@@ -14335,24 +14357,13 @@ const FIN_DATA = {
         "roas": 14.75,
         "cpc": 1.04,
         "ctr": 12.9
-       },
-       {
-        "keyword": "rice snack",
-        "spend": 5.21,
-        "sales": 95.94,
-        "clicks": 5,
-        "impressions": 17,
-        "purchases": 4,
-        "roas": 18.41,
-        "cpc": 1.04,
-        "ctr": 29.41
        }
       ]
      }
     },
     "actual": {
-     "from": "2026-11-07",
-     "to": "2026-12-06",
+     "from": "2026-11-08",
+     "to": "2026-12-07",
      "days": 30
     }
    }
@@ -14361,78 +14372,78 @@ const FIN_DATA = {
    "Grosmimi",
    "Naeiae"
   ],
-  "date_range": "2026-11-07 to 2026-12-06"
+  "date_range": "2026-11-08 to 2026-12-07"
  },
  "gsc_queries": [
   {
    "query": "onzenna",
-   "impressions": 1340,
-   "clicks": 130,
-   "ctr": 9.7,
+   "impressions": 1280,
+   "clicks": 126,
+   "ctr": 9.84,
    "position": 3.0
   },
   {
    "query": "grosmimi",
-   "impressions": 3304,
+   "impressions": 3324,
    "clicks": 60,
-   "ctr": 1.82,
-   "position": 5.7
+   "ctr": 1.81,
+   "position": 5.6
   },
   {
    "query": "hawaiian names",
-   "impressions": 4042,
-   "clicks": 50,
-   "ctr": 1.24,
-   "position": 7.7
+   "impressions": 3984,
+   "clicks": 48,
+   "ctr": 1.2,
+   "position": 7.6
   },
   {
    "query": "hawaiian girl names",
-   "impressions": 4702,
-   "clicks": 46,
-   "ctr": 0.98,
+   "impressions": 4634,
+   "clicks": 44,
+   "ctr": 0.95,
    "position": 8.5
   },
   {
    "query": "hawaiian boy names",
-   "impressions": 2882,
-   "clicks": 42,
-   "ctr": 1.46,
+   "impressions": 2802,
+   "clicks": 40,
+   "ctr": 1.43,
    "position": 7.9
   },
   {
    "query": "grosmimi straw cup",
-   "impressions": 5182,
+   "impressions": 5192,
    "clicks": 28,
    "ctr": 0.54,
    "position": 5.6
   },
   {
+   "query": "french names",
+   "impressions": 16948,
+   "clicks": 24,
+   "ctr": 0.14,
+   "position": 8.0
+  },
+  {
    "query": "cha and mom",
-   "impressions": 112,
-   "clicks": 28,
-   "ctr": 25.0,
+   "impressions": 106,
+   "clicks": 24,
+   "ctr": 22.64,
    "position": 2.6
   },
   {
-   "query": "french names",
-   "impressions": 17034,
-   "clicks": 26,
-   "ctr": 0.15,
-   "position": 8.1
+   "query": "korean baby products",
+   "impressions": 322,
+   "clicks": 22,
+   "ctr": 6.83,
+   "position": 4.5
   },
   {
    "query": "why is my toddler suddenly refusing milk",
-   "impressions": 484,
-   "clicks": 22,
-   "ctr": 4.55,
-   "position": 1.7
-  },
-  {
-   "query": "korean baby products",
-   "impressions": 332,
-   "clicks": 22,
-   "ctr": 6.63,
-   "position": 4.5
+   "impressions": 478,
+   "clicks": 20,
+   "ctr": 4.18,
+   "position": 1.8
   },
   {
    "query": "onzenna cup",
@@ -14443,208 +14454,198 @@ const FIN_DATA = {
   },
   {
    "query": "cha&mom",
-   "impressions": 272,
+   "impressions": 270,
    "clicks": 18,
-   "ctr": 6.62,
-   "position": 4.0
-  },
-  {
-   "query": "hawaiian names for girls",
-   "impressions": 1922,
-   "clicks": 16,
-   "ctr": 0.83,
-   "position": 7.6
+   "ctr": 6.67,
+   "position": 4.2
   },
   {
    "query": "ozenna",
-   "impressions": 76,
+   "impressions": 78,
    "clicks": 16,
-   "ctr": 21.05,
-   "position": 2.6
+   "ctr": 20.51,
+   "position": 2.8
   },
   {
-   "query": "korean girl names",
-   "impressions": 2662,
-   "clicks": 14,
-   "ctr": 0.53,
-   "position": 9.5
+   "query": "hawaiian names for girls",
+   "impressions": 1886,
+   "clicks": 16,
+   "ctr": 0.85,
+   "position": 7.7
   },
   {
    "query": "ppsu",
-   "impressions": 2852,
-   "clicks": 14,
-   "ctr": 0.49,
-   "position": 8.0
+   "impressions": 2858,
+   "clicks": 16,
+   "ctr": 0.56,
+   "position": 7.9
   },
   {
    "query": "zezebaebae",
-   "impressions": 64,
+   "impressions": 66,
    "clicks": 14,
-   "ctr": 21.88,
+   "ctr": 21.21,
    "position": 1.1
   },
   {
-   "query": "hawaiian baby names",
-   "impressions": 774,
+   "query": "korean girl names",
+   "impressions": 2668,
    "clicks": 14,
-   "ctr": 1.81,
-   "position": 7.2
+   "ctr": 0.52,
+   "position": 9.0
   },
   {
    "query": "hawaiian boy names and meanings",
-   "impressions": 342,
+   "impressions": 338,
    "clicks": 12,
-   "ctr": 3.51,
-   "position": 6.0
+   "ctr": 3.55,
+   "position": 5.8
+  },
+  {
+   "query": "hawaiian baby names",
+   "impressions": 758,
+   "clicks": 12,
+   "ctr": 1.58,
+   "position": 7.3
   },
   {
    "query": "arabic names",
-   "impressions": 3576,
+   "impressions": 3678,
    "clicks": 12,
-   "ctr": 0.34,
-   "position": 6.9
+   "ctr": 0.33,
+   "position": 6.8
   }
  ],
  "keyword_rankings": {
   "7d": [
    {
     "query": "onzenna",
-    "clicks": 22,
-    "impressions": 120,
-    "avg_position": 3.4,
-    "ctr": 18.33,
+    "clicks": 16,
+    "impressions": 100,
+    "avg_position": 3.1,
+    "ctr": 16.0,
     "weekly_positions": [
-     3.4
-    ]
-   },
-   {
-    "query": "grosmimi",
-    "clicks": 10,
-    "impressions": 610,
-    "avg_position": 5.6,
-    "ctr": 1.64,
-    "weekly_positions": [
-     5.6
+     3.1
     ]
    },
    {
     "query": "french names",
     "clicks": 10,
-    "impressions": 5846,
-    "avg_position": 6.0,
-    "ctr": 0.17,
+    "impressions": 5132,
+    "avg_position": 6.4,
+    "ctr": 0.19,
     "weekly_positions": [
-     6.0
+     6.4
     ]
    },
    {
     "query": "ppsu",
     "clicks": 8,
-    "impressions": 672,
-    "avg_position": 7.1,
-    "ctr": 1.19,
+    "impressions": 660,
+    "avg_position": 7.0,
+    "ctr": 1.21,
     "weekly_positions": [
-     7.1
+     7.0
+    ]
+   },
+   {
+    "query": "grosmimi",
+    "clicks": 6,
+    "impressions": 604,
+    "avg_position": 5.6,
+    "ctr": 0.99,
+    "weekly_positions": [
+     5.6
     ]
    },
    {
     "query": "explain the meaning, kanji characters, and popularity trends of japanese names",
-    "clicks": 8,
-    "impressions": 24,
-    "avg_position": 1.8,
+    "clicks": 6,
+    "impressions": 18,
+    "avg_position": 2.0,
     "ctr": 33.33,
     "weekly_positions": [
-     1.8
+     2.0
     ]
    },
    {
-    "query": "korean baby toys",
+    "query": "ozenna",
     "clicks": 4,
-    "impressions": 16,
-    "avg_position": 3.3,
-    "ctr": 25.0,
+    "impressions": 14,
+    "avg_position": 2.9,
+    "ctr": 28.57,
     "weekly_positions": [
-     3.3
+     2.9
     ]
    },
    {
     "query": "japanese names and meanings",
     "clicks": 4,
-    "impressions": 250,
-    "avg_position": 7.8,
-    "ctr": 1.6,
+    "impressions": 254,
+    "avg_position": 7.9,
+    "ctr": 1.57,
     "weekly_positions": [
-     7.8
+     7.9
     ]
    },
    {
     "query": "hawaiian names for girls",
     "clicks": 4,
-    "impressions": 148,
-    "avg_position": 8.4,
-    "ctr": 2.7,
+    "impressions": 150,
+    "avg_position": 8.6,
+    "ctr": 2.67,
     "weekly_positions": [
-     8.4
+     8.6
     ]
    },
    {
-    "query": "hawaiian boy names and meanings",
+    "query": "hawaiian girl names",
     "clicks": 4,
-    "impressions": 80,
-    "avg_position": 6.2,
-    "ctr": 5.0,
+    "impressions": 156,
+    "avg_position": 9.7,
+    "ctr": 2.56,
     "weekly_positions": [
-     6.2
+     9.7
     ]
    },
    {
-    "query": "grosmimi stainless steel straw cup",
+    "query": "grosmimi stainless steel bottle",
     "clicks": 4,
-    "impressions": 82,
-    "avg_position": 4.2,
-    "ctr": 4.88,
+    "impressions": 10,
+    "avg_position": 7.2,
+    "ctr": 40.0,
     "weekly_positions": [
-     4.2
-    ]
-   },
-   {
-    "query": "grosmimi bottle",
-    "clicks": 4,
-    "impressions": 66,
-    "avg_position": 5.2,
-    "ctr": 6.06,
-    "weekly_positions": [
-     5.2
-    ]
-   },
-   {
-    "query": "dry skin behind baby ears",
-    "clicks": 4,
-    "impressions": 44,
-    "avg_position": 8.5,
-    "ctr": 9.09,
-    "weekly_positions": [
-     8.5
-    ]
-   },
-   {
-    "query": "cha&mom",
-    "clicks": 4,
-    "impressions": 46,
-    "avg_position": 5.1,
-    "ctr": 8.7,
-    "weekly_positions": [
-     5.1
+     7.2
     ]
    },
    {
     "query": "baby boy names 2026",
     "clicks": 4,
-    "impressions": 44,
-    "avg_position": 14.1,
-    "ctr": 9.09,
+    "impressions": 56,
+    "avg_position": 12.8,
+    "ctr": 7.14,
     "weekly_positions": [
-     14.1
+     12.8
+    ]
+   },
+   {
+    "query": "8 month old not eating solids",
+    "clicks": 4,
+    "impressions": 42,
+    "avg_position": 3.4,
+    "ctr": 9.52,
+    "weekly_positions": [
+     3.4
+    ]
+   },
+   {
+    "query": "8 month old doesnt like solids",
+    "clicks": 4,
+    "impressions": 14,
+    "avg_position": 3.5,
+    "ctr": 28.57,
+    "weekly_positions": [
+     3.5
     ]
    },
    {
@@ -14658,16 +14659,6 @@ const FIN_DATA = {
     ]
    },
    {
-    "query": "hawaiian girl names",
-    "clicks": 4,
-    "impressions": 162,
-    "avg_position": 9.9,
-    "ctr": 2.47,
-    "weekly_positions": [
-     9.9
-    ]
-   },
-   {
     "query": "hawaiian baby girl names and meanings",
     "clicks": 4,
     "impressions": 18,
@@ -14678,225 +14669,245 @@ const FIN_DATA = {
     ]
    },
    {
-    "query": "best korean baby products",
-    "clicks": 4,
-    "impressions": 16,
-    "avg_position": 4.6,
-    "ctr": 25.0,
-    "weekly_positions": [
-     4.6
-    ]
-   },
-   {
-    "query": "unique girl hawaiian names with meaning",
-    "clicks": 4,
-    "impressions": 24,
-    "avg_position": 5.6,
-    "ctr": 16.67,
-    "weekly_positions": [
-     5.6
-    ]
-   },
-   {
-    "query": "ozenna",
-    "clicks": 4,
-    "impressions": 14,
-    "avg_position": 3.1,
-    "ctr": 28.57,
-    "weekly_positions": [
-     3.1
-    ]
-   },
-   {
-    "query": "grosmimi stainless steel bottle",
-    "clicks": 4,
-    "impressions": 8,
-    "avg_position": 7.2,
-    "ctr": 50.0,
-    "weekly_positions": [
-     7.2
-    ]
-   },
-   {
-    "query": "ชื่อเกาหลีผู้หญิง",
+    "query": "ชื่อผู้หญิงเกาหลี",
     "clicks": 2,
-    "impressions": 346,
-    "avg_position": 8.0,
-    "ctr": 0.58,
+    "impressions": 260,
+    "avg_position": 7.6,
+    "ctr": 0.77,
     "weekly_positions": [
-     8.0
+     7.6
     ]
    },
    {
     "query": "yes",
     "clicks": 2,
-    "impressions": 30,
+    "impressions": 36,
+    "avg_position": 3.6,
+    "ctr": 5.56,
+    "weekly_positions": [
+     3.6
+    ]
+   },
+   {
+    "query": "why is behind my baby's ear crusty",
+    "clicks": 2,
+    "impressions": 10,
     "avg_position": 4.2,
-    "ctr": 6.67,
+    "ctr": 20.0,
     "weekly_positions": [
      4.2
     ]
    },
    {
-    "query": "yellow crust on baby ear",
+    "query": "when do babies drop to 3 bottles",
     "clicks": 2,
-    "impressions": 20,
-    "avg_position": 5.9,
-    "ctr": 10.0,
+    "impressions": 8,
+    "avg_position": 6.5,
+    "ctr": 25.0,
     "weekly_positions": [
-     5.9
+     6.5
     ]
    },
    {
-    "query": "when can you stop using baby detergent",
+    "query": "unique italian names",
     "clicks": 2,
-    "impressions": 20,
-    "avg_position": 4.5,
-    "ctr": 10.0,
+    "impressions": 32,
+    "avg_position": 9.5,
+    "ctr": 6.25,
     "weekly_positions": [
-     4.5
+     9.5
+    ]
+   },
+   {
+    "query": "rarest names in the world",
+    "clicks": 2,
+    "impressions": 120,
+    "avg_position": 9.7,
+    "ctr": 1.67,
+    "weekly_positions": [
+     9.7
+    ]
+   },
+   {
+    "query": "rare first names",
+    "clicks": 2,
+    "impressions": 36,
+    "avg_position": 4.8,
+    "ctr": 5.56,
+    "weekly_positions": [
+     4.8
+    ]
+   },
+   {
+    "query": "pacifier types",
+    "clicks": 2,
+    "impressions": 94,
+    "avg_position": 7.9,
+    "ctr": 2.13,
+    "weekly_positions": [
+     7.9
+    ]
+   },
+   {
+    "query": "pacifier shapes",
+    "clicks": 2,
+    "impressions": 92,
+    "avg_position": 5.5,
+    "ctr": 2.17,
+    "weekly_positions": [
+     5.5
+    ]
+   },
+   {
+    "query": "nature names",
+    "clicks": 2,
+    "impressions": 154,
+    "avg_position": 11.1,
+    "ctr": 1.3,
+    "weekly_positions": [
+     11.1
     ]
    }
   ],
   "30d": [
    {
     "query": "onzenna",
-    "clicks": 130,
-    "impressions": 1340,
+    "clicks": 126,
+    "impressions": 1280,
     "avg_position": 3.0,
-    "ctr": 9.7,
+    "ctr": 9.84,
     "weekly_positions": [
-     3.2,
+     3.1,
      2.8,
-     2.7,
-     3.2,
-     3.7
+     2.9,
+     3.3,
+     2.6
     ]
    },
    {
     "query": "grosmimi",
     "clicks": 60,
-    "impressions": 3304,
-    "avg_position": 5.7,
-    "ctr": 1.82,
+    "impressions": 3324,
+    "avg_position": 5.6,
+    "ctr": 1.81,
     "weekly_positions": [
-     5.3,
-     5.9,
-     5.6,
-     5.9,
+     5.4,
+     5.8,
+     5.7,
+     5.8,
      5.2
     ]
    },
    {
     "query": "hawaiian names",
-    "clicks": 50,
-    "impressions": 4042,
-    "avg_position": 7.7,
-    "ctr": 1.24,
+    "clicks": 48,
+    "impressions": 3984,
+    "avg_position": 7.6,
+    "ctr": 1.2,
     "weekly_positions": [
-     7.9,
-     8.0,
+     8.1,
+     8.1,
      8.4,
-     7.2,
-     5.4
+     6.8,
+     4.0
     ]
    },
    {
     "query": "hawaiian girl names",
-    "clicks": 46,
-    "impressions": 4702,
+    "clicks": 44,
+    "impressions": 4634,
     "avg_position": 8.5,
-    "ctr": 0.98,
+    "ctr": 0.95,
     "weekly_positions": [
      8.9,
-     8.5,
-     6.8,
-     9.3,
-     9.7
+     8.4,
+     6.5,
+     9.9,
+     8.6
     ]
    },
    {
     "query": "hawaiian boy names",
-    "clicks": 42,
-    "impressions": 2882,
+    "clicks": 40,
+    "impressions": 2802,
     "avg_position": 7.9,
-    "ctr": 1.46,
+    "ctr": 1.43,
     "weekly_positions": [
+     8.1,
      8.0,
-     8.2,
-     8.2,
-     7.5,
-     7.6
+     7.9,
+     7.8,
+     7.3
     ]
    },
    {
     "query": "grosmimi straw cup",
     "clicks": 28,
-    "impressions": 5182,
+    "impressions": 5192,
     "avg_position": 5.6,
     "ctr": 0.54,
     "weekly_positions": [
-     5.3,
-     5.9,
+     5.7,
+     5.7,
      5.5,
      5.4,
-     6.2
+     6.8
+    ]
+   },
+   {
+    "query": "french names",
+    "clicks": 24,
+    "impressions": 16948,
+    "avg_position": 8.0,
+    "ctr": 0.14,
+    "weekly_positions": [
+     9.1,
+     9.2,
+     8.4,
+     5.6,
+     7.0
     ]
    },
    {
     "query": "cha and mom",
-    "clicks": 28,
-    "impressions": 112,
+    "clicks": 24,
+    "impressions": 106,
     "avg_position": 2.6,
-    "ctr": 25.0,
+    "ctr": 22.64,
     "weekly_positions": [
-     2.9,
-     1.8,
-     2.3,
+     3.2,
+     1.7,
+     2.6,
      3.4,
      null
     ]
    },
    {
-    "query": "french names",
-    "clicks": 26,
-    "impressions": 17034,
-    "avg_position": 8.1,
-    "ctr": 0.15,
+    "query": "korean baby products",
+    "clicks": 22,
+    "impressions": 322,
+    "avg_position": 4.5,
+    "ctr": 6.83,
     "weekly_positions": [
-     9.1,
-     9.1,
-     8.9,
-     5.5,
-     6.9
+     4.3,
+     4.7,
+     4.2,
+     4.6,
+     5.3
     ]
    },
    {
     "query": "why is my toddler suddenly refusing milk",
-    "clicks": 22,
-    "impressions": 484,
-    "avg_position": 1.7,
-    "ctr": 4.55,
+    "clicks": 20,
+    "impressions": 478,
+    "avg_position": 1.8,
+    "ctr": 4.18,
     "weekly_positions": [
      1.1,
      2.0,
      1.2,
-     2.4,
-     2.5
-    ]
-   },
-   {
-    "query": "korean baby products",
-    "clicks": 22,
-    "impressions": 332,
-    "avg_position": 4.5,
-    "ctr": 6.63,
-    "weekly_positions": [
-     4.2,
-     5.1,
-     4.0,
-     5.0,
-     3.7
+     2.7,
+     2.3
     ]
    },
    {
@@ -14916,353 +14927,353 @@ const FIN_DATA = {
    {
     "query": "cha&mom",
     "clicks": 18,
-    "impressions": 272,
-    "avg_position": 4.0,
-    "ctr": 6.62,
+    "impressions": 270,
+    "avg_position": 4.2,
+    "ctr": 6.67,
     "weekly_positions": [
+     3.4,
+     4.8,
+     3.4,
+     4.6,
+     7.5
+    ]
+   },
+   {
+    "query": "ozenna",
+    "clicks": 16,
+    "impressions": 78,
+    "avg_position": 2.8,
+    "ctr": 20.51,
+    "weekly_positions": [
+     1.7,
+     2.3,
      2.9,
-     4.2,
-     4.5,
-     4.0,
+     3.4,
      6.0
     ]
    },
    {
     "query": "hawaiian names for girls",
     "clicks": 16,
-    "impressions": 1922,
-    "avg_position": 7.6,
-    "ctr": 0.83,
+    "impressions": 1886,
+    "avg_position": 7.7,
+    "ctr": 0.85,
     "weekly_positions": [
-     7.2,
+     7.5,
      8.5,
-     6.5,
+     6.1,
      8.5,
-     6.8
-    ]
-   },
-   {
-    "query": "ozenna",
-    "clicks": 16,
-    "impressions": 76,
-    "avg_position": 2.6,
-    "ctr": 21.05,
-    "weekly_positions": [
-     1.7,
-     1.6,
-     3.1,
-     3.9,
-     1.0
-    ]
-   },
-   {
-    "query": "korean girl names",
-    "clicks": 14,
-    "impressions": 2662,
-    "avg_position": 9.5,
-    "ctr": 0.53,
-    "weekly_positions": [
-     11.5,
-     8.8,
-     9.0,
-     9.3,
      8.4
     ]
    },
    {
     "query": "ppsu",
-    "clicks": 14,
-    "impressions": 2852,
-    "avg_position": 8.0,
-    "ctr": 0.49,
+    "clicks": 16,
+    "impressions": 2858,
+    "avg_position": 7.9,
+    "ctr": 0.56,
     "weekly_positions": [
-     8.7,
-     8.2,
-     8.2,
-     7.6,
-     5.9
+     8.6,
+     8.3,
+     8.1,
+     7.2,
+     6.5
     ]
    },
    {
     "query": "zezebaebae",
     "clicks": 14,
-    "impressions": 64,
+    "impressions": 66,
     "avg_position": 1.1,
-    "ctr": 21.88,
+    "ctr": 21.21,
     "weekly_positions": [
      1.0,
-     1.3,
+     1.4,
      1.1,
      1.0,
      1.0
     ]
    },
    {
-    "query": "hawaiian baby names",
+    "query": "korean girl names",
     "clicks": 14,
-    "impressions": 774,
-    "avg_position": 7.2,
-    "ctr": 1.81,
+    "impressions": 2668,
+    "avg_position": 9.0,
+    "ctr": 0.52,
     "weekly_positions": [
-     6.4,
-     6.9,
-     5.6,
-     8.5,
-     16.1
+     10.2,
+     8.9,
+     8.9,
+     9.1,
+     6.4
     ]
    },
    {
     "query": "hawaiian boy names and meanings",
     "clicks": 12,
-    "impressions": 342,
-    "avg_position": 6.0,
-    "ctr": 3.51,
+    "impressions": 338,
+    "avg_position": 5.8,
+    "ctr": 3.55,
     "weekly_positions": [
-     7.8,
-     4.4,
-     5.7,
-     5.9,
-     6.3
+     7.4,
+     4.6,
+     5.6,
+     6.0,
+     3.9
+    ]
+   },
+   {
+    "query": "hawaiian baby names",
+    "clicks": 12,
+    "impressions": 758,
+    "avg_position": 7.3,
+    "ctr": 1.58,
+    "weekly_positions": [
+     6.3,
+     7.0,
+     6.3,
+     8.9,
+     8.8
     ]
    },
    {
     "query": "arabic names",
     "clicks": 12,
-    "impressions": 3576,
-    "avg_position": 6.9,
-    "ctr": 0.34,
+    "impressions": 3678,
+    "avg_position": 6.8,
+    "ctr": 0.33,
     "weekly_positions": [
-     9.8,
-     6.4,
-     5.0,
-     6.5,
-     6.6
+     9.2,
+     6.1,
+     4.9,
+     6.8,
+     6.9
     ]
    },
    {
     "query": "alpremio feeding seat",
     "clicks": 12,
-    "impressions": 296,
-    "avg_position": 3.4,
-    "ctr": 4.05,
+    "impressions": 292,
+    "avg_position": 3.3,
+    "ctr": 4.11,
     "weekly_positions": [
+     3.5,
+     2.9,
      3.8,
-     2.7,
-     3.7,
      3.2,
-     3.0
-    ]
-   },
-   {
-    "query": "pacifier shapes",
-    "clicks": 12,
-    "impressions": 442,
-    "avg_position": 4.1,
-    "ctr": 2.71,
-    "weekly_positions": [
-     3.8,
-     4.2,
-     2.8,
-     6.0,
-     3.2
+     2.6
     ]
    },
    {
     "query": "ppsu material",
     "clicks": 10,
-    "impressions": 1164,
-    "avg_position": 7.1,
-    "ctr": 0.86,
+    "impressions": 1180,
+    "avg_position": 7.2,
+    "ctr": 0.85,
     "weekly_positions": [
      7.5,
-     7.9,
-     6.9,
-     6.3,
-     7.0
-    ]
-   },
-   {
-    "query": "korean baby toys",
-    "clicks": 10,
-    "impressions": 104,
-    "avg_position": 4.8,
-    "ctr": 9.62,
-    "weekly_positions": [
-     5.5,
-     5.8,
-     4.8,
-     2.5,
-     5.0
-    ]
-   },
-   {
-    "query": "infant car seat crash test ratings",
-    "clicks": 10,
-    "impressions": 312,
-    "avg_position": 8.2,
-    "ctr": 3.21,
-    "weekly_positions": [
-     8.0,
-     8.9,
      7.8,
-     7.9,
-     8.5
+     7.0,
+     6.1,
+     9.1
+    ]
+   },
+   {
+    "query": "pacifier shapes",
+    "clicks": 10,
+    "impressions": 440,
+    "avg_position": 4.2,
+    "ctr": 2.27,
+    "weekly_positions": [
+     3.8,
+     4.0,
+     3.2,
+     5.8,
+     3.5
+    ]
+   },
+   {
+    "query": "hawaiian girl names and meanings",
+    "clicks": 10,
+    "impressions": 402,
+    "avg_position": 6.8,
+    "ctr": 2.49,
+    "weekly_positions": [
+     7.2,
+     5.8,
+     6.9,
+     7.6,
+     5.4
+    ]
+   },
+   {
+    "query": "cradle cap on ears",
+    "clicks": 10,
+    "impressions": 546,
+    "avg_position": 3.7,
+    "ctr": 1.83,
+    "weekly_positions": [
+     3.7,
+     3.8,
+     4.0,
+     3.3,
+     4.0
     ]
    }
   ],
   "90d": [
    {
     "query": "onzenna",
-    "clicks": 614,
-    "impressions": 4883,
+    "clicks": 604,
+    "impressions": 4861,
     "avg_position": 2.6,
-    "ctr": 12.57,
+    "ctr": 12.43,
     "weekly_positions": [
      2.2,
-     2.1,
      2.2,
+     2.1,
      2.4,
+     2.2,
      2.1,
      2.2,
-     2.0,
      2.9,
      3.4,
-     2.9,
+     2.8,
      2.7,
-     3.2,
-     3.3
+     3.3,
+     2.9
     ]
    },
    {
     "query": "hawaiian girl names",
-    "clicks": 166,
-    "impressions": 13804,
-    "avg_position": 7.7,
-    "ctr": 1.2,
+    "clicks": 162,
+    "impressions": 13638,
+    "avg_position": 7.8,
+    "ctr": 1.19,
     "weekly_positions": [
-     6.3,
-     4.3,
-     7.4,
-     4.9,
-     8.5,
-     8.1,
+     6.0,
+     5.5,
+     6.7,
+     5.7,
+     8.4,
      8.0,
      8.1,
+     8.4,
      9.1,
-     9.1,
-     8.0,
-     7.2,
-     9.9
+     8.9,
+     7.7,
+     7.7,
+     9.7
     ]
    },
    {
     "query": "grosmimi",
     "clicks": 162,
-    "impressions": 10514,
+    "impressions": 10450,
     "avg_position": 5.4,
-    "ctr": 1.54,
+    "ctr": 1.55,
     "weekly_positions": [
-     5.3,
-     4.7,
+     5.2,
+     4.8,
      5.6,
      5.9,
-     5.3,
+     5.4,
      5.0,
-     5.3,
-     4.9,
-     5.3,
-     5.5,
+     5.1,
+     5.0,
+     5.4,
+     5.6,
      5.7,
-     5.8,
-     5.7
+     5.9,
+     5.5
     ]
    },
    {
     "query": "grosmimi straw cup",
-    "clicks": 112,
-    "impressions": 16186,
+    "clicks": 108,
+    "impressions": 16116,
     "avg_position": 5.4,
-    "ctr": 0.69,
+    "ctr": 0.67,
     "weekly_positions": [
-     4.3,
-     4.0,
-     4.8,
+     4.1,
+     3.9,
+     5.1,
      6.5,
-     5.8,
-     5.8,
-     5.2,
+     6.0,
+     5.5,
+     5.3,
      5.3,
      5.4,
-     6.0,
-     5.3,
-     5.6,
-     5.5
+     5.9,
+     5.4,
+     5.5,
+     5.8
     ]
    },
    {
     "query": "hawaiian boy names",
     "clicks": 106,
-    "impressions": 8462,
+    "impressions": 8430,
     "avg_position": 8.0,
-    "ctr": 1.25,
+    "ctr": 1.26,
     "weekly_positions": [
-     7.7,
+     8.2,
      9.5,
-     12.2,
-     7.0,
+     11.6,
      6.3,
+     7.1,
      7.6,
      7.9,
-     7.8,
-     7.4,
+     7.9,
+     7.1,
+     8.4,
      8.3,
-     8.1,
-     7.7,
-     7.8
+     7.6,
+     7.5
     ]
    },
    {
     "query": "korean baby products",
     "clicks": 104,
-    "impressions": 1130,
-    "avg_position": 3.8,
-    "ctr": 9.2,
+    "impressions": 1126,
+    "avg_position": 3.9,
+    "ctr": 9.24,
     "weekly_positions": [
      2.3,
-     2.8,
-     3.8,
      3.0,
-     2.8,
-     3.2,
+     3.7,
+     3.0,
+     3.0,
+     3.4,
      4.6,
-     5.0,
-     4.4,
-     3.8,
+     4.8,
      4.5,
+     3.9,
+     4.4,
      5.2,
-     4.1
+     4.4
     ]
    },
    {
     "query": "hawaiian names",
     "clicks": 86,
-    "impressions": 8126,
+    "impressions": 8016,
     "avg_position": 9.7,
-    "ctr": 1.06,
+    "ctr": 1.07,
     "weekly_positions": [
-     3.9,
-     28.5,
-     14.5,
-     7.3,
-     8.8,
+     3.6,
+     32.3,
+     11.6,
+     7.4,
+     8.9,
      8.1,
-     9.0,
-     7.3,
-     7.9,
-     7.9,
+     8.8,
+     6.9,
+     8.3,
+     7.7,
+     8.1,
      8.4,
-     7.8,
-     6.4
+     5.3
     ]
    },
    {
@@ -15278,109 +15289,87 @@ const FIN_DATA = {
      null,
      null,
      5.3,
-     4.7,
+     4.4,
+     6.3,
      5.9,
-     5.8,
-     5.7,
-     5.6,
-     3.8,
+     5.5,
+     5.2,
+     4.2,
      5.0
     ]
    },
    {
     "query": "ozenna",
-    "clicks": 66,
-    "impressions": 284,
-    "avg_position": 1.9,
-    "ctr": 23.24,
+    "clicks": 64,
+    "impressions": 282,
+    "avg_position": 2.0,
+    "ctr": 22.7,
     "weekly_positions": [
-     2.3,
+     2.7,
      1.8,
-     1.9,
+     1.4,
      1.2,
      1.0,
-     1.2,
-     1.5,
+     1.4,
+     1.3,
      1.0,
      2.3,
-     1.5,
-     2.9,
-     3.9,
-     2.1
+     1.3,
+     3.3,
+     3.4,
+     3.3
     ]
    },
    {
     "query": "french names",
     "clicks": 62,
-    "impressions": 29372,
+    "impressions": 30060,
     "avg_position": 8.1,
     "ctr": 0.21,
     "weekly_positions": [
      2.0,
-     3.0,
-     8.0,
-     8.2,
-     7.6,
-     9.5,
-     8.9,
-     8.6,
-     8.7,
-     9.2,
-     9.3,
-     6.8,
-     6.3
-    ]
-   },
-   {
-    "query": "rare names",
-    "clicks": 60,
-    "impressions": 10918,
-    "avg_position": 6.2,
-    "ctr": 0.55,
-    "weekly_positions": [
-     2.8,
-     2.4,
-     4.6,
-     4.3,
      4.7,
-     4.5,
-     7.2,
-     9.3,
-     5.1,
-     7.1,
+     8.0,
+     8.1,
      7.9,
-     11.0,
-     10.5
+     9.6,
+     8.7,
+     8.6,
+     8.8,
+     9.2,
+     9.4,
+     6.4,
+     6.4
     ]
    },
    {
     "query": "cha&mom",
     "clicks": 60,
-    "impressions": 662,
+    "impressions": 656,
     "avg_position": 4.4,
-    "ctr": 9.06,
+    "ctr": 9.15,
     "weekly_positions": [
      3.0,
-     5.0,
+     5.1,
      6.0,
-     4.4,
-     4.3,
-     5.7,
+     4.1,
+     4.6,
+     5.9,
      4.5,
-     4.5,
-     3.0,
      3.9,
-     4.7,
-     3.4,
-     5.0
+     3.1,
+     4.0,
+     4.5,
+     3.8,
+     5.3
     ]
    },
    {
     "query": "zezebaebae",
     "clicks": 56,
-    "impressions": 317,
+    "impressions": 319,
     "avg_position": 1.3,
-    "ctr": 17.67,
+    "ctr": 17.55,
     "weekly_positions": [
      1.5,
      1.3,
@@ -15400,199 +15389,221 @@ const FIN_DATA = {
    {
     "query": "why is my toddler suddenly refusing milk",
     "clicks": 54,
-    "impressions": 1306,
+    "impressions": 1316,
     "avg_position": 3.2,
-    "ctr": 4.13,
+    "ctr": 4.1,
     "weekly_positions": [
-     3.1,
-     4.8,
-     3.3,
+     2.8,
+     5.6,
+     2.4,
      4.4,
-     4.2,
-     5.0,
-     4.7,
+     5.3,
+     4.5,
+     4.1,
      3.0,
      1.3,
      1.3,
      1.9,
-     1.1,
+     1.5,
      3.0
+    ]
+   },
+   {
+    "query": "rare names",
+    "clicks": 54,
+    "impressions": 10450,
+    "avg_position": 6.3,
+    "ctr": 0.52,
+    "weekly_positions": [
+     2.7,
+     2.4,
+     4.9,
+     4.2,
+     4.6,
+     4.8,
+     7.4,
+     9.0,
+     5.1,
+     8.0,
+     7.4,
+     12.5,
+     9.2
     ]
    },
    {
     "query": "alpremio",
     "clicks": 54,
-    "impressions": 1248,
+    "impressions": 1246,
     "avg_position": 3.3,
     "ctr": 4.33,
     "weekly_positions": [
-     3.4,
      3.3,
+     3.3,
+     3.1,
+     3.1,
+     3.3,
+     2.7,
      3.0,
-     3.1,
-     3.2,
-     2.9,
-     2.9,
-     3.1,
-     3.5,
-     3.8,
-     3.5,
      3.4,
+     3.0,
+     4.1,
+     3.6,
+     3.2,
      3.7
-    ]
-   },
-   {
-    "query": "cha and mom",
-    "clicks": 52,
-    "impressions": 236,
-    "avg_position": 2.0,
-    "ctr": 22.03,
-    "weekly_positions": [
-     1.0,
-     1.1,
-     1.4,
-     2.0,
-     1.2,
-     2.0,
-     2.0,
-     2.0,
-     2.2,
-     3.0,
-     1.9,
-     3.0,
-     3.0
-    ]
-   },
-   {
-    "query": "nature names",
-    "clicks": 50,
-    "impressions": 10034,
-    "avg_position": 8.5,
-    "ctr": 0.5,
-    "weekly_positions": [
-     5.9,
-     6.8,
-     6.6,
-     7.6,
-     7.4,
-     8.2,
-     9.5,
-     7.7,
-     9.8,
-     11.0,
-     10.2,
-     11.1,
-     9.6
     ]
    },
    {
     "query": "hawaiian names for girls",
     "clicks": 50,
-    "impressions": 4994,
+    "impressions": 4940,
     "avg_position": 7.2,
-    "ctr": 1.0,
+    "ctr": 1.01,
     "weekly_positions": [
-     7.0,
+     7.3,
      1.0,
-     6.7,
-     5.9,
-     6.7,
+     6.3,
+     6.0,
      6.9,
      6.7,
-     8.4,
-     7.8,
-     8.0,
-     8.0,
-     6.5,
-     8.3
+     6.8,
+     8.8,
+     7.6,
+     8.1,
+     7.7,
+     6.8,
+     8.7
     ]
    },
    {
     "query": "arabic names",
     "clicks": 50,
-    "impressions": 6246,
+    "impressions": 6322,
     "avg_position": 6.8,
-    "ctr": 0.8,
+    "ctr": 0.79,
     "weekly_positions": [
-     3.2,
+     3.1,
      null,
-     3.4,
+     3.8,
+     7.7,
+     7.6,
+     8.0,
+     7.0,
+     8.8,
+     9.8,
      7.5,
-     7.4,
-     8.2,
-     7.3,
-     8.4,
-     9.4,
-     8.1,
-     5.9,
-     5.0,
+     5.5,
+     5.4,
      6.9
+    ]
+   },
+   {
+    "query": "cha and mom",
+    "clicks": 50,
+    "impressions": 234,
+    "avg_position": 2.1,
+    "ctr": 21.37,
+    "weekly_positions": [
+     1.0,
+     1.2,
+     1.3,
+     2.0,
+     1.3,
+     2.4,
+     1.7,
+     2.0,
+     3.5,
+     1.6,
+     1.8,
+     3.2,
+     3.2
+    ]
+   },
+   {
+    "query": "nature names",
+    "clicks": 46,
+    "impressions": 9744,
+    "avg_position": 8.7,
+    "ctr": 0.47,
+    "weekly_positions": [
+     6.1,
+     6.9,
+     6.6,
+     8.0,
+     7.3,
+     8.0,
+     9.7,
+     7.3,
+     10.8,
+     10.3,
+     11.0,
+     10.9,
+     11.0
     ]
    },
    {
     "query": "alpremio feeding seat",
     "clicks": 46,
-    "impressions": 856,
+    "impressions": 854,
     "avg_position": 3.6,
-    "ctr": 5.37,
+    "ctr": 5.39,
     "weekly_positions": [
      2.9,
-     5.0,
-     3.0,
+     5.2,
+     3.2,
      4.2,
+     2.9,
+     3.7,
      3.1,
-     3.5,
-     3.3,
-     4.2,
+     4.5,
      4.1,
-     3.1,
-     3.6,
+     2.8,
+     3.5,
      3.8,
-     2.8
+     2.9
     ]
    },
    {
     "query": "rare baby names",
-    "clicks": 44,
-    "impressions": 2056,
-    "avg_position": 9.4,
-    "ctr": 2.14,
+    "clicks": 42,
+    "impressions": 2012,
+    "avg_position": 9.5,
+    "ctr": 2.09,
     "weekly_positions": [
-     4.0,
-     7.5,
-     9.4,
-     8.7,
-     6.4,
-     8.6,
-     9.7,
-     11.2,
-     10.2,
-     9.0,
-     9.4,
+     4.7,
+     7.4,
+     9.9,
+     8.1,
+     7.1,
+     8.5,
+     9.8,
+     10.8,
+     10.3,
+     9.1,
+     10.4,
      14.8,
-     13.2
+     13.1
     ]
    },
    {
     "query": "hawaiian baby names",
-    "clicks": 44,
-    "impressions": 2254,
-    "avg_position": 7.3,
-    "ctr": 1.95,
+    "clicks": 42,
+    "impressions": 2196,
+    "avg_position": 7.4,
+    "ctr": 1.91,
     "weekly_positions": [
-     5.0,
-     10.9,
-     7.8,
+     7.9,
+     8.5,
+     7.6,
      6.9,
+     7.2,
      7.3,
+     7.6,
      7.2,
-     7.7,
+     6.3,
      7.2,
-     6.4,
-     6.8,
-     6.6,
-     6.4,
-     9.8
+     6.1,
+     6.2,
+     10.5
     ]
    },
    {
@@ -15620,23 +15631,23 @@ const FIN_DATA = {
    {
     "query": "hawaiian boy names and meanings",
     "clicks": 40,
-    "impressions": 1044,
+    "impressions": 1034,
     "avg_position": 6.1,
-    "ctr": 3.83,
+    "ctr": 3.87,
     "weekly_positions": [
-     5.1,
-     1.0,
+     4.5,
+     null,
      5.8,
      6.5,
      6.8,
-     6.4,
      6.5,
-     7.2,
      6.5,
-     6.7,
-     5.0,
-     5.2,
-     6.2
+     7.1,
+     7.0,
+     6.2,
+     4.9,
+     5.4,
+     5.4
     ]
    },
    {
@@ -15647,18 +15658,18 @@ const FIN_DATA = {
     "ctr": 17.86,
     "weekly_positions": [
      3.7,
+     1.2,
      1.3,
-     1.3,
-     2.2,
-     3.0,
-     4.6,
+     2.8,
+     2.7,
+     4.5,
      4.0,
-     4.7,
+     5.5,
      1.8,
      2.2,
-     4.5,
-     7.0,
-     3.3
+     5.4,
+     5.6,
+     3.2
     ]
    }
   ]
@@ -15666,39 +15677,39 @@ const FIN_DATA = {
  "kw_positions_summary": [
   {
    "query": "onzenna",
-   "pos_7d": 3.4,
-   "clicks_7d": 22,
-   "impressions_7d": 120,
+   "pos_7d": 3.1,
+   "clicks_7d": 16,
+   "impressions_7d": 100,
    "pos_30d": 3.0,
-   "clicks_30d": 130,
-   "impressions_30d": 1340,
+   "clicks_30d": 126,
+   "impressions_30d": 1280,
    "pos_90d": 2.6,
-   "clicks_90d": 614,
-   "impressions_90d": 4883
-  },
-  {
-   "query": "hawaiian girl names",
-   "pos_7d": 9.9,
-   "clicks_7d": 4,
-   "impressions_7d": 162,
-   "pos_30d": 8.5,
-   "clicks_30d": 46,
-   "impressions_30d": 4702,
-   "pos_90d": 7.7,
-   "clicks_90d": 166,
-   "impressions_90d": 13804
+   "clicks_90d": 604,
+   "impressions_90d": 4861
   },
   {
    "query": "grosmimi",
    "pos_7d": 5.6,
-   "clicks_7d": 10,
-   "impressions_7d": 610,
-   "pos_30d": 5.7,
+   "clicks_7d": 6,
+   "impressions_7d": 604,
+   "pos_30d": 5.6,
    "clicks_30d": 60,
-   "impressions_30d": 3304,
+   "impressions_30d": 3324,
    "pos_90d": 5.4,
    "clicks_90d": 162,
-   "impressions_90d": 10514
+   "impressions_90d": 10450
+  },
+  {
+   "query": "hawaiian girl names",
+   "pos_7d": 9.7,
+   "clicks_7d": 4,
+   "impressions_7d": 156,
+   "pos_30d": 8.5,
+   "clicks_30d": 44,
+   "impressions_30d": 4634,
+   "pos_90d": 7.8,
+   "clicks_90d": 162,
+   "impressions_90d": 13638
   },
   {
    "query": "grosmimi straw cup",
@@ -15707,10 +15718,10 @@ const FIN_DATA = {
    "impressions_7d": 0,
    "pos_30d": 5.6,
    "clicks_30d": 28,
-   "impressions_30d": 5182,
+   "impressions_30d": 5192,
    "pos_90d": 5.4,
-   "clicks_90d": 112,
-   "impressions_90d": 16186
+   "clicks_90d": 108,
+   "impressions_90d": 16116
   },
   {
    "query": "hawaiian boy names",
@@ -15718,11 +15729,11 @@ const FIN_DATA = {
    "clicks_7d": 0,
    "impressions_7d": 0,
    "pos_30d": 7.9,
-   "clicks_30d": 42,
-   "impressions_30d": 2882,
+   "clicks_30d": 40,
+   "impressions_30d": 2802,
    "pos_90d": 8.0,
    "clicks_90d": 106,
-   "impressions_90d": 8462
+   "impressions_90d": 8430
   },
   {
    "query": "korean baby products",
@@ -15731,22 +15742,22 @@ const FIN_DATA = {
    "impressions_7d": 0,
    "pos_30d": 4.5,
    "clicks_30d": 22,
-   "impressions_30d": 332,
-   "pos_90d": 3.8,
+   "impressions_30d": 322,
+   "pos_90d": 3.9,
    "clicks_90d": 104,
-   "impressions_90d": 1130
+   "impressions_90d": 1126
   },
   {
    "query": "hawaiian names",
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 7.7,
-   "clicks_30d": 50,
-   "impressions_30d": 4042,
+   "pos_30d": 7.6,
+   "clicks_30d": 48,
+   "impressions_30d": 3984,
    "pos_90d": 9.7,
    "clicks_90d": 86,
-   "impressions_90d": 8126
+   "impressions_90d": 8016
   },
   {
    "query": "name skyrocketing guy",
@@ -15762,51 +15773,39 @@ const FIN_DATA = {
   },
   {
    "query": "ozenna",
-   "pos_7d": 3.1,
+   "pos_7d": 2.9,
    "clicks_7d": 4,
    "impressions_7d": 14,
-   "pos_30d": 2.6,
+   "pos_30d": 2.8,
    "clicks_30d": 16,
-   "impressions_30d": 76,
-   "pos_90d": 1.9,
-   "clicks_90d": 66,
-   "impressions_90d": 284
+   "impressions_30d": 78,
+   "pos_90d": 2.0,
+   "clicks_90d": 64,
+   "impressions_90d": 282
   },
   {
    "query": "french names",
-   "pos_7d": 6.0,
+   "pos_7d": 6.4,
    "clicks_7d": 10,
-   "impressions_7d": 5846,
-   "pos_30d": 8.1,
-   "clicks_30d": 26,
-   "impressions_30d": 17034,
+   "impressions_7d": 5132,
+   "pos_30d": 8.0,
+   "clicks_30d": 24,
+   "impressions_30d": 16948,
    "pos_90d": 8.1,
    "clicks_90d": 62,
-   "impressions_90d": 29372
+   "impressions_90d": 30060
   },
   {
    "query": "cha&mom",
-   "pos_7d": 5.1,
-   "clicks_7d": 4,
-   "impressions_7d": 46,
-   "pos_30d": 4.0,
-   "clicks_30d": 18,
-   "impressions_30d": 272,
-   "pos_90d": 4.4,
-   "clicks_90d": 60,
-   "impressions_90d": 662
-  },
-  {
-   "query": "rare names",
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
-   "pos_90d": 6.2,
+   "pos_30d": 4.2,
+   "clicks_30d": 18,
+   "impressions_30d": 270,
+   "pos_90d": 4.4,
    "clicks_90d": 60,
-   "impressions_90d": 10918
+   "impressions_90d": 656
   },
   {
    "query": "zezebaebae",
@@ -15815,10 +15814,10 @@ const FIN_DATA = {
    "impressions_7d": 0,
    "pos_30d": 1.1,
    "clicks_30d": 14,
-   "impressions_30d": 64,
+   "impressions_30d": 66,
    "pos_90d": 1.3,
    "clicks_90d": 56,
-   "impressions_90d": 317
+   "impressions_90d": 319
   },
   {
    "query": "alpremio",
@@ -15830,19 +15829,43 @@ const FIN_DATA = {
    "impressions_30d": 0,
    "pos_90d": 3.3,
    "clicks_90d": 54,
-   "impressions_90d": 1248
+   "impressions_90d": 1246
+  },
+  {
+   "query": "rare names",
+   "pos_7d": null,
+   "clicks_7d": 0,
+   "impressions_7d": 0,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": 6.3,
+   "clicks_90d": 54,
+   "impressions_90d": 10450
   },
   {
    "query": "why is my toddler suddenly refusing milk",
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 1.7,
-   "clicks_30d": 22,
-   "impressions_30d": 484,
+   "pos_30d": 1.8,
+   "clicks_30d": 20,
+   "impressions_30d": 478,
    "pos_90d": 3.2,
    "clicks_90d": 54,
-   "impressions_90d": 1306
+   "impressions_90d": 1316
+  },
+  {
+   "query": "arabic names",
+   "pos_7d": null,
+   "clicks_7d": 0,
+   "impressions_7d": 0,
+   "pos_30d": 6.8,
+   "clicks_30d": 12,
+   "impressions_30d": 3678,
+   "pos_90d": 6.8,
+   "clicks_90d": 50,
+   "impressions_90d": 6322
   },
   {
    "query": "cha and mom",
@@ -15850,83 +15873,59 @@ const FIN_DATA = {
    "clicks_7d": 0,
    "impressions_7d": 0,
    "pos_30d": 2.6,
-   "clicks_30d": 28,
-   "impressions_30d": 112,
-   "pos_90d": 2.0,
-   "clicks_90d": 52,
-   "impressions_90d": 236
-  },
-  {
-   "query": "arabic names",
-   "pos_7d": null,
-   "clicks_7d": 0,
-   "impressions_7d": 0,
-   "pos_30d": 6.9,
-   "clicks_30d": 12,
-   "impressions_30d": 3576,
-   "pos_90d": 6.8,
+   "clicks_30d": 24,
+   "impressions_30d": 106,
+   "pos_90d": 2.1,
    "clicks_90d": 50,
-   "impressions_90d": 6246
+   "impressions_90d": 234
   },
   {
    "query": "hawaiian names for girls",
-   "pos_7d": 8.4,
+   "pos_7d": 8.6,
    "clicks_7d": 4,
-   "impressions_7d": 148,
-   "pos_30d": 7.6,
+   "impressions_7d": 150,
+   "pos_30d": 7.7,
    "clicks_30d": 16,
-   "impressions_30d": 1922,
+   "impressions_30d": 1886,
    "pos_90d": 7.2,
    "clicks_90d": 50,
-   "impressions_90d": 4994
-  },
-  {
-   "query": "nature names",
-   "pos_7d": null,
-   "clicks_7d": 0,
-   "impressions_7d": 0,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
-   "pos_90d": 8.5,
-   "clicks_90d": 50,
-   "impressions_90d": 10034
+   "impressions_90d": 4940
   },
   {
    "query": "alpremio feeding seat",
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 3.4,
+   "pos_30d": 3.3,
    "clicks_30d": 12,
-   "impressions_30d": 296,
+   "impressions_30d": 292,
    "pos_90d": 3.6,
    "clicks_90d": 46,
-   "impressions_90d": 856
+   "impressions_90d": 854
+  },
+  {
+   "query": "nature names",
+   "pos_7d": 11.1,
+   "clicks_7d": 2,
+   "impressions_7d": 154,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": 8.7,
+   "clicks_90d": 46,
+   "impressions_90d": 9744
   },
   {
    "query": "hawaiian baby names",
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 7.2,
-   "clicks_30d": 14,
-   "impressions_30d": 774,
-   "pos_90d": 7.3,
-   "clicks_90d": 44,
-   "impressions_90d": 2254
-  },
-  {
-   "query": "rare baby names",
-   "pos_7d": null,
-   "clicks_7d": 0,
-   "impressions_7d": 0,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
-   "pos_90d": 9.4,
-   "clicks_90d": 44,
-   "impressions_90d": 2056
+   "pos_30d": 7.3,
+   "clicks_30d": 12,
+   "impressions_30d": 758,
+   "pos_90d": 7.4,
+   "clicks_90d": 42,
+   "impressions_90d": 2196
   },
   {
    "query": "onzenna cup",
@@ -15939,6 +15938,18 @@ const FIN_DATA = {
    "pos_90d": 1.0,
    "clicks_90d": 42,
    "impressions_90d": 220
+  },
+  {
+   "query": "rare baby names",
+   "pos_7d": null,
+   "clicks_7d": 0,
+   "impressions_7d": 0,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": 9.5,
+   "clicks_90d": 42,
+   "impressions_90d": 2012
   },
   {
    "query": "cha & mom",
@@ -15954,21 +15965,45 @@ const FIN_DATA = {
   },
   {
    "query": "hawaiian boy names and meanings",
-   "pos_7d": 6.2,
-   "clicks_7d": 4,
-   "impressions_7d": 80,
-   "pos_30d": 6.0,
+   "pos_7d": null,
+   "clicks_7d": 0,
+   "impressions_7d": 0,
+   "pos_30d": 5.8,
    "clicks_30d": 12,
-   "impressions_30d": 342,
+   "impressions_30d": 338,
    "pos_90d": 6.1,
    "clicks_90d": 40,
-   "impressions_90d": 1044
+   "impressions_90d": 1034
+  },
+  {
+   "query": "8 month old doesnt like solids",
+   "pos_7d": 3.5,
+   "clicks_7d": 4,
+   "impressions_7d": 14,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": null,
+   "clicks_90d": 0,
+   "impressions_90d": 0
+  },
+  {
+   "query": "8 month old not eating solids",
+   "pos_7d": 3.4,
+   "clicks_7d": 4,
+   "impressions_7d": 42,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": null,
+   "clicks_90d": 0,
+   "impressions_90d": 0
   },
   {
    "query": "baby boy names 2026",
-   "pos_7d": 14.1,
+   "pos_7d": 12.8,
    "clicks_7d": 4,
-   "impressions_7d": 44,
+   "impressions_7d": 56,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -15977,46 +16012,22 @@ const FIN_DATA = {
    "impressions_90d": 0
   },
   {
-   "query": "best korean baby products",
-   "pos_7d": 4.6,
-   "clicks_7d": 4,
-   "impressions_7d": 16,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
-   "pos_90d": null,
-   "clicks_90d": 0,
-   "impressions_90d": 0
-  },
-  {
-   "query": "dry skin behind baby ears",
-   "pos_7d": 8.5,
-   "clicks_7d": 4,
-   "impressions_7d": 44,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
+   "query": "cradle cap on ears",
+   "pos_7d": null,
+   "clicks_7d": 0,
+   "impressions_7d": 0,
+   "pos_30d": 3.7,
+   "clicks_30d": 10,
+   "impressions_30d": 546,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
   },
   {
    "query": "explain the meaning, kanji characters, and popularity trends of japanese names",
-   "pos_7d": 1.8,
-   "clicks_7d": 8,
-   "impressions_7d": 24,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
-   "pos_90d": null,
-   "clicks_90d": 0,
-   "impressions_90d": 0
-  },
-  {
-   "query": "grosmimi bottle",
-   "pos_7d": 5.2,
-   "clicks_7d": 4,
-   "impressions_7d": 66,
+   "pos_7d": 2.0,
+   "clicks_7d": 6,
+   "impressions_7d": 18,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16028,19 +16039,7 @@ const FIN_DATA = {
    "query": "grosmimi stainless steel bottle",
    "pos_7d": 7.2,
    "clicks_7d": 4,
-   "impressions_7d": 8,
-   "pos_30d": null,
-   "clicks_30d": 0,
-   "impressions_30d": 0,
-   "pos_90d": null,
-   "clicks_90d": 0,
-   "impressions_90d": 0
-  },
-  {
-   "query": "grosmimi stainless steel straw cup",
-   "pos_7d": 4.2,
-   "clicks_7d": 4,
-   "impressions_7d": 82,
+   "impressions_7d": 10,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16061,37 +16060,25 @@ const FIN_DATA = {
    "impressions_90d": 0
   },
   {
-   "query": "infant car seat crash test ratings",
+   "query": "hawaiian girl names and meanings",
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 8.2,
+   "pos_30d": 6.8,
    "clicks_30d": 10,
-   "impressions_30d": 312,
+   "impressions_30d": 402,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
   },
   {
    "query": "japanese names and meanings",
-   "pos_7d": 7.8,
+   "pos_7d": 7.9,
    "clicks_7d": 4,
-   "impressions_7d": 250,
+   "impressions_7d": 254,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
-   "pos_90d": null,
-   "clicks_90d": 0,
-   "impressions_90d": 0
-  },
-  {
-   "query": "korean baby toys",
-   "pos_7d": 3.3,
-   "clicks_7d": 4,
-   "impressions_7d": 16,
-   "pos_30d": 4.8,
-   "clicks_30d": 10,
-   "impressions_30d": 104,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
@@ -16101,9 +16088,9 @@ const FIN_DATA = {
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 9.5,
+   "pos_30d": 9.0,
    "clicks_30d": 14,
-   "impressions_30d": 2662,
+   "impressions_30d": 2668,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
@@ -16122,24 +16109,36 @@ const FIN_DATA = {
   },
   {
    "query": "pacifier shapes",
-   "pos_7d": null,
-   "clicks_7d": 0,
-   "impressions_7d": 0,
-   "pos_30d": 4.1,
-   "clicks_30d": 12,
-   "impressions_30d": 442,
+   "pos_7d": 5.5,
+   "clicks_7d": 2,
+   "impressions_7d": 92,
+   "pos_30d": 4.2,
+   "clicks_30d": 10,
+   "impressions_30d": 440,
+   "pos_90d": null,
+   "clicks_90d": 0,
+   "impressions_90d": 0
+  },
+  {
+   "query": "pacifier types",
+   "pos_7d": 7.9,
+   "clicks_7d": 2,
+   "impressions_7d": 94,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
   },
   {
    "query": "ppsu",
-   "pos_7d": 7.1,
+   "pos_7d": 7.0,
    "clicks_7d": 8,
-   "impressions_7d": 672,
-   "pos_30d": 8.0,
-   "clicks_30d": 14,
-   "impressions_30d": 2852,
+   "impressions_7d": 660,
+   "pos_30d": 7.9,
+   "clicks_30d": 16,
+   "impressions_30d": 2858,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
@@ -16149,18 +16148,18 @@ const FIN_DATA = {
    "pos_7d": null,
    "clicks_7d": 0,
    "impressions_7d": 0,
-   "pos_30d": 7.1,
+   "pos_30d": 7.2,
    "clicks_30d": 10,
-   "impressions_30d": 1164,
+   "impressions_30d": 1180,
    "pos_90d": null,
    "clicks_90d": 0,
    "impressions_90d": 0
   },
   {
-   "query": "unique girl hawaiian names with meaning",
-   "pos_7d": 5.6,
-   "clicks_7d": 4,
-   "impressions_7d": 24,
+   "query": "rare first names",
+   "pos_7d": 4.8,
+   "clicks_7d": 2,
+   "impressions_7d": 36,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16169,10 +16168,10 @@ const FIN_DATA = {
    "impressions_90d": 0
   },
   {
-   "query": "when can you stop using baby detergent",
-   "pos_7d": 4.5,
+   "query": "rarest names in the world",
+   "pos_7d": 9.7,
    "clicks_7d": 2,
-   "impressions_7d": 20,
+   "impressions_7d": 120,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16181,10 +16180,34 @@ const FIN_DATA = {
    "impressions_90d": 0
   },
   {
-   "query": "yellow crust on baby ear",
-   "pos_7d": 5.9,
+   "query": "unique italian names",
+   "pos_7d": 9.5,
    "clicks_7d": 2,
-   "impressions_7d": 20,
+   "impressions_7d": 32,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": null,
+   "clicks_90d": 0,
+   "impressions_90d": 0
+  },
+  {
+   "query": "when do babies drop to 3 bottles",
+   "pos_7d": 6.5,
+   "clicks_7d": 2,
+   "impressions_7d": 8,
+   "pos_30d": null,
+   "clicks_30d": 0,
+   "impressions_30d": 0,
+   "pos_90d": null,
+   "clicks_90d": 0,
+   "impressions_90d": 0
+  },
+  {
+   "query": "why is behind my baby's ear crusty",
+   "pos_7d": 4.2,
+   "clicks_7d": 2,
+   "impressions_7d": 10,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16194,9 +16217,9 @@ const FIN_DATA = {
   },
   {
    "query": "yes",
-   "pos_7d": 4.2,
+   "pos_7d": 3.6,
    "clicks_7d": 2,
-   "impressions_7d": 30,
+   "impressions_7d": 36,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16205,10 +16228,10 @@ const FIN_DATA = {
    "impressions_90d": 0
   },
   {
-   "query": "ชื่อเกาหลีผู้หญิง",
-   "pos_7d": 8.0,
+   "query": "ชื่อผู้หญิงเกาหลี",
+   "pos_7d": 7.6,
    "clicks_7d": 2,
-   "impressions_7d": 346,
+   "impressions_7d": 260,
    "pos_30d": null,
    "clicks_30d": 0,
    "impressions_30d": 0,
@@ -16302,24 +16325,6 @@ const FIN_DATA = {
     "is_ours": true
    },
    {
-    "term": "grossini straw cup",
-    "rank": 176443,
-    "asin_rank": 1,
-    "asin_name": "GROSMIMI Spill Proof no Spill Magic Sippy Cup with Straw with Handle for Baby an",
-    "click_share": 16.32,
-    "conv_share": 4.76,
-    "is_ours": true
-   },
-   {
-    "term": "grosmimi",
-    "rank": 188408,
-    "asin_rank": 1,
-    "asin_name": "GROSMIMI PPSU Baby Straw Cup Stage 2, 12M+, Spill-Proof, 10oz (Dinosaur) | Flip-",
-    "click_share": 16.67,
-    "conv_share": 4.55,
-    "is_ours": true
-   },
-   {
     "term": "grosmimi straw replacement",
     "rank": 188657,
     "asin_rank": 3,
@@ -16398,6 +16403,24 @@ const FIN_DATA = {
     "asin_name": "GROSMIMI Stainless Steel Baby Straw Cup, Spill-Proof, 12M+, 10oz (Cherry)",
     "click_share": 18.35,
     "conv_share": 11.11,
+    "is_ours": true
+   },
+   {
+    "term": "grosmimi stainless steel straw cup",
+    "rank": 246292,
+    "asin_rank": 2,
+    "asin_name": "GROSMIMI Stainless Steel Baby Straw Cup, Spill-Proof, 12M+, 10oz (Balloon)",
+    "click_share": 21.41,
+    "conv_share": 3.7,
+    "is_ours": true
+   },
+   {
+    "term": "toddler milk bottle",
+    "rank": 277412,
+    "asin_rank": 3,
+    "asin_name": "Grosmimi PPSU Straw Cup Stage 2, 12M+ Bite-Ready, 10oz (Dinosaur) | Babies & Tod",
+    "click_share": 4.24,
+    "conv_share": 2.56,
     "is_ours": true
    }
   ],
@@ -16926,11 +16949,11 @@ const FIN_DATA = {
  "traffic_sources": [
   {
    "source": "direct / none",
-   "sessions": 63010,
+   "sessions": 60678,
    "users": 0,
    "revenue": 0.0,
-   "conversions": 420,
-   "conv_rate": 0.67
+   "conversions": 430,
+   "conv_rate": 0.71
   }
  ],
  "channel_traffic": {
@@ -16938,17 +16961,17 @@ const FIN_DATA = {
    "onzenna": {
     "total_sessions": 0,
     "total_purchases": 0,
-    "total_ad_spend": 138,
+    "total_ad_spend": 92,
     "sources": [],
     "ad_detail": [
      {
       "source": "Meta CVR",
-      "clicks": 80,
-      "spend": 138,
-      "sales": 330,
-      "purchases": 7,
-      "cpc": 1.72,
-      "roas": 2.4,
+      "clicks": 56,
+      "spend": 92,
+      "sales": 346,
+      "purchases": 5,
+      "cpc": 1.65,
+      "roas": 3.7,
       "pct": 100.0
      },
      {
@@ -16964,21 +16987,21 @@ const FIN_DATA = {
     ]
    },
    "amazon": {
-    "total_clicks": 2579,
+    "total_clicks": 2475,
     "total_sessions": 0,
     "total_pageviews": 0,
-    "total_spend": 2203,
-    "total_sales": 8138,
-    "total_purchases": 286,
+    "total_spend": 2135,
+    "total_sales": 7274,
+    "total_purchases": 259,
     "sources": [
      {
       "source": "Amazon Ads (Sponsored)",
-      "clicks": 2579,
-      "spend": 2203,
-      "sales": 8138,
-      "purchases": 286,
-      "cpc": 0.85,
-      "roas": 3.7,
+      "clicks": 2475,
+      "spend": 2135,
+      "sales": 7274,
+      "purchases": 259,
+      "cpc": 0.86,
+      "roas": 3.4,
       "pct": 100.0
      },
      {
@@ -17013,87 +17036,87 @@ const FIN_DATA = {
     }
    },
    "meta_detail": {
-    "cvr_clicks": 80,
+    "cvr_clicks": 56,
     "traffic_clicks": 0,
-    "total": 80
+    "total": 56
    },
    "google_clicks": 0
   },
   "7d": {
    "onzenna": {
-    "total_sessions": 10676,
-    "total_purchases": 57,
-    "total_ad_spend": 920,
+    "total_sessions": 10490,
+    "total_purchases": 67,
+    "total_ad_spend": 826,
     "sources": [
      {
       "source": "Direct",
-      "sessions": 7057,
-      "purchases": 9,
-      "pct": 66.1
+      "sessions": 6923,
+      "purchases": 10,
+      "pct": 66.0
      },
      {
       "source": "Organic Social (IG/TikTok/etc)",
-      "sessions": 1127,
+      "sessions": 1118,
       "purchases": 1,
-      "pct": 10.6
+      "pct": 10.7
      },
      {
       "source": "Organic Search (SEO)",
-      "sessions": 762,
+      "sessions": 716,
       "purchases": 2,
-      "pct": 7.1
+      "pct": 6.8
      },
      {
       "source": "Meta + Google (Cross-network)",
-      "sessions": 463,
+      "sessions": 418,
       "purchases": 12,
-      "pct": 4.3
+      "pct": 4.0
      },
      {
       "source": "Google Ads (Paid Search)",
-      "sessions": 373,
-      "purchases": 14,
-      "pct": 3.5
+      "sessions": 410,
+      "purchases": 18,
+      "pct": 3.9
      },
      {
       "source": "Unassigned",
-      "sessions": 342,
-      "purchases": 7,
-      "pct": 3.2
+      "sessions": 359,
+      "purchases": 11,
+      "pct": 3.4
      },
      {
       "source": "Meta Ads (Paid Social)",
-      "sessions": 249,
+      "sessions": 262,
       "purchases": 4,
-      "pct": 2.3
+      "pct": 2.5
      },
      {
       "source": "Referral",
-      "sessions": 185,
-      "purchases": 5,
+      "sessions": 179,
+      "purchases": 6,
       "pct": 1.7
      },
      {
-      "source": "AI Assistant",
+      "source": "Email (Klaviyo)",
       "sessions": 38,
-      "purchases": 1,
+      "purchases": 2,
       "pct": 0.4
      },
      {
-      "source": "Paid Shopping",
-      "sessions": 33,
-      "purchases": 1,
+      "source": "AI Assistant",
+      "sessions": 36,
+      "purchases": 0,
       "pct": 0.3
      },
      {
-      "source": "Email (Klaviyo)",
-      "sessions": 32,
+      "source": "Paid Shopping",
+      "sessions": 20,
       "purchases": 1,
-      "pct": 0.3
+      "pct": 0.2
      },
      {
       "source": "Organic Shopping",
-      "sessions": 12,
+      "sessions": 8,
       "purchases": 0,
       "pct": 0.1
      },
@@ -17107,12 +17130,12 @@ const FIN_DATA = {
     "ad_detail": [
      {
       "source": "Meta CVR",
-      "clicks": 489,
-      "spend": 920,
-      "sales": 1062,
-      "purchases": 18,
-      "cpc": 1.88,
-      "roas": 1.2,
+      "clicks": 474,
+      "spend": 826,
+      "sales": 1449,
+      "purchases": 23,
+      "cpc": 1.74,
+      "roas": 1.8,
       "pct": 100.0
      },
      {
@@ -17128,32 +17151,32 @@ const FIN_DATA = {
     ]
    },
    "amazon": {
-    "total_clicks": 27638,
+    "total_clicks": 22606,
     "total_sessions": 0,
     "total_pageviews": 0,
-    "total_spend": 21560,
-    "total_sales": 79789,
-    "total_purchases": 3013,
+    "total_spend": 19096,
+    "total_sales": 67892,
+    "total_purchases": 2475,
     "sources": [
      {
       "source": "Amazon Ads (Sponsored)",
-      "clicks": 24636,
-      "spend": 20992,
-      "sales": 79789,
-      "purchases": 3013,
-      "cpc": 0.85,
-      "roas": 3.8,
-      "pct": 89.1
+      "clicks": 22606,
+      "spend": 19096,
+      "sales": 67892,
+      "purchases": 2475,
+      "cpc": 0.84,
+      "roas": 3.6,
+      "pct": 100.0
      },
      {
       "source": "Meta Traffic (AMZ landing)",
-      "clicks": 3002,
-      "spend": 567,
+      "clicks": 0,
+      "spend": 0,
       "sales": 0,
       "purchases": 0,
-      "cpc": 0.19,
-      "roas": 0.0,
-      "pct": 10.9
+      "cpc": 0,
+      "roas": 0,
+      "pct": 0.0
      },
      {
       "source": "Amazon Internal (Organic)",
@@ -17171,82 +17194,82 @@ const FIN_DATA = {
      "sales": 0,
      "purchases": 0,
      "brb": 0,
-     "roas": 0.0,
-     "roas_with_brb": 0.0,
+     "roas": 0,
+     "roas_with_brb": 0,
      "campaigns": []
     }
    },
    "meta_detail": {
-    "cvr_clicks": 489,
-    "traffic_clicks": 3002,
-    "total": 3491
+    "cvr_clicks": 474,
+    "traffic_clicks": 0,
+    "total": 474
    },
    "google_clicks": 0
   },
   "30d": {
    "onzenna": {
-    "total_sessions": 63010,
-    "total_purchases": 420,
-    "total_ad_spend": 9358,
+    "total_sessions": 60678,
+    "total_purchases": 430,
+    "total_ad_spend": 9104,
     "sources": [
      {
       "source": "Direct",
-      "sessions": 41951,
-      "purchases": 63,
-      "pct": 66.6
+      "sessions": 39674,
+      "purchases": 64,
+      "pct": 65.4
      },
      {
       "source": "Organic Social (IG/TikTok/etc)",
-      "sessions": 7475,
-      "purchases": 4,
-      "pct": 11.9
+      "sessions": 7410,
+      "purchases": 3,
+      "pct": 12.2
      },
      {
       "source": "Organic Search (SEO)",
-      "sessions": 4080,
+      "sessions": 4067,
       "purchases": 13,
-      "pct": 6.5
+      "pct": 6.7
      },
      {
       "source": "Google Ads (Paid Search)",
-      "sessions": 2211,
-      "purchases": 98,
-      "pct": 3.5
+      "sessions": 2220,
+      "purchases": 100,
+      "pct": 3.7
      },
      {
       "source": "Meta + Google (Cross-network)",
-      "sessions": 1984,
-      "purchases": 51,
-      "pct": 3.1
+      "sessions": 1975,
+      "purchases": 52,
+      "pct": 3.3
      },
      {
       "source": "Unassigned",
-      "sessions": 1860,
-      "purchases": 111,
-      "pct": 3.0
+      "sessions": 1883,
+      "purchases": 114,
+      "pct": 3.1
      },
      {
       "source": "Meta Ads (Paid Social)",
-      "sessions": 1427,
-      "purchases": 25,
-      "pct": 2.3
+      "sessions": 1428,
+      "purchases": 26,
+      "pct": 2.4
      },
      {
       "source": "Referral",
-      "sessions": 799,
-      "purchases": 18,
-      "pct": 1.3
+      "sessions": 821,
+      "purchases": 20,
+      "pct": 1.4
      },
      {
       "source": "Paid Shopping",
-      "sessions": 662,
+      "sessions": 636,
       "purchases": 18,
-      "pct": 1.1
+      "pct": 1.0
      },
      {
       "source": "Email (Klaviyo)",
-      "sessions": 312,
-      "purchases": 17,
+      "sessions": 316,
+      "purchases": 18,
       "pct": 0.5
      },
      {
@@ -17263,7 +17286,7 @@ const FIN_DATA = {
      },
      {
       "source": "Paid Other",
-      "sessions": 14,
+      "sessions": 13,
       "purchases": 0,
       "pct": 0.0
      }
@@ -17271,43 +17294,43 @@ const FIN_DATA = {
     "ad_detail": [
      {
       "source": "Meta CVR",
-      "clicks": 2916,
-      "spend": 6008,
-      "sales": 7238,
-      "purchases": 114,
-      "cpc": 2.06,
-      "roas": 1.2,
-      "pct": 56.9
+      "clicks": 2881,
+      "spend": 5917,
+      "sales": 7664,
+      "purchases": 118,
+      "cpc": 2.05,
+      "roas": 1.3,
+      "pct": 57.7
      },
      {
       "source": "Google Ads",
-      "clicks": 2211,
-      "spend": 3350,
-      "sales": 7854,
-      "purchases": 125,
-      "cpc": 1.52,
-      "roas": 2.3,
-      "pct": 43.1
+      "clicks": 2113,
+      "spend": 3188,
+      "sales": 7714,
+      "purchases": 120,
+      "cpc": 1.51,
+      "roas": 2.4,
+      "pct": 42.3
      }
     ]
    },
    "amazon": {
-    "total_clicks": 175180,
+    "total_clicks": 175657,
     "total_sessions": 0,
     "total_pageviews": 0,
-    "total_spend": 378812,
-    "total_sales": 570899,
-    "total_purchases": 17500,
+    "total_spend": 364485,
+    "total_sales": 559851,
+    "total_purchases": 17448,
     "sources": [
      {
       "source": "Amazon Ads (Sponsored)",
-      "clicks": 124627,
-      "spend": 371004,
-      "sales": 570899,
-      "purchases": 17500,
-      "cpc": 2.98,
-      "roas": 1.5,
-      "pct": 71.1
+      "clicks": 125104,
+      "spend": 356677,
+      "sales": 559851,
+      "purchases": 17448,
+      "cpc": 2.85,
+      "roas": 1.6,
+      "pct": 71.2
      },
      {
       "source": "Meta Traffic (AMZ landing)",
@@ -17317,7 +17340,7 @@ const FIN_DATA = {
       "purchases": 0,
       "cpc": 0.15,
       "roas": 0.0,
-      "pct": 28.9
+      "pct": 28.8
      },
      {
       "source": "Amazon Internal (Organic)",
@@ -17341,11 +17364,11 @@ const FIN_DATA = {
     }
    },
    "meta_detail": {
-    "cvr_clicks": 2916,
+    "cvr_clicks": 2881,
     "traffic_clicks": 50553,
-    "total": 53469
+    "total": 53434
    },
-   "google_clicks": 2211
+   "google_clicks": 2113
   }
  },
  "ad_creative_breakdown": [
@@ -17353,12 +17376,12 @@ const FIN_DATA = {
    "campaign": "Rakuten_WL_Stainless_Proven_2026",
    "campaign_id": "120238769892050223",
    "brand": "Grosmimi JP",
-   "total_spend": 36976683,
+   "total_spend": 37212850,
    "types": [
     {
      "type": "Whitelabel",
-     "spend": 33911610,
-     "clicks": 594872,
+     "spend": 34147777,
+     "clicks": 598934,
      "cpc": 57.01,
      "purchases": 0,
      "ads": [
@@ -17456,13 +17479,13 @@ const FIN_DATA = {
    "campaign": "Rakuten_IH_PPSU&Stainless_Testing_2026",
    "campaign_id": "120250841109750223",
    "brand": "Grosmimi JP",
-   "total_spend": 6595893,
+   "total_spend": 6702862,
    "types": [
     {
      "type": "Other",
-     "spend": 6595893,
-     "clicks": 51456,
-     "cpc": 128.19,
+     "spend": 6702862,
+     "clicks": 52360,
+     "cpc": 128.01,
      "purchases": 0,
      "ads": [
       {
@@ -17493,13 +17516,13 @@ const FIN_DATA = {
    "campaign": "Rakuten_WL_PPSU_Proven_2026",
    "campaign_id": "120248266438160223",
    "brand": "Grosmimi JP",
-   "total_spend": 6425877,
+   "total_spend": 6486788,
    "types": [
     {
      "type": "Whitelabel",
-     "spend": 6425877,
-     "clicks": 177670,
-     "cpc": 36.17,
+     "spend": 6486788,
+     "clicks": 179504,
+     "cpc": 36.14,
      "purchases": 0,
      "ads": [
       {
@@ -17992,14 +18015,14 @@ const FIN_DATA = {
    "campaign": "Shopify | CVR | Grosmimi | ASC Campaign (Legacy)",
    "campaign_id": "120224832628890508",
    "brand": "Grosmimi",
-   "total_spend": 24957,
+   "total_spend": 25029,
    "types": [
     {
      "type": "Other",
-     "spend": 24957,
-     "clicks": 29953,
-     "cpc": 0.83,
-     "purchases": 1123,
+     "spend": 25029,
+     "clicks": 29929,
+     "cpc": 0.84,
+     "purchases": 1124,
      "ads": [
       {
        "id": "120224832628900508",
@@ -18244,14 +18267,14 @@ const FIN_DATA = {
    "campaign": "Shopify | CVR | Grosmimi | WL | Laurence (Legacy)",
    "campaign_id": "120227412781090508",
    "brand": "Grosmimi",
-   "total_spend": 14454,
+   "total_spend": 14424,
    "types": [
     {
      "type": "Other",
-     "spend": 10991,
-     "clicks": 17452,
+     "spend": 10961,
+     "clicks": 17371,
      "cpc": 0.63,
-     "purchases": 395,
+     "purchases": 391,
      "ads": [
       {
        "id": "120241593715390508",
@@ -18356,15 +18379,15 @@ const FIN_DATA = {
    "Sep 26",
    "Oct 26",
    "Nov 26",
-   "Dec 26\n(thru 12/6)"
+   "Dec 26\n(thru 12/7)"
   ],
   "fy2025_idx": 4,
   "partial_month": {
    "month": "2026-12",
-   "days_elapsed": 6,
+   "days_elapsed": 7,
    "days_in_month": 31,
    "is_partial": true,
-   "multiplier": 5.1667
+   "multiplier": 4.4286
   },
   "brand_sales": {
    "Grosmimi": {
@@ -18385,7 +18408,7 @@ const FIN_DATA = {
      755560,
      844552,
      895847,
-     144239
+     167368
     ],
     "color": "#8b5cf6"
    },
@@ -18407,7 +18430,7 @@ const FIN_DATA = {
      23967,
      25234,
      25369,
-     4580
+     5067
     ],
     "color": "#eab308"
    },
@@ -18429,7 +18452,7 @@ const FIN_DATA = {
      7261,
      6630,
      5002,
-     622
+     735
     ],
     "color": "#0ea5e9"
    },
@@ -18473,7 +18496,7 @@ const FIN_DATA = {
      26001,
      7880,
      9156,
-     1258
+     1291
     ],
     "color": "#94a3b8"
    }
@@ -18495,7 +18518,7 @@ const FIN_DATA = {
    842043,
    895452,
    949018,
-   152594
+   176388
   ],
   "cogs": [
    0,
@@ -18551,7 +18574,7 @@ const FIN_DATA = {
    842043,
    895452,
    949018,
-   152594
+   176388
   ],
   "shipping_cost": [
    165770,
@@ -18570,7 +18593,7 @@ const FIN_DATA = {
    210511,
    223863,
    237254,
-   38149
+   44097
   ],
   "platform_fees": [
    528101,
@@ -18589,7 +18612,7 @@ const FIN_DATA = {
    703112,
    795200,
    850077,
-   135671
+   156778
   ],
   "platform_fees_detail": {
    "amz_ref_fee": [
@@ -18609,7 +18632,7 @@ const FIN_DATA = {
     703112,
     795200,
     850077,
-    135671
+    156778
    ],
    "fba_fulfillment": [
     0,
@@ -18671,7 +18694,7 @@ const FIN_DATA = {
     23877,
     17743,
     15842,
-    3378
+    3904
    ],
    "b2b": [
     0,
@@ -18710,7 +18733,7 @@ const FIN_DATA = {
    -71580,
    -123611,
    -138313,
-   -21225
+   -24487
   ],
   "ad_spend": {
    "onzenna": [
@@ -18730,7 +18753,7 @@ const FIN_DATA = {
     24850,
     29457,
     20021,
-    726
+    826
    ],
    "amazon": [
     0,
@@ -18749,7 +18772,7 @@ const FIN_DATA = {
     618850,
     663421,
     470396,
-    15988
+    19096
    ],
    "total": [
     27700,
@@ -18768,7 +18791,7 @@ const FIN_DATA = {
     643700,
     692878,
     490417,
-    16714
+    19922
    ]
   },
   "ad_spend_detail": {
@@ -18867,7 +18890,7 @@ const FIN_DATA = {
     38468,
     31266,
     18612,
-    914
+    1449
    ],
    "amazon": [
     0,
@@ -18886,7 +18909,7 @@ const FIN_DATA = {
     469724,
     514811,
     625009,
-    56463
+    67892
    ],
    "total": [
     119681,
@@ -18905,7 +18928,7 @@ const FIN_DATA = {
     508192,
     546077,
     643622,
-    57377
+    69342
    ]
   },
   "organic": {
@@ -18964,7 +18987,7 @@ const FIN_DATA = {
     333851,
     349375,
     305396,
-    95217
+    107046
    ]
   },
   "discounts": [
@@ -18984,7 +19007,7 @@ const FIN_DATA = {
    11523,
    11008,
    11228,
-   2193
+   2319
   ],
   "discounts_detail": {
    "shopify_disc": [
@@ -19004,7 +19027,7 @@ const FIN_DATA = {
     11523,
     11008,
     11228,
-    2193
+    2319
    ]
   },
   "influencer_spend": [
@@ -19083,7 +19106,7 @@ const FIN_DATA = {
    -12168,
    -21289,
    221347,
-   97731
+   112369
   ],
   "cm_final": [
    469609,
@@ -19102,7 +19125,7 @@ const FIN_DATA = {
    -12168,
    -21289,
    221347,
-   97731
+   112369
   ],
   "channel_pnl": {
    "Amazon MP": {
@@ -19122,7 +19145,7 @@ const FIN_DATA = {
      703112,
      795200,
      850077,
-     135671
+     156778
     ],
     "cogs": [
      0,
@@ -19195,7 +19218,7 @@ const FIN_DATA = {
      623421,
      669200,
      478390,
-     15988
+     19096
     ],
     "gross_margin": [
      528101,
@@ -19213,7 +19236,7 @@ const FIN_DATA = {
      703112,
      795200,
      850077,
-     135671
+     156778
     ],
     "contribution_margin": [
      525167,
@@ -19231,7 +19254,7 @@ const FIN_DATA = {
      79691,
      126000,
      371687,
-     119683
+     137682
     ],
     "color": "#f59e0b"
    },
@@ -19325,7 +19348,7 @@ const FIN_DATA = {
      20280,
      23677,
      12027,
-     726
+     826
     ],
     "gross_margin": [
      156,
@@ -19361,7 +19384,7 @@ const FIN_DATA = {
      -20131,
      -23076,
      -12027,
-     -726
+     -826
     ],
     "color": "#6366f1"
    },
@@ -19382,7 +19405,7 @@ const FIN_DATA = {
      23877,
      17743,
      15842,
-     3378
+     3904
     ],
     "cogs": [
      3660,
@@ -19400,7 +19423,7 @@ const FIN_DATA = {
      5570,
      4290,
      3950,
-     890
+     1030
     ],
     "selling_fees": [
      2100,
@@ -19418,7 +19441,7 @@ const FIN_DATA = {
      3582,
      2661,
      2376,
-     507
+     586
     ],
     "fulfillment": [
      null,
@@ -19473,7 +19496,7 @@ const FIN_DATA = {
      14725,
      10792,
      9516,
-     1981
+     2288
     ],
     "contribution_margin": [
      8240,
@@ -19491,7 +19514,7 @@ const FIN_DATA = {
      14725,
      10792,
      9516,
-     1981
+     2288
     ],
     "color": "#ef4444"
    }
@@ -19515,7 +19538,7 @@ const FIN_DATA = {
     24,
     5379,
     2,
-    0
+    11
    ],
    "opens": [
     20363,
@@ -19533,7 +19556,7 @@ const FIN_DATA = {
     8375,
     3207,
     2229,
-    918
+    955
    ],
    "clicks": [
     435,
@@ -19719,26 +19742,26 @@ const FIN_DATA = {
    ]
   },
   "summary_7d": {
-   "sends": 0,
-   "opens": 945,
-   "clicks": 7,
+   "sends": 11,
+   "opens": 955,
+   "clicks": 6,
    "conversions": 0,
    "revenue": 0.0,
-   "open_rate": 0,
-   "click_rate": 0,
-   "cvr": 0,
-   "rev_per_send": 0,
+   "open_rate": 8681.8,
+   "click_rate": 54.55,
+   "cvr": 0.0,
+   "rev_per_send": 0.0,
    "campaign_revenue": 0.0,
    "flow_revenue": 0
   },
   "summary_30d": {
-   "sends": 2,
-   "opens": 3071,
+   "sends": 13,
+   "opens": 3094,
    "clicks": 19,
    "conversions": 0,
    "revenue": 0.0,
-   "open_rate": 153550.0,
-   "click_rate": 950.0,
+   "open_rate": 23800.0,
+   "click_rate": 146.15,
    "cvr": 0.0,
    "rev_per_send": 0.0,
    "campaign_revenue": 0.0,
@@ -19746,13 +19769,13 @@ const FIN_DATA = {
   },
   "top_campaigns_7d": [
    {
-    "name": "Task 5 W1 - 1B everyone else (261117)",
-    "sends": 0,
-    "open_rate": 0,
-    "click_rate": 0,
-    "cvr": 0,
+    "name": "VIP No Account - Yearly Gift",
+    "sends": 11,
+    "open_rate": 45.5,
+    "click_rate": 0.0,
+    "cvr": 0.0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W3 - 3B Not a member (261202)",
@@ -19761,7 +19784,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W3 - 3A Members (261202)",
@@ -19770,7 +19793,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W2 - 2C Not yet a member (261124)",
@@ -19779,7 +19802,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W2 - 2B Gold and VIP (261124)",
@@ -19788,7 +19811,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W2 - 2A Members (261124)",
@@ -19797,7 +19820,16 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Task 5 W1 - 1B everyone else (261117)",
+    "sends": 0,
+    "open_rate": 0,
+    "click_rate": 0,
+    "cvr": 0,
+    "revenue": 0.0,
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W1 - 1A flip-top owners (261117)",
@@ -19806,7 +19838,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W1 - 1A straw cup owners (261117)",
@@ -19815,7 +19847,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Prego Expo LA 2026 - PREGO2026 15% thank-you",
@@ -19824,18 +19856,18 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    }
   ],
   "top_campaigns_30d": [
    {
-    "name": "Task 5 W1 - 1B everyone else (261117)",
-    "sends": 0,
-    "open_rate": 0,
-    "click_rate": 0,
-    "cvr": 0,
+    "name": "VIP No Account - Yearly Gift",
+    "sends": 11,
+    "open_rate": 45.5,
+    "click_rate": 0.0,
+    "cvr": 0.0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W3 - 3B Not a member (261202)",
@@ -19844,7 +19876,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W3 - 3A Members (261202)",
@@ -19853,16 +19885,16 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W2 - 2C Not yet a member (261124)",
     "sends": 1,
-    "open_rate": 38200.0,
+    "open_rate": 38500.0,
     "click_rate": 0.0,
     "cvr": 0.0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W2 - 2B Gold and VIP (261124)",
@@ -19871,7 +19903,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W2 - 2A Members (261124)",
@@ -19880,7 +19912,16 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Task 5 W1 - 1B everyone else (261117)",
+    "sends": 0,
+    "open_rate": 0,
+    "click_rate": 0,
+    "cvr": 0,
+    "revenue": 0.0,
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W1 - 1A flip-top owners (261117)",
@@ -19889,7 +19930,7 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Task 5 W1 - 1A straw cup owners (261117)",
@@ -19898,16 +19939,16 @@ const FIN_DATA = {
     "click_rate": 0,
     "cvr": 0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Prego Expo LA 2026 - PREGO2026 15% thank-you",
     "sends": 1,
-    "open_rate": 49600.0,
+    "open_rate": 49900.0,
     "click_rate": 700.0,
     "cvr": 0.0,
     "revenue": 0.0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    {
     "name": "Oct 24 Member Reminder - seven days left to redeem converted Points (260930) - REGULAR ROUTE",
@@ -19993,7 +20034,7 @@ const FIN_DATA = {
      52315.56,
      35309.69,
      0,
-     0
+     0.0
     ],
     "sales": [
      0.0,
@@ -20007,7 +20048,7 @@ const FIN_DATA = {
      16908.0,
      22181.0,
      0,
-     0
+     0.0
     ],
     "impressions": [
      226661,
@@ -20134,8 +20175,8 @@ const FIN_DATA = {
      5447.24,
      8212.24,
      8318.87,
-     5370.17,
-     0
+     5655.63,
+     590.01
     ],
     "sales": [
      18198.79,
@@ -20148,8 +20189,8 @@ const FIN_DATA = {
      18291.14,
      23346.0,
      22784.39,
-     15129.01,
-     0
+     15977.61,
+     1560.0
     ],
     "impressions": [
      1357028,
@@ -20162,8 +20203,8 @@ const FIN_DATA = {
      1290183,
      1997852,
      2079997,
-     1525033,
-     0
+     1605064,
+     168818
     ],
     "clicks": [
      8405,
@@ -20176,13 +20217,13 @@ const FIN_DATA = {
      5161,
      7488,
      7432,
-     5077,
-     0
+     5353,
+     553
     ],
-    "total_spend": 86858.35,
-    "total_sales": 236046.71,
-    "total_clicks": 80411,
-    "total_impressions": 17786727,
+    "total_spend": 87733.82,
+    "total_sales": 238455.31,
+    "total_clicks": 81240,
+    "total_impressions": 18035576,
     "roas": 2.72,
     "cpc": 1.08,
     "ctr": 0.45,
@@ -20276,8 +20317,8 @@ const FIN_DATA = {
      5838.47,
      8732.99,
      10355.95,
-     6379.26,
-     0
+     6710.88,
+     603.39
     ],
     "sales": [
      17326.42,
@@ -20290,8 +20331,8 @@ const FIN_DATA = {
      24084.69,
      33885.54,
      37383.35,
-     22627.54,
-     0
+     23926.51,
+     1780.73
     ],
     "impressions": [
      739998,
@@ -20304,8 +20345,8 @@ const FIN_DATA = {
      1444902,
      1928969,
      2020898,
-     1436185,
-     0
+     1510026,
+     186094
     ],
     "clicks": [
      4879,
@@ -20318,14 +20359,14 @@ const FIN_DATA = {
      7212,
      9895,
      10798,
-     7321,
-     0
+     7715,
+     704
     ],
-    "total_spend": 56558.12,
-    "total_sales": 245277.04,
-    "total_clicks": 75816,
-    "total_impressions": 13428960,
-    "roas": 4.34,
+    "total_spend": 57493.13,
+    "total_sales": 248356.74,
+    "total_clicks": 76914,
+    "total_impressions": 13688895,
+    "roas": 4.32,
     "cpc": 0.75,
     "ctr": 0.56,
     "is_traffic": false
@@ -20419,7 +20460,7 @@ const FIN_DATA = {
      688.87,
      751.03,
      149.08,
-     0
+     0.0
     ],
     "sales": [
      1260.09,
@@ -20433,7 +20474,7 @@ const FIN_DATA = {
      409.39,
      392.04,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      14083,
@@ -20489,8 +20530,8 @@ const FIN_DATA = {
      1884.96,
      2790.62,
      3331.96,
-     1686.45,
-     0
+     1685.9,
+     199.21
     ],
     "sales": [
      5258.67,
@@ -20503,8 +20544,8 @@ const FIN_DATA = {
      14276.11,
      16839.86,
      19973.73,
-     10524.39,
-     0
+     10709.89,
+     1210.2
     ],
     "impressions": [
      218998,
@@ -20517,8 +20558,8 @@ const FIN_DATA = {
      355645,
      533168,
      613863,
-     327678,
-     0
+     332411,
+     40457
     ],
     "clicks": [
      1332,
@@ -20531,13 +20572,13 @@ const FIN_DATA = {
      2468,
      4173,
      4353,
-     2047,
-     0
+     2046,
+     236
     ],
-    "total_spend": 17276.49,
-    "total_sales": 124706.15,
-    "total_clicks": 25672,
-    "total_impressions": 3652080,
+    "total_spend": 17475.15,
+    "total_sales": 126101.85,
+    "total_clicks": 25907,
+    "total_impressions": 3697270,
     "roas": 7.22,
     "cpc": 0.67,
     "ctr": 0.7,
@@ -20560,8 +20601,8 @@ const FIN_DATA = {
      1055.53,
      1455.56,
      1549.48,
-     807.6,
-     0
+     880.2,
+     86.68
     ],
     "sales": [
      4361.43,
@@ -20574,8 +20615,8 @@ const FIN_DATA = {
      5031.57,
      5672.22,
      5071.25,
-     2053.38,
-     0
+     2420.68,
+     187.2
     ],
     "impressions": [
      39304,
@@ -20588,8 +20629,8 @@ const FIN_DATA = {
      83127,
      134524,
      158572,
-     64895,
-     0
+     69429,
+     5351
     ],
     "clicks": [
      1211,
@@ -20602,14 +20643,14 @@ const FIN_DATA = {
      1149,
      1584,
      1766,
-     921,
-     0
+     1007,
+     97
     ],
-    "total_spend": 12577.0,
-    "total_sales": 54827.91,
-    "total_clicks": 14459,
-    "total_impressions": 805321,
-    "roas": 4.36,
+    "total_spend": 12736.28,
+    "total_sales": 55382.41,
+    "total_clicks": 14642,
+    "total_impressions": 815206,
+    "roas": 4.35,
     "cpc": 0.87,
     "ctr": 1.8,
     "is_traffic": false
@@ -20631,8 +20672,8 @@ const FIN_DATA = {
      859.86,
      1700.74,
      2067.96,
-     1188.88,
-     0
+     1245.59,
+     96.73
     ],
     "sales": [
      4124.82,
@@ -20645,8 +20686,8 @@ const FIN_DATA = {
      5882.85,
      9555.54,
      9712.42,
-     4431.48,
-     0
+     4677.28,
+     579.3
     ],
     "impressions": [
      140005,
@@ -20659,8 +20700,8 @@ const FIN_DATA = {
      159693,
      292212,
      352335,
-     200708,
-     0
+     210252,
+     17330
     ],
     "clicks": [
      1122,
@@ -20673,13 +20714,13 @@ const FIN_DATA = {
      950,
      1809,
      2402,
-     1664,
-     0
+     1737,
+     127
     ],
-    "total_spend": 10655.75,
-    "total_sales": 55499.21,
-    "total_clicks": 13684,
-    "total_impressions": 1995862,
+    "total_spend": 10809.19,
+    "total_sales": 56324.31,
+    "total_clicks": 13884,
+    "total_impressions": 2022736,
     "roas": 5.21,
     "cpc": 0.78,
     "ctr": 0.69,
@@ -20702,8 +20743,8 @@ const FIN_DATA = {
      212.33,
      298.5,
      213.34,
-     185.61,
-     0
+     200.17,
+     19.75
     ],
     "sales": [
      3802.5,
@@ -20716,8 +20757,8 @@ const FIN_DATA = {
      941.86,
      606.07,
      572.13,
-     567.41,
-     0
+     665.81,
+     92.2
     ],
     "impressions": [
      337277,
@@ -20730,8 +20771,8 @@ const FIN_DATA = {
      72441,
      84133,
      70413,
-     43812,
-     0
+     47682,
+     4754
     ],
     "clicks": [
      1343,
@@ -20744,14 +20785,14 @@ const FIN_DATA = {
      242,
      329,
      233,
-     204,
-     0
+     220,
+     22
     ],
-    "total_spend": 10514.57,
-    "total_sales": 29091.28,
-    "total_clicks": 11848,
-    "total_impressions": 2598385,
-    "roas": 2.77,
+    "total_spend": 10548.88,
+    "total_sales": 29281.88,
+    "total_clicks": 11886,
+    "total_impressions": 2607009,
+    "roas": 2.78,
     "cpc": 0.89,
     "ctr": 0.46,
     "is_traffic": false
@@ -20773,8 +20814,8 @@ const FIN_DATA = {
      774.29,
      759.97,
      771.24,
-     770.59,
-     0
+     778.52,
+     92.24
     ],
     "sales": [
      3239.33,
@@ -20787,8 +20828,8 @@ const FIN_DATA = {
      1937.73,
      1543.35,
      864.87,
-     1062.15,
-     0
+     1252.34,
+     345.57
     ],
     "impressions": [
      22885,
@@ -20801,8 +20842,8 @@ const FIN_DATA = {
      25123,
      25106,
      18434,
-     20125,
-     0
+     20372,
+     2491
     ],
     "clicks": [
      473,
@@ -20815,14 +20856,14 @@ const FIN_DATA = {
      564,
      485,
      442,
-     446,
-     0
+     451,
+     56
     ],
-    "total_spend": 8254.91,
-    "total_sales": 20081.06,
-    "total_clicks": 5903,
-    "total_impressions": 283898,
-    "roas": 2.43,
+    "total_spend": 8355.08,
+    "total_sales": 20616.82,
+    "total_clicks": 5964,
+    "total_impressions": 286636,
+    "roas": 2.47,
     "cpc": 1.4,
     "ctr": 2.08,
     "is_traffic": false
@@ -20987,7 +21028,7 @@ const FIN_DATA = {
      812.18,
      1053.11,
      573.7,
-     0
+     69.04
     ],
     "sales": [
      1669.62,
@@ -21001,7 +21042,7 @@ const FIN_DATA = {
      3054.45,
      3623.2,
      1562.65,
-     0
+     119.8
     ],
     "impressions": [
      32367,
@@ -21014,8 +21055,8 @@ const FIN_DATA = {
      37172,
      81441,
      93952,
-     49347,
-     0
+     49295,
+     5567
     ],
     "clicks": [
      405,
@@ -21029,14 +21070,14 @@ const FIN_DATA = {
      623,
      931,
      607,
-     0
+     71
     ],
-    "total_spend": 6530.42,
-    "total_sales": 21676.74,
-    "total_clicks": 5239,
-    "total_impressions": 535433,
-    "roas": 3.32,
-    "cpc": 1.25,
+    "total_spend": 6599.46,
+    "total_sales": 21796.54,
+    "total_clicks": 5310,
+    "total_impressions": 540948,
+    "roas": 3.3,
+    "cpc": 1.24,
     "ctr": 0.98,
     "is_traffic": false
    },
@@ -21133,8 +21174,8 @@ const FIN_DATA = {
      440.24,
      375.75,
      343.72,
-     352.21,
-     0
+     384.05,
+     27.39
     ],
     "sales": [
      787.2,
@@ -21147,8 +21188,8 @@ const FIN_DATA = {
      467.4,
      393.6,
      196.8,
-     563.34,
-     0
+     661.74,
+     0.0
     ],
     "impressions": [
      114227,
@@ -21161,8 +21202,8 @@ const FIN_DATA = {
      114153,
      124818,
      133584,
-     106567,
-     0
+     111538,
+     10385
     ],
     "clicks": [
      597,
@@ -21175,13 +21216,13 @@ const FIN_DATA = {
      490,
      417,
      357,
-     366,
-     0
+     401,
+     29
     ],
-    "total_spend": 5181.73,
-    "total_sales": 7055.28,
-    "total_clicks": 5796,
-    "total_impressions": 1284188,
+    "total_spend": 5240.96,
+    "total_sales": 7153.68,
+    "total_clicks": 5860,
+    "total_impressions": 1299544,
     "roas": 1.36,
     "cpc": 0.89,
     "ctr": 0.45,
@@ -21275,8 +21316,8 @@ const FIN_DATA = {
      331.4,
      540.89,
      666.64,
-     436.78,
-     0
+     452.48,
+     41.58
     ],
     "sales": [
      6300.78,
@@ -21289,8 +21330,8 @@ const FIN_DATA = {
      5120.53,
      6377.9,
      8569.48,
-     5322.09,
-     0
+     5591.18,
+     535.47
     ],
     "impressions": [
      45208,
@@ -21303,8 +21344,8 @@ const FIN_DATA = {
      55013,
      83889,
      93934,
-     77837,
-     0
+     81814,
+     9002
     ],
     "clicks": [
      653,
@@ -21317,14 +21358,14 @@ const FIN_DATA = {
      515,
      706,
      866,
-     633,
-     0
+     659,
+     63
     ],
-    "total_spend": 4312.82,
-    "total_sales": 64185.14,
-    "total_clicks": 6635,
-    "total_impressions": 681317,
-    "roas": 14.88,
+    "total_spend": 4370.1,
+    "total_sales": 64989.7,
+    "total_clicks": 6724,
+    "total_impressions": 694296,
+    "roas": 14.87,
     "cpc": 0.65,
     "ctr": 0.97,
     "is_traffic": false
@@ -21346,8 +21387,8 @@ const FIN_DATA = {
      231.14,
      162.61,
      335.51,
-     197.99,
-     0
+     204.26,
+     16.15
     ],
     "sales": [
      560.27,
@@ -21361,7 +21402,7 @@ const FIN_DATA = {
      620.18,
      1808.05,
      582.05,
-     0
+     0.0
     ],
     "impressions": [
      19540,
@@ -21374,8 +21415,8 @@ const FIN_DATA = {
      502832,
      512632,
      614383,
-     425483,
-     0
+     439001,
+     39078
     ],
     "clicks": [
      105,
@@ -21388,14 +21429,14 @@ const FIN_DATA = {
      301,
      198,
      391,
-     254,
-     0
+     264,
+     22
     ],
-    "total_spend": 3458.9,
+    "total_spend": 3481.32,
     "total_sales": 18301.48,
-    "total_clicks": 3531,
-    "total_impressions": 3428255,
-    "roas": 5.29,
+    "total_clicks": 3563,
+    "total_impressions": 3480851,
+    "roas": 5.26,
     "cpc": 0.98,
     "ctr": 0.1,
     "is_traffic": false
@@ -21418,7 +21459,7 @@ const FIN_DATA = {
      332.67,
      421.63,
      260.21,
-     0
+     29.86
     ],
     "sales": [
      848.0,
@@ -21432,7 +21473,7 @@ const FIN_DATA = {
      3202.76,
      3586.91,
      1989.47,
-     0
+     313.9
     ],
     "impressions": [
      95534,
@@ -21445,8 +21486,8 @@ const FIN_DATA = {
      47751,
      15451,
      9697,
-     11860,
-     0
+     11851,
+     1943
     ],
     "clicks": [
      232,
@@ -21460,86 +21501,15 @@ const FIN_DATA = {
      399,
      448,
      311,
-     0
+     39
     ],
-    "total_spend": 2813.83,
-    "total_sales": 19216.68,
-    "total_clicks": 3037,
-    "total_impressions": 517176,
-    "roas": 6.83,
-    "cpc": 0.93,
+    "total_spend": 2843.69,
+    "total_sales": 19530.58,
+    "total_clicks": 3076,
+    "total_impressions": 519110,
+    "roas": 6.87,
+    "cpc": 0.92,
     "ctr": 0.59,
-    "is_traffic": false
-   },
-   {
-    "id": "237356100240978",
-    "campaign_id": "237356100240978",
-    "name": "SBV_Grosmimi_GMBrief1_2026-07-03",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     202.75,
-     281.33,
-     440.0,
-     257.47,
-     277.71,
-     279.91,
-     156.0,
-     104.49,
-     213.49,
-     125.57,
-     172.8,
-     0
-    ],
-    "sales": [
-     354.5,
-     449.6,
-     703.68,
-     562.7,
-     461.4,
-     777.13,
-     515.7,
-     310.92,
-     846.26,
-     422.55,
-     588.87,
-     0
-    ],
-    "impressions": [
-     4115,
-     6978,
-     10156,
-     6040,
-     6411,
-     6577,
-     4195,
-     3617,
-     6038,
-     4017,
-     5212,
-     0
-    ],
-    "clicks": [
-     136,
-     198,
-     310,
-     174,
-     191,
-     202,
-     129,
-     117,
-     218,
-     123,
-     180,
-     0
-    ],
-    "total_spend": 2511.52,
-    "total_sales": 5993.31,
-    "total_clicks": 1978,
-    "total_impressions": 63356,
-    "roas": 2.39,
-    "cpc": 1.27,
-    "ctr": 3.12,
     "is_traffic": false
    },
    {
@@ -21559,8 +21529,8 @@ const FIN_DATA = {
      226.4,
      99.36,
      326.69,
-     341.43,
-     0
+     354.57,
+     26.22
     ],
     "sales": [
      0,
@@ -21573,8 +21543,8 @@ const FIN_DATA = {
      1444.72,
      669.86,
      2229.56,
-     1650.25,
-     0
+     1757.45,
+     60.6
     ],
     "impressions": [
      0,
@@ -21587,8 +21557,8 @@ const FIN_DATA = {
      35742,
      5880,
      7033,
-     13332,
-     0
+     14577,
+     1323
     ],
     "clicks": [
      0,
@@ -21601,16 +21571,87 @@ const FIN_DATA = {
      214,
      125,
      332,
-     385,
-     0
+     402,
+     33
     ],
-    "total_spend": 2505.41,
-    "total_sales": 10192.27,
-    "total_clicks": 2325,
-    "total_impressions": 405539,
+    "total_spend": 2544.77,
+    "total_sales": 10360.07,
+    "total_clicks": 2375,
+    "total_impressions": 408107,
     "roas": 4.07,
-    "cpc": 1.08,
-    "ctr": 0.57,
+    "cpc": 1.07,
+    "ctr": 0.58,
+    "is_traffic": false
+   },
+   {
+    "id": "237356100240978",
+    "campaign_id": "237356100240978",
+    "name": "SBV_Grosmimi_GMBrief1_2026-07-03",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     202.75,
+     281.33,
+     440.0,
+     257.47,
+     277.71,
+     279.91,
+     156.0,
+     104.49,
+     213.49,
+     125.57,
+     185.7,
+     13.51
+    ],
+    "sales": [
+     354.5,
+     449.6,
+     703.68,
+     562.7,
+     461.4,
+     777.13,
+     515.7,
+     310.92,
+     846.26,
+     422.55,
+     678.87,
+     53.6
+    ],
+    "impressions": [
+     4115,
+     6978,
+     10156,
+     6040,
+     6411,
+     6577,
+     4195,
+     3617,
+     6038,
+     4017,
+     5568,
+     526
+    ],
+    "clicks": [
+     136,
+     198,
+     310,
+     174,
+     191,
+     202,
+     129,
+     117,
+     218,
+     123,
+     195,
+     14
+    ],
+    "total_spend": 2537.93,
+    "total_sales": 6136.91,
+    "total_clicks": 2007,
+    "total_impressions": 64238,
+    "roas": 2.42,
+    "cpc": 1.26,
+    "ctr": 3.12,
     "is_traffic": false
    },
    {
@@ -21631,7 +21672,7 @@ const FIN_DATA = {
      212.84,
      209.87,
      210.77,
-     0
+     30.28
     ],
     "sales": [
      322.4,
@@ -21645,7 +21686,7 @@ const FIN_DATA = {
      610.42,
      728.35,
      288.97,
-     0
+     28.7
     ],
     "impressions": [
      5348,
@@ -21658,8 +21699,8 @@ const FIN_DATA = {
      8193,
      4886,
      4468,
-     6545,
-     0
+     6539,
+     1131
     ],
     "clicks": [
      103,
@@ -21673,13 +21714,13 @@ const FIN_DATA = {
      216,
      195,
      224,
-     0
+     35
     ],
-    "total_spend": 2352.9,
-    "total_sales": 5050.97,
-    "total_clicks": 2062,
-    "total_impressions": 77069,
-    "roas": 2.15,
+    "total_spend": 2383.18,
+    "total_sales": 5079.67,
+    "total_clicks": 2097,
+    "total_impressions": 78194,
+    "roas": 2.13,
     "cpc": 1.14,
     "ctr": 2.68,
     "is_traffic": false
@@ -21701,8 +21742,8 @@ const FIN_DATA = {
      280.72,
      442.76,
      213.11,
-     170.07,
-     0
+     178.96,
+     53.75
     ],
     "sales": [
      219.6,
@@ -21716,7 +21757,7 @@ const FIN_DATA = {
      603.9,
      109.8,
      54.9,
-     0
+     0.0
     ],
     "impressions": [
      4431,
@@ -21729,8 +21770,8 @@ const FIN_DATA = {
      30675,
      53169,
      15371,
-     16237,
-     0
+     17464,
+     5755
     ],
     "clicks": [
      62,
@@ -21743,14 +21784,14 @@ const FIN_DATA = {
      316,
      475,
      249,
-     233,
-     0
+     244,
+     64
     ],
-    "total_spend": 2006.5,
+    "total_spend": 2069.14,
     "total_sales": 1866.6,
-    "total_clicks": 2332,
-    "total_impressions": 192116,
-    "roas": 0.93,
+    "total_clicks": 2407,
+    "total_impressions": 199098,
+    "roas": 0.9,
     "cpc": 0.86,
     "ctr": 1.21,
     "is_traffic": false
@@ -21772,8 +21813,8 @@ const FIN_DATA = {
      177.18,
      183.31,
      183.73,
-     144.75,
-     0
+     155.86,
+     12.81
     ],
     "sales": [
      597.2,
@@ -21787,7 +21828,7 @@ const FIN_DATA = {
      960.95,
      563.92,
      604.77,
-     0
+     28.7
     ],
     "impressions": [
      44276,
@@ -21800,8 +21841,8 @@ const FIN_DATA = {
      78469,
      102617,
      111065,
-     72675,
-     0
+     77144,
+     7993
     ],
     "clicks": [
      403,
@@ -21814,16 +21855,16 @@ const FIN_DATA = {
      479,
      482,
      474,
-     380,
-     0
+     409,
+     33
     ],
-    "total_spend": 1960.25,
-    "total_sales": 7372.7,
-    "total_clicks": 5296,
-    "total_impressions": 784065,
-    "roas": 3.76,
+    "total_spend": 1984.17,
+    "total_sales": 7401.4,
+    "total_clicks": 5358,
+    "total_impressions": 796527,
+    "roas": 3.73,
     "cpc": 0.37,
-    "ctr": 0.68,
+    "ctr": 0.67,
     "is_traffic": false
    },
    {
@@ -21985,8 +22026,8 @@ const FIN_DATA = {
      131.89,
      173.54,
      172.18,
-     73.91,
-     0
+     83.93,
+     7.81
     ],
     "sales": [
      236.6,
@@ -22000,7 +22041,7 @@ const FIN_DATA = {
      201.42,
      442.32,
      305.82,
-     0
+     0.0
     ],
     "impressions": [
      31753,
@@ -22013,8 +22054,8 @@ const FIN_DATA = {
      15758,
      27381,
      32433,
-     9868,
-     0
+     10890,
+     524
     ],
     "clicks": [
      1027,
@@ -22027,87 +22068,16 @@ const FIN_DATA = {
      139,
      224,
      276,
-     143,
-     0
+     152,
+     18
     ],
-    "total_spend": 1868.43,
+    "total_spend": 1886.26,
     "total_sales": 3821.21,
-    "total_clicks": 3098,
-    "total_impressions": 223633,
-    "roas": 2.05,
+    "total_clicks": 3125,
+    "total_impressions": 225179,
+    "roas": 2.03,
     "cpc": 0.6,
     "ctr": 1.39,
-    "is_traffic": false
-   },
-   {
-    "id": "126446487564252",
-    "campaign_id": "126446487564252",
-    "name": "PPSU_SP_Competitor",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     29.25,
-     50.63,
-     260.36,
-     141.03,
-     743.74,
-     283.95,
-     16.39,
-     26.92,
-     45.03,
-     55.08,
-     55.2,
-     0
-    ],
-    "sales": [
-     0.0,
-     25.9,
-     1107.4,
-     94.3,
-     632.8,
-     0.0,
-     78.9,
-     90.1,
-     22.02,
-     217.01,
-     228.73,
-     0
-    ],
-    "impressions": [
-     18134,
-     21249,
-     38088,
-     43776,
-     72524,
-     20448,
-     5780,
-     5914,
-     10794,
-     14851,
-     10931,
-     0
-    ],
-    "clicks": [
-     82,
-     146,
-     860,
-     237,
-     1428,
-     469,
-     41,
-     55,
-     161,
-     215,
-     144,
-     0
-    ],
-    "total_spend": 1707.58,
-    "total_sales": 2497.16,
-    "total_clicks": 3838,
-    "total_impressions": 262489,
-    "roas": 1.46,
-    "cpc": 0.44,
-    "ctr": 1.46,
     "is_traffic": false
    },
    {
@@ -22127,8 +22097,8 @@ const FIN_DATA = {
      122.21,
      203.26,
      141.4,
-     136.81,
-     0
+     149.72,
+     14.05
     ],
     "sales": [
      1043.47,
@@ -22141,8 +22111,8 @@ const FIN_DATA = {
      1952.41,
      1620.45,
      1325.3,
-     1193.04,
-     0
+     1261.44,
+     63.2
     ],
     "impressions": [
      68805,
@@ -22155,8 +22125,8 @@ const FIN_DATA = {
      93430,
      178473,
      136887,
-     95859,
-     0
+     101583,
+     8382
     ],
     "clicks": [
      370,
@@ -22169,16 +22139,87 @@ const FIN_DATA = {
      270,
      489,
      345,
-     303,
-     0
+     332,
+     30
     ],
-    "total_spend": 1689.72,
-    "total_sales": 14203.12,
-    "total_clicks": 3853,
-    "total_impressions": 977225,
-    "roas": 8.41,
+    "total_spend": 1716.68,
+    "total_sales": 14334.72,
+    "total_clicks": 3912,
+    "total_impressions": 991331,
+    "roas": 8.35,
     "cpc": 0.44,
     "ctr": 0.39,
+    "is_traffic": false
+   },
+   {
+    "id": "126446487564252",
+    "campaign_id": "126446487564252",
+    "name": "PPSU_SP_Competitor",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     29.25,
+     50.63,
+     260.36,
+     141.03,
+     743.74,
+     283.95,
+     16.39,
+     26.92,
+     45.03,
+     55.08,
+     57.0,
+     4.42
+    ],
+    "sales": [
+     0.0,
+     25.9,
+     1107.4,
+     94.3,
+     632.8,
+     0.0,
+     78.9,
+     90.1,
+     22.02,
+     217.01,
+     228.73,
+     25.8
+    ],
+    "impressions": [
+     18134,
+     21249,
+     38088,
+     43776,
+     72524,
+     20448,
+     5780,
+     5914,
+     10794,
+     14851,
+     12377,
+     407
+    ],
+    "clicks": [
+     82,
+     146,
+     860,
+     237,
+     1428,
+     469,
+     41,
+     55,
+     161,
+     215,
+     149,
+     10
+    ],
+    "total_spend": 1713.8,
+    "total_sales": 2522.96,
+    "total_clicks": 3853,
+    "total_impressions": 264342,
+    "roas": 1.47,
+    "cpc": 0.44,
+    "ctr": 1.46,
     "is_traffic": false
    },
    {
@@ -22198,8 +22239,8 @@ const FIN_DATA = {
      103.58,
      243.06,
      249.21,
-     153.68,
-     0
+     160.17,
+     20.79
     ],
     "sales": [
      1943.3,
@@ -22212,8 +22253,8 @@ const FIN_DATA = {
      1164.54,
      1948.95,
      2011.92,
-     1271.88,
-     0
+     1383.02,
+     138.98
     ],
     "impressions": [
      6689,
@@ -22226,8 +22267,8 @@ const FIN_DATA = {
      9987,
      10897,
      12752,
-     9990,
-     0
+     10658,
+     1386
     ],
     "clicks": [
      242,
@@ -22240,16 +22281,16 @@ const FIN_DATA = {
      172,
      288,
      312,
-     210,
-     0
+     219,
+     26
     ],
-    "total_spend": 1551.09,
-    "total_sales": 17132.63,
-    "total_clicks": 2614,
-    "total_impressions": 97754,
-    "roas": 11.05,
-    "cpc": 0.59,
-    "ctr": 2.67,
+    "total_spend": 1578.37,
+    "total_sales": 17382.75,
+    "total_clicks": 2649,
+    "total_impressions": 99808,
+    "roas": 11.01,
+    "cpc": 0.6,
+    "ctr": 2.65,
     "is_traffic": false
    },
    {
@@ -22269,8 +22310,8 @@ const FIN_DATA = {
      158.19,
      231.37,
      109.34,
-     210.55,
-     0
+     222.19,
+     16.62
     ],
     "sales": [
      3146.03,
@@ -22283,8 +22324,8 @@ const FIN_DATA = {
      1905.31,
      2714.56,
      1228.87,
-     2362.59,
-     0
+     2502.39,
+     140.8
     ],
     "impressions": [
      10391,
@@ -22297,8 +22338,8 @@ const FIN_DATA = {
      31030,
      17645,
      8889,
-     27660,
-     0
+     29445,
+     974
     ],
     "clicks": [
      510,
@@ -22311,16 +22352,16 @@ const FIN_DATA = {
      420,
      434,
      185,
-     455,
-     0
+     480,
+     37
     ],
-    "total_spend": 1541.3,
-    "total_sales": 19137.75,
-    "total_clicks": 3374,
-    "total_impressions": 127967,
-    "roas": 12.42,
+    "total_spend": 1569.56,
+    "total_sales": 19418.35,
+    "total_clicks": 3436,
+    "total_impressions": 130726,
+    "roas": 12.37,
     "cpc": 0.46,
-    "ctr": 2.64,
+    "ctr": 2.63,
     "is_traffic": false
    },
    {
@@ -22340,8 +22381,8 @@ const FIN_DATA = {
      15.54,
      28.88,
      43.25,
-     34.57,
-     0
+     36.53,
+     0.0
     ],
     "sales": [
      308.1,
@@ -22354,8 +22395,8 @@ const FIN_DATA = {
      102.52,
      210.08,
      182.58,
-     123.0,
-     0
+     148.9,
+     0.0
     ],
     "impressions": [
      7592,
@@ -22368,8 +22409,8 @@ const FIN_DATA = {
      1015,
      2041,
      2158,
-     1779,
-     0
+     1880,
+     140
     ],
     "clicks": [
      120,
@@ -22382,14 +22423,14 @@ const FIN_DATA = {
      20,
      31,
      42,
-     35,
+     37,
      0
     ],
-    "total_spend": 1491.12,
-    "total_sales": 3738.7,
-    "total_clicks": 1189,
-    "total_impressions": 73659,
-    "roas": 2.51,
+    "total_spend": 1493.08,
+    "total_sales": 3764.6,
+    "total_clicks": 1191,
+    "total_impressions": 73900,
+    "roas": 2.52,
     "cpc": 1.25,
     "ctr": 1.61,
     "is_traffic": false
@@ -22411,8 +22452,8 @@ const FIN_DATA = {
      93.45,
      190.54,
      135.89,
-     147.02,
-     0
+     154.33,
+     11.76
     ],
     "sales": [
      4701.36,
@@ -22425,8 +22466,8 @@ const FIN_DATA = {
      1687.57,
      2595.32,
      2538.1,
-     1430.63,
-     0
+     1584.43,
+     221.2
     ],
     "impressions": [
      11929,
@@ -22439,8 +22480,8 @@ const FIN_DATA = {
      8618,
      13919,
      11712,
-     12018,
-     0
+     12630,
+     1287
     ],
     "clicks": [
      575,
@@ -22453,16 +22494,16 @@ const FIN_DATA = {
      192,
      362,
      248,
-     258,
-     0
+     273,
+     20
     ],
-    "total_spend": 1436.72,
-    "total_sales": 22167.59,
-    "total_clicks": 3017,
-    "total_impressions": 95751,
-    "roas": 15.43,
+    "total_spend": 1455.79,
+    "total_sales": 22542.59,
+    "total_clicks": 3052,
+    "total_impressions": 97650,
+    "roas": 15.48,
     "cpc": 0.48,
-    "ctr": 3.15,
+    "ctr": 3.13,
     "is_traffic": false
    },
    {
@@ -22553,8 +22594,8 @@ const FIN_DATA = {
      114.77,
      108.16,
      73.77,
-     84.58,
-     0
+     92.83,
+     6.95
     ],
     "sales": [
      147.6,
@@ -22568,7 +22609,7 @@ const FIN_DATA = {
      246.0,
      24.6,
      123.0,
-     0
+     0.0
     ],
     "impressions": [
      31729,
@@ -22581,8 +22622,8 @@ const FIN_DATA = {
      22091,
      23955,
      16489,
-     17112,
-     0
+     18179,
+     2027
     ],
     "clicks": [
      135,
@@ -22595,14 +22636,14 @@ const FIN_DATA = {
      103,
      95,
      65,
-     75,
-     0
+     82,
+     6
     ],
-    "total_spend": 1303.63,
+    "total_spend": 1318.83,
     "total_sales": 2066.4,
-    "total_clicks": 1190,
-    "total_impressions": 257807,
-    "roas": 1.59,
+    "total_clicks": 1203,
+    "total_impressions": 260901,
+    "roas": 1.57,
     "cpc": 1.1,
     "ctr": 0.46,
     "is_traffic": false
@@ -22695,8 +22736,8 @@ const FIN_DATA = {
      133.66,
      211.82,
      60.05,
-     12.87,
-     0
+     13.6,
+     2.29
     ],
     "sales": [
      1038.59,
@@ -22710,7 +22751,7 @@ const FIN_DATA = {
      1900.43,
      666.73,
      124.46,
-     0
+     0.0
     ],
     "impressions": [
      3219,
@@ -22723,8 +22764,8 @@ const FIN_DATA = {
      71301,
      14563,
      11235,
-     7112,
-     0
+     7341,
+     691
     ],
     "clicks": [
      115,
@@ -22737,14 +22778,14 @@ const FIN_DATA = {
      154,
      229,
      70,
-     19,
-     0
+     20,
+     3
     ],
-    "total_spend": 1282.23,
+    "total_spend": 1285.25,
     "total_sales": 7887.83,
-    "total_clicks": 1310,
-    "total_impressions": 634003,
-    "roas": 6.15,
+    "total_clicks": 1314,
+    "total_impressions": 634923,
+    "roas": 6.14,
     "cpc": 0.98,
     "ctr": 0.21,
     "is_traffic": false
@@ -22980,7 +23021,7 @@ const FIN_DATA = {
      46.71,
      37.59,
      14.71,
-     0
+     0.5
     ],
     "sales": [
      194.5,
@@ -22994,7 +23035,7 @@ const FIN_DATA = {
      33.06,
      39.78,
      28.7,
-     0
+     0.0
     ],
     "impressions": [
      6801,
@@ -23007,8 +23048,8 @@ const FIN_DATA = {
      9689,
      5027,
      4249,
-     2027,
-     0
+     2270,
+     58
     ],
     "clicks": [
      568,
@@ -23022,12 +23063,12 @@ const FIN_DATA = {
      48,
      51,
      47,
-     0
+     2
     ],
-    "total_spend": 1075.32,
+    "total_spend": 1075.82,
     "total_sales": 1572.3,
-    "total_clicks": 2399,
-    "total_impressions": 96621,
+    "total_clicks": 2401,
+    "total_impressions": 96922,
     "roas": 1.46,
     "cpc": 0.45,
     "ctr": 2.48,
@@ -23192,8 +23233,8 @@ const FIN_DATA = {
      32.05,
      53.61,
      18.7,
-     2.42,
-     0
+     2.72,
+     0.0
     ],
     "sales": [
      77.8,
@@ -23207,7 +23248,7 @@ const FIN_DATA = {
      362.36,
      24.4,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      4490,
@@ -23220,8 +23261,8 @@ const FIN_DATA = {
      5897,
      8566,
      2882,
-     489,
-     0
+     540,
+     42
     ],
     "clicks": [
      54,
@@ -23234,13 +23275,13 @@ const FIN_DATA = {
      48,
      62,
      22,
-     5,
+     6,
      0
     ],
-    "total_spend": 895.33,
+    "total_spend": 895.63,
     "total_sales": 2875.7,
-    "total_clicks": 1208,
-    "total_impressions": 96233,
+    "total_clicks": 1209,
+    "total_impressions": 96326,
     "roas": 3.21,
     "cpc": 0.74,
     "ctr": 1.26,
@@ -23263,8 +23304,8 @@ const FIN_DATA = {
      0.81,
      1.17,
      5.92,
-     1.92,
-     0
+     2.93,
+     0.0
     ],
     "sales": [
      486.4,
@@ -23278,7 +23319,7 @@ const FIN_DATA = {
      0.0,
      24.4,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      8924,
@@ -23291,8 +23332,8 @@ const FIN_DATA = {
      84,
      146,
      255,
-     303,
-     0
+     336,
+     31
     ],
     "clicks": [
      137,
@@ -23305,13 +23346,13 @@ const FIN_DATA = {
      1,
      1,
      6,
-     2,
+     3,
      0
     ],
-    "total_spend": 811.91,
+    "total_spend": 812.92,
     "total_sales": 1772.4,
-    "total_clicks": 653,
-    "total_impressions": 42290,
+    "total_clicks": 654,
+    "total_impressions": 42354,
     "roas": 2.18,
     "cpc": 1.24,
     "ctr": 1.54,
@@ -23334,8 +23375,8 @@ const FIN_DATA = {
      57.41,
      67.49,
      27.5,
-     22.19,
-     0
+     24.26,
+     1.78
     ],
     "sales": [
      172.2,
@@ -23349,7 +23390,7 @@ const FIN_DATA = {
      98.4,
      73.8,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      56608,
@@ -23362,8 +23403,8 @@ const FIN_DATA = {
      22118,
      22834,
      13036,
-     13904,
-     0
+     14729,
+     1523
     ],
     "clicks": [
      211,
@@ -23376,14 +23417,14 @@ const FIN_DATA = {
      75,
      91,
      37,
-     28,
-     0
+     31,
+     2
     ],
-    "total_spend": 801.37,
+    "total_spend": 805.22,
     "total_sales": 885.6,
-    "total_clicks": 985,
-    "total_impressions": 268776,
-    "roas": 1.11,
+    "total_clicks": 990,
+    "total_impressions": 271124,
+    "roas": 1.1,
     "cpc": 0.81,
     "ctr": 0.37,
     "is_traffic": false
@@ -23405,8 +23446,8 @@ const FIN_DATA = {
      51.09,
      69.31,
      48.68,
-     54.38,
-     0
+     58.76,
+     5.3
     ],
     "sales": [
      98.4,
@@ -23420,7 +23461,7 @@ const FIN_DATA = {
      73.8,
      73.8,
      95.94,
-     0
+     0.0
     ],
     "impressions": [
      7057,
@@ -23433,8 +23474,8 @@ const FIN_DATA = {
      9212,
      9296,
      7044,
-     6513,
-     0
+     6937,
+     634
     ],
     "clicks": [
      37,
@@ -23447,16 +23488,16 @@ const FIN_DATA = {
      51,
      64,
      45,
-     49,
-     0
+     53,
+     5
     ],
-    "total_spend": 766.83,
+    "total_spend": 776.51,
     "total_sales": 1692.48,
-    "total_clicks": 771,
-    "total_impressions": 107924,
-    "roas": 2.21,
-    "cpc": 0.99,
-    "ctr": 0.71,
+    "total_clicks": 780,
+    "total_impressions": 108982,
+    "roas": 2.18,
+    "cpc": 1.0,
+    "ctr": 0.72,
     "is_traffic": false
    },
    {
@@ -23618,8 +23659,8 @@ const FIN_DATA = {
      28.91,
      123.47,
      81.3,
-     125.95,
-     0
+     128.68,
+     25.39
     ],
     "sales": [
      22.99,
@@ -23633,7 +23674,7 @@ const FIN_DATA = {
      24.4,
      31.0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      14078,
@@ -23646,8 +23687,8 @@ const FIN_DATA = {
      7097,
      13921,
      12294,
-     19377,
-     0
+     20070,
+     2683
     ],
     "clicks": [
      51,
@@ -23660,14 +23701,14 @@ const FIN_DATA = {
      44,
      208,
      121,
-     182,
-     0
+     186,
+     33
     ],
-    "total_spend": 669.38,
+    "total_spend": 697.5,
     "total_sales": 702.21,
-    "total_clicks": 1031,
-    "total_impressions": 148280,
-    "roas": 1.05,
+    "total_clicks": 1068,
+    "total_impressions": 151656,
+    "roas": 1.01,
     "cpc": 0.65,
     "ctr": 0.7,
     "is_traffic": false
@@ -23690,7 +23731,7 @@ const FIN_DATA = {
      110.39,
      144.06,
      207.02,
-     0
+     5.25
     ],
     "sales": [
      102.3,
@@ -23704,7 +23745,7 @@ const FIN_DATA = {
      553.05,
      705.39,
      693.72,
-     0
+     0.0
     ],
     "impressions": [
      2732,
@@ -23717,8 +23758,8 @@ const FIN_DATA = {
      4080,
      23247,
      26539,
-     21683,
-     0
+     22422,
+     352
     ],
     "clicks": [
      33,
@@ -23732,15 +23773,86 @@ const FIN_DATA = {
      575,
      550,
      342,
-     0
+     7
     ],
-    "total_spend": 653.95,
+    "total_spend": 659.2,
     "total_sales": 2905.74,
-    "total_clicks": 1879,
-    "total_impressions": 98950,
-    "roas": 4.44,
+    "total_clicks": 1886,
+    "total_impressions": 100041,
+    "roas": 4.41,
     "cpc": 0.35,
-    "ctr": 1.9,
+    "ctr": 1.89,
+    "is_traffic": false
+   },
+   {
+    "id": "206705285775504",
+    "campaign_id": "206705285775504",
+    "name": "SBV_GR_WL_@thepartlysunny.ot_KW_2026-11-13",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6.9,
+     56.65,
+     277.93,
+     245.18,
+     28.99
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28.7,
+     170.16,
+     906.38,
+     599.5,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1630,
+     8683,
+     29965,
+     23625,
+     3414
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     81,
+     329,
+     273,
+     33
+    ],
+    "total_spend": 615.65,
+    "total_sales": 1704.74,
+    "total_clicks": 726,
+    "total_impressions": 67317,
+    "roas": 2.77,
+    "cpc": 0.85,
+    "ctr": 1.08,
     "is_traffic": false
    },
    {
@@ -23815,77 +23927,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "206705285775504",
-    "campaign_id": "206705285775504",
-    "name": "SBV_GR_WL_@thepartlysunny.ot_KW_2026-11-13",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     6.9,
-     56.65,
-     277.93,
-     245.18,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     28.7,
-     170.16,
-     906.38,
-     599.5,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1630,
-     8683,
-     29965,
-     23653,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     10,
-     81,
-     329,
-     273,
-     0
-    ],
-    "total_spend": 586.66,
-    "total_sales": 1704.74,
-    "total_clicks": 693,
-    "total_impressions": 63931,
-    "roas": 2.91,
-    "cpc": 0.85,
-    "ctr": 1.08,
-    "is_traffic": false
-   },
-   {
     "id": "85561416836841",
     "campaign_id": "85561416836841",
     "name": "SBV_AL_Support Seat_2026-10-21",
@@ -23902,8 +23943,8 @@ const FIN_DATA = {
      8.92,
      40.83,
      75.82,
-     123.95,
-     0
+     126.59,
+     10.11
     ],
     "sales": [
      0,
@@ -23917,7 +23958,7 @@ const FIN_DATA = {
      109.8,
      164.7,
      219.6,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -23930,8 +23971,8 @@ const FIN_DATA = {
      1770,
      5003,
      6146,
-     11321,
-     0
+     11743,
+     692
     ],
     "clicks": [
      0,
@@ -23944,16 +23985,16 @@ const FIN_DATA = {
      13,
      66,
      104,
-     179,
-     0
+     183,
+     16
     ],
-    "total_spend": 586.21,
+    "total_spend": 598.96,
     "total_sales": 1262.7,
-    "total_clicks": 525,
-    "total_impressions": 45860,
-    "roas": 2.15,
-    "cpc": 1.12,
-    "ctr": 1.14,
+    "total_clicks": 545,
+    "total_impressions": 46974,
+    "roas": 2.11,
+    "cpc": 1.1,
+    "ctr": 1.16,
     "is_traffic": false
    },
    {
@@ -24115,8 +24156,8 @@ const FIN_DATA = {
      74.62,
      78.85,
      33.45,
-     62.55,
-     0
+     64.31,
+     2.74
     ],
     "sales": [
      99.4,
@@ -24130,7 +24171,7 @@ const FIN_DATA = {
      185.1,
      116.98,
      230.04,
-     0
+     0.0
     ],
     "impressions": [
      11457,
@@ -24143,8 +24184,8 @@ const FIN_DATA = {
      43572,
      44516,
      18631,
-     40921,
-     0
+     43549,
+     2805
     ],
     "clicks": [
      56,
@@ -24157,14 +24198,14 @@ const FIN_DATA = {
      106,
      154,
      73,
-     198,
-     0
+     203,
+     8
     ],
-    "total_spend": 455.6,
+    "total_spend": 460.1,
     "total_sales": 1231.04,
-    "total_clicks": 926,
-    "total_impressions": 249345,
-    "roas": 2.7,
+    "total_clicks": 939,
+    "total_impressions": 254778,
+    "roas": 2.68,
     "cpc": 0.49,
     "ctr": 0.37,
     "is_traffic": false
@@ -24186,8 +24227,8 @@ const FIN_DATA = {
      40.14,
      32.25,
      51.67,
-     18.16,
-     0
+     19.19,
+     0.25
     ],
     "sales": [
      85.7,
@@ -24201,7 +24242,7 @@ const FIN_DATA = {
      79.56,
      79.56,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      1388,
@@ -24214,8 +24255,8 @@ const FIN_DATA = {
      2242,
      3166,
      5726,
-     2044,
-     0
+     2082,
+     65
     ],
     "clicks": [
      30,
@@ -24228,13 +24269,13 @@ const FIN_DATA = {
      36,
      36,
      58,
-     26,
-     0
+     27,
+     1
     ],
-    "total_spend": 447.66,
+    "total_spend": 448.94,
     "total_sales": 1054.04,
-    "total_clicks": 478,
-    "total_impressions": 29028,
+    "total_clicks": 480,
+    "total_impressions": 29131,
     "roas": 2.35,
     "cpc": 0.94,
     "ctr": 1.65,
@@ -24257,8 +24298,8 @@ const FIN_DATA = {
      9.5,
      90.45,
      215.11,
-     119.16,
-     0
+     122.33,
+     6.62
     ],
     "sales": [
      0,
@@ -24272,7 +24313,7 @@ const FIN_DATA = {
      303.19,
      756.93,
      283.4,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -24285,8 +24326,8 @@ const FIN_DATA = {
      1578,
      13916,
      20509,
-     13806,
-     0
+     14431,
+     1317
     ],
     "clicks": [
      0,
@@ -24299,15 +24340,86 @@ const FIN_DATA = {
      13,
      127,
      243,
-     131,
-     0
+     135,
+     8
     ],
-    "total_spend": 434.22,
+    "total_spend": 444.01,
     "total_sales": 1343.52,
-    "total_clicks": 514,
-    "total_impressions": 49809,
-    "roas": 3.09,
+    "total_clicks": 526,
+    "total_impressions": 51751,
+    "roas": 3.03,
     "cpc": 0.84,
+    "ctr": 1.02,
+    "is_traffic": false
+   },
+   {
+    "id": "74089555620364",
+    "campaign_id": "74089555620364",
+    "name": "SBV_GR_WL_@laurasnursingcare_KW_2026-11-13",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1.97,
+     43.02,
+     166.37,
+     207.4,
+     14.28
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     115.72,
+     395.85,
+     580.34,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     810,
+     4655,
+     19301,
+     25495,
+     2070
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     58,
+     209,
+     251,
+     19
+    ],
+    "total_spend": 433.04,
+    "total_sales": 1091.91,
+    "total_clicks": 540,
+    "total_impressions": 52331,
+    "roas": 2.52,
+    "cpc": 0.8,
     "ctr": 1.03,
     "is_traffic": false
    },
@@ -24383,77 +24495,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "74089555620364",
-    "campaign_id": "74089555620364",
-    "name": "SBV_GR_WL_@laurasnursingcare_KW_2026-11-13",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1.97,
-     43.02,
-     166.37,
-     197.54,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0,
-     115.72,
-     395.85,
-     580.34,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     810,
-     4655,
-     19301,
-     24403,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     3,
-     58,
-     209,
-     238,
-     0
-    ],
-    "total_spend": 408.9,
-    "total_sales": 1091.91,
-    "total_clicks": 508,
-    "total_impressions": 49169,
-    "roas": 2.67,
-    "cpc": 0.8,
-    "ctr": 1.03,
-    "is_traffic": false
-   },
-   {
     "id": "117742958929525",
     "campaign_id": "117742958929525",
     "name": "SBV_AL_Comfort First_2026-10-21",
@@ -24470,8 +24511,8 @@ const FIN_DATA = {
      4.78,
      15.97,
      12.59,
-     28.89,
-     0
+     29.51,
+     1.46
     ],
     "sales": [
      0,
@@ -24485,7 +24526,7 @@ const FIN_DATA = {
      109.8,
      54.9,
      54.9,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -24498,8 +24539,8 @@ const FIN_DATA = {
      1203,
      1864,
      1607,
-     3291,
-     0
+     3466,
+     220
     ],
     "clicks": [
      0,
@@ -24512,15 +24553,15 @@ const FIN_DATA = {
      9,
      23,
      18,
-     41,
-     0
+     42,
+     2
     ],
-    "total_spend": 379.23,
+    "total_spend": 381.31,
     "total_sales": 751.72,
-    "total_clicks": 240,
-    "total_impressions": 38826,
-    "roas": 1.98,
-    "cpc": 1.58,
+    "total_clicks": 243,
+    "total_impressions": 39221,
+    "roas": 1.97,
+    "cpc": 1.57,
     "ctr": 0.62,
     "is_traffic": false
    },
@@ -24541,8 +24582,8 @@ const FIN_DATA = {
      16.41,
      37.51,
      16.5,
-     10.84,
-     0
+     11.79,
+     1.2
     ],
     "sales": [
      0,
@@ -24556,7 +24597,7 @@ const FIN_DATA = {
      250.41,
      21.16,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -24569,8 +24610,8 @@ const FIN_DATA = {
      824,
      1356,
      453,
-     523,
-     0
+     547,
+     18
     ],
     "clicks": [
      0,
@@ -24583,16 +24624,87 @@ const FIN_DATA = {
      17,
      37,
      15,
-     10,
-     0
+     11,
+     1
     ],
-    "total_spend": 377.98,
+    "total_spend": 380.13,
     "total_sales": 1207.27,
-    "total_clicks": 302,
-    "total_impressions": 18466,
-    "roas": 3.19,
+    "total_clicks": 304,
+    "total_impressions": 18508,
+    "roas": 3.18,
     "cpc": 1.25,
     "ctr": 1.64,
+    "is_traffic": false
+   },
+   {
+    "id": "438350302164737",
+    "campaign_id": "438350302164737",
+    "name": "SD_stage2cup",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     37.69,
+     42.54,
+     0.87,
+     6.71,
+     29.91,
+     18.08,
+     32.16,
+     34.9,
+     37.39,
+     70.63,
+     59.95,
+     0.71
+    ],
+    "sales": [
+     28.7,
+     0.0,
+     0.0,
+     0.0,
+     15.5,
+     62.0,
+     31.0,
+     15.5,
+     37.43,
+     15.5,
+     59.5,
+     0.0
+    ],
+    "impressions": [
+     13071,
+     10403,
+     150,
+     2710,
+     10212,
+     3294,
+     9212,
+     10015,
+     4609,
+     13298,
+     8555,
+     785
+    ],
+    "clicks": [
+     15,
+     36,
+     3,
+     12,
+     17,
+     20,
+     30,
+     30,
+     26,
+     40,
+     43,
+     2
+    ],
+    "total_spend": 371.54,
+    "total_sales": 265.13,
+    "total_clicks": 274,
+    "total_impressions": 86314,
+    "roas": 0.71,
+    "cpc": 1.36,
+    "ctr": 0.32,
     "is_traffic": false
    },
    {
@@ -24667,77 +24779,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "438350302164737",
-    "campaign_id": "438350302164737",
-    "name": "SD_stage2cup",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     37.69,
-     42.54,
-     0.87,
-     6.71,
-     29.91,
-     18.08,
-     32.16,
-     34.9,
-     37.39,
-     70.63,
-     52.95,
-     0
-    ],
-    "sales": [
-     28.7,
-     0.0,
-     0.0,
-     0.0,
-     15.5,
-     62.0,
-     31.0,
-     15.5,
-     37.43,
-     15.5,
-     37.5,
-     0
-    ],
-    "impressions": [
-     13071,
-     10403,
-     150,
-     2710,
-     10212,
-     3294,
-     9212,
-     10015,
-     4609,
-     13298,
-     8203,
-     0
-    ],
-    "clicks": [
-     15,
-     36,
-     3,
-     12,
-     17,
-     20,
-     30,
-     30,
-     26,
-     40,
-     41,
-     0
-    ],
-    "total_spend": 363.83,
-    "total_sales": 243.13,
-    "total_clicks": 270,
-    "total_impressions": 85177,
-    "roas": 0.67,
-    "cpc": 1.35,
-    "ctr": 0.32,
-    "is_traffic": false
-   },
-   {
     "id": "213588649867527",
     "campaign_id": "213588649867527",
     "name": "SP_Naeiae_PT_Expansion_2026-06-22",
@@ -24755,7 +24796,7 @@ const FIN_DATA = {
      31.14,
      4.52,
      5.1,
-     0
+     0.0
     ],
     "sales": [
      49.2,
@@ -24769,7 +24810,7 @@ const FIN_DATA = {
      73.8,
      0.0,
      49.2,
-     0
+     0.0
     ],
     "impressions": [
      2466,
@@ -24782,8 +24823,8 @@ const FIN_DATA = {
      3839,
      4167,
      1402,
-     1228,
-     0
+     1299,
+     157
     ],
     "clicks": [
      34,
@@ -24802,10 +24843,10 @@ const FIN_DATA = {
     "total_spend": 353.05,
     "total_sales": 1916.34,
     "total_clicks": 406,
-    "total_impressions": 35408,
+    "total_impressions": 35636,
     "roas": 5.43,
     "cpc": 0.87,
-    "ctr": 1.15,
+    "ctr": 1.14,
     "is_traffic": false
    },
    {
@@ -24880,77 +24921,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "193107310929150",
-    "campaign_id": "193107310929150",
-    "name": "SBV_Grosmimi_V8_Stainless_Defense_2026-10-06",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     1.83,
-     17.22,
-     12.12,
-     18.25,
-     38.3,
-     22.77,
-     58.09,
-     40.96,
-     45.37,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0.0,
-     344.8,
-     134.3,
-     100.6,
-     415.1,
-     663.4,
-     291.32,
-     164.28,
-     411.59,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     523,
-     1869,
-     2186,
-     3123,
-     4507,
-     2509,
-     5096,
-     3323,
-     3214,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     2,
-     24,
-     19,
-     26,
-     49,
-     35,
-     68,
-     40,
-     60,
-     0
-    ],
-    "total_spend": 254.91,
-    "total_sales": 2525.39,
-    "total_clicks": 323,
-    "total_impressions": 26350,
-    "roas": 9.91,
-    "cpc": 0.79,
-    "ctr": 1.23,
-    "is_traffic": false
-   },
-   {
     "id": "143778161002396",
     "campaign_id": "143778161002396",
     "name": "SBV_GR_WL_@maylog_6to9_PT_2026-11-12",
@@ -24967,8 +24937,8 @@ const FIN_DATA = {
      0.56,
      23.07,
      122.3,
-     104.41,
-     0
+     109.66,
+     5.61
     ],
     "sales": [
      0,
@@ -24982,7 +24952,7 @@ const FIN_DATA = {
      227.53,
      675.69,
      534.1,
-     0
+     68.4
     ],
     "impressions": [
      0,
@@ -24995,8 +24965,8 @@ const FIN_DATA = {
      48,
      650,
      3184,
-     3700,
-     0
+     3937,
+     310
     ],
     "clicks": [
      0,
@@ -25009,16 +24979,87 @@ const FIN_DATA = {
      1,
      26,
      119,
-     118,
-     0
+     124,
+     7
     ],
-    "total_spend": 250.34,
-    "total_sales": 1437.32,
-    "total_clicks": 264,
-    "total_impressions": 7582,
-    "roas": 5.74,
-    "cpc": 0.95,
-    "ctr": 3.48,
+    "total_spend": 261.2,
+    "total_sales": 1505.72,
+    "total_clicks": 277,
+    "total_impressions": 8129,
+    "roas": 5.76,
+    "cpc": 0.94,
+    "ctr": 3.41,
+    "is_traffic": false
+   },
+   {
+    "id": "193107310929150",
+    "campaign_id": "193107310929150",
+    "name": "SBV_Grosmimi_V8_Stainless_Defense_2026-10-06",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     1.83,
+     17.22,
+     12.12,
+     18.25,
+     38.3,
+     22.77,
+     58.09,
+     40.96,
+     45.8,
+     1.35
+    ],
+    "sales": [
+     0,
+     0,
+     0.0,
+     344.8,
+     134.3,
+     100.6,
+     415.1,
+     663.4,
+     291.32,
+     164.28,
+     411.59,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     523,
+     1869,
+     2186,
+     3123,
+     4507,
+     2509,
+     5096,
+     3323,
+     3421,
+     329
+    ],
+    "clicks": [
+     0,
+     0,
+     2,
+     24,
+     19,
+     26,
+     49,
+     35,
+     68,
+     40,
+     61,
+     2
+    ],
+    "total_spend": 256.69,
+    "total_sales": 2525.39,
+    "total_clicks": 326,
+    "total_impressions": 26886,
+    "roas": 9.84,
+    "cpc": 0.79,
+    "ctr": 1.21,
     "is_traffic": false
    },
    {
@@ -25110,7 +25151,7 @@ const FIN_DATA = {
      113.97,
      21.82,
      0.0,
-     0
+     0.0
     ],
     "sales": [
      0,
@@ -25124,7 +25165,7 @@ const FIN_DATA = {
      274.5,
      54.9,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -25137,8 +25178,8 @@ const FIN_DATA = {
      3614,
      15255,
      2122,
-     155,
-     0
+     160,
+     32
     ],
     "clicks": [
      0,
@@ -25157,7 +25198,7 @@ const FIN_DATA = {
     "total_spend": 174.25,
     "total_sales": 329.4,
     "total_clicks": 173,
-    "total_impressions": 21146,
+    "total_impressions": 21183,
     "roas": 1.89,
     "cpc": 1.01,
     "ctr": 0.82,
@@ -25180,8 +25221,8 @@ const FIN_DATA = {
      8.59,
      58.29,
      32.43,
-     58.65,
-     0
+     62.7,
+     0.0
     ],
     "sales": [
      0,
@@ -25195,7 +25236,7 @@ const FIN_DATA = {
      98.4,
      24.6,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -25208,8 +25249,8 @@ const FIN_DATA = {
      2309,
      6297,
      4599,
-     6674,
-     0
+     6990,
+     366
     ],
     "clicks": [
      0,
@@ -25222,14 +25263,14 @@ const FIN_DATA = {
      11,
      62,
      31,
-     58,
+     62,
      0
     ],
-    "total_spend": 159.13,
+    "total_spend": 163.18,
     "total_sales": 123.0,
-    "total_clicks": 163,
-    "total_impressions": 20531,
-    "roas": 0.77,
+    "total_clicks": 167,
+    "total_impressions": 21213,
+    "roas": 0.75,
     "cpc": 0.98,
     "ctr": 0.79,
     "is_traffic": false
@@ -25252,7 +25293,7 @@ const FIN_DATA = {
      34.55,
      50.01,
      23.4,
-     0
+     4.59
     ],
     "sales": [
      0,
@@ -25266,7 +25307,7 @@ const FIN_DATA = {
      38.76,
      100.39,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -25279,8 +25320,8 @@ const FIN_DATA = {
      1346,
      5515,
      10343,
-     5445,
-     0
+     5599,
+     365
     ],
     "clicks": [
      0,
@@ -25294,15 +25335,15 @@ const FIN_DATA = {
      49,
      63,
      27,
-     0
+     5
     ],
-    "total_spend": 110.41,
+    "total_spend": 115.0,
     "total_sales": 162.95,
-    "total_clicks": 143,
-    "total_impressions": 22649,
-    "roas": 1.48,
-    "cpc": 0.77,
-    "ctr": 0.63,
+    "total_clicks": 148,
+    "total_impressions": 23168,
+    "roas": 1.42,
+    "cpc": 0.78,
+    "ctr": 0.64,
     "is_traffic": false
    },
    {
@@ -25536,7 +25577,7 @@ const FIN_DATA = {
      3.12,
      1.84,
      0.99,
-     0
+     0.87
     ],
     "sales": [
      0,
@@ -25550,7 +25591,7 @@ const FIN_DATA = {
      0.0,
      0.0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -25563,8 +25604,8 @@ const FIN_DATA = {
      1072,
      859,
      103,
-     650,
-     0
+     676,
+     70
     ],
     "clicks": [
      0,
@@ -25578,15 +25619,15 @@ const FIN_DATA = {
      7,
      2,
      2,
-     0
+     1
     ],
-    "total_spend": 77.09,
+    "total_spend": 77.96,
     "total_sales": 307.9,
-    "total_clicks": 73,
-    "total_impressions": 16892,
-    "roas": 3.99,
-    "cpc": 1.06,
-    "ctr": 0.43,
+    "total_clicks": 74,
+    "total_impressions": 16988,
+    "roas": 3.95,
+    "cpc": 1.05,
+    "ctr": 0.44,
     "is_traffic": false
    },
    {
@@ -25661,6 +25702,77 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "7358464188795",
+    "campaign_id": "7358464188795",
+    "name": "SBV_GR_KW_Stage2SS_2026-12-03",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     41.06,
+     10.56
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24.9,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10210,
+     2042
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     53,
+     14
+    ],
+    "total_spend": 51.62,
+    "total_sales": 24.9,
+    "total_clicks": 67,
+    "total_impressions": 12252,
+    "roas": 0.48,
+    "cpc": 0.77,
+    "ctr": 0.55,
+    "is_traffic": false
+   },
+   {
     "id": "39861843337939",
     "campaign_id": "39861843337939",
     "name": "SP_Naeiae_TierA_Winners_2026-05-19",
@@ -25677,8 +25789,8 @@ const FIN_DATA = {
      2.24,
      4.44,
      1.01,
-     3.4,
-     0
+     4.18,
+     0.0
     ],
     "sales": [
      0.0,
@@ -25692,7 +25804,7 @@ const FIN_DATA = {
      24.6,
      0.0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      757,
@@ -25705,8 +25817,8 @@ const FIN_DATA = {
      622,
      1367,
      973,
-     683,
-     0
+     984,
+     34
     ],
     "clicks": [
      9,
@@ -25719,14 +25831,14 @@ const FIN_DATA = {
      2,
      4,
      2,
-     4,
+     5,
      0
     ],
-    "total_spend": 46.06,
+    "total_spend": 46.84,
     "total_sales": 147.6,
-    "total_clicks": 47,
-    "total_impressions": 11068,
-    "roas": 3.2,
+    "total_clicks": 48,
+    "total_impressions": 11403,
+    "roas": 3.15,
     "cpc": 0.98,
     "ctr": 0.42,
     "is_traffic": false
@@ -25749,7 +25861,7 @@ const FIN_DATA = {
      0.0,
      0.0,
      1.0,
-     0
+     0.0
     ],
     "sales": [
      0,
@@ -25763,7 +25875,7 @@ const FIN_DATA = {
      0.0,
      0.0,
      56.2,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -25776,8 +25888,8 @@ const FIN_DATA = {
      293,
      87,
      18,
-     144,
-     0
+     159,
+     23
     ],
     "clicks": [
      0,
@@ -25796,81 +25908,10 @@ const FIN_DATA = {
     "total_spend": 43.27,
     "total_sales": 109.2,
     "total_clicks": 29,
-    "total_impressions": 4373,
+    "total_impressions": 4411,
     "roas": 2.52,
     "cpc": 1.49,
     "ctr": 0.66,
-    "is_traffic": false
-   },
-   {
-    "id": "7358464188795",
-    "campaign_id": "7358464188795",
-    "name": "SBV_GR_KW_Stage2SS_2026-12-03",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     39.25,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     9147,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     50,
-     0
-    ],
-    "total_spend": 39.25,
-    "total_sales": 0.0,
-    "total_clicks": 50,
-    "total_impressions": 9147,
-    "roas": 0.0,
-    "cpc": 0.79,
-    "ctr": 0.55,
     "is_traffic": false
    },
    {
@@ -25962,7 +26003,7 @@ const FIN_DATA = {
      4.74,
      4.08,
      2.4,
-     0
+     0.62
     ],
     "sales": [
      115.28,
@@ -25976,7 +26017,7 @@ const FIN_DATA = {
      146.02,
      99.5,
      77.5,
-     0
+     65.3
     ],
     "impressions": [
      4675,
@@ -25989,8 +26030,8 @@ const FIN_DATA = {
      5027,
      6304,
      7017,
-     5442,
-     0
+     5654,
+     625
     ],
     "clicks": [
      23,
@@ -26004,14 +26045,85 @@ const FIN_DATA = {
      48,
      38,
      27,
-     0
+     7
     ],
-    "total_spend": 37.02,
-    "total_sales": 1482.77,
-    "total_clicks": 361,
-    "total_impressions": 58277,
-    "roas": 40.05,
+    "total_spend": 37.64,
+    "total_sales": 1548.07,
+    "total_clicks": 368,
+    "total_impressions": 59114,
+    "roas": 41.13,
     "cpc": 0.1,
+    "ctr": 0.62,
+    "is_traffic": false
+   },
+   {
+    "id": "3678538497674",
+    "campaign_id": "3678538497674",
+    "name": "SBV_GR_KW_Stage2PPSU_2026-12-02",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16.79,
+     0.83
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     113.94,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3261,
+     268
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     1
+    ],
+    "total_spend": 17.62,
+    "total_sales": 113.94,
+    "total_clicks": 22,
+    "total_impressions": 3529,
+    "roas": 6.47,
+    "cpc": 0.8,
     "ctr": 0.62,
     "is_traffic": false
    },
@@ -26033,7 +26145,7 @@ const FIN_DATA = {
      3.34,
      6.02,
      6.16,
-     0
+     1.41
     ],
     "sales": [
      0,
@@ -26047,7 +26159,7 @@ const FIN_DATA = {
      0.0,
      22.02,
      19.38,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26060,8 +26172,8 @@ const FIN_DATA = {
      19,
      86,
      859,
-     476,
-     0
+     500,
+     36
     ],
     "clicks": [
      0,
@@ -26075,86 +26187,15 @@ const FIN_DATA = {
      5,
      8,
      8,
-     0
+     2
     ],
-    "total_spend": 15.52,
+    "total_spend": 16.93,
     "total_sales": 41.4,
-    "total_clicks": 21,
-    "total_impressions": 1440,
-    "roas": 2.67,
+    "total_clicks": 23,
+    "total_impressions": 1500,
+    "roas": 2.45,
     "cpc": 0.74,
-    "ctr": 1.46,
-    "is_traffic": false
-   },
-   {
-    "id": "3678538497674",
-    "campaign_id": "3678538497674",
-    "name": "SBV_GR_KW_Stage2PPSU_2026-12-02",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     15.19,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     113.94,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2793,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     19,
-     0
-    ],
-    "total_spend": 15.19,
-    "total_sales": 113.94,
-    "total_clicks": 19,
-    "total_impressions": 2793,
-    "roas": 7.5,
-    "cpc": 0.8,
-    "ctr": 0.68,
+    "ctr": 1.53,
     "is_traffic": false
    },
    {
@@ -26175,7 +26216,7 @@ const FIN_DATA = {
      6.6,
      7.72,
      0.0,
-     0
+     0.0
     ],
     "sales": [
      0,
@@ -26189,7 +26230,7 @@ const FIN_DATA = {
      38.76,
      0.0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26202,8 +26243,8 @@ const FIN_DATA = {
      78,
      3107,
      2050,
-     961,
-     0
+     996,
+     66
     ],
     "clicks": [
      0,
@@ -26222,10 +26263,10 @@ const FIN_DATA = {
     "total_spend": 14.32,
     "total_sales": 38.76,
     "total_clicks": 19,
-    "total_impressions": 6196,
+    "total_impressions": 6297,
     "roas": 2.71,
     "cpc": 0.75,
-    "ctr": 0.31,
+    "ctr": 0.3,
     "is_traffic": false
    },
    {
@@ -26317,7 +26358,7 @@ const FIN_DATA = {
      0,
      0,
      5.79,
-     0
+     1.1
     ],
     "sales": [
      0,
@@ -26331,7 +26372,7 @@ const FIN_DATA = {
      0,
      0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26344,8 +26385,8 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1274,
-     0
+     1429,
+     316
     ],
     "clicks": [
      0,
@@ -26359,15 +26400,15 @@ const FIN_DATA = {
      0,
      0,
      7,
-     0
+     2
     ],
-    "total_spend": 5.79,
+    "total_spend": 6.89,
     "total_sales": 0.0,
-    "total_clicks": 7,
-    "total_impressions": 1274,
+    "total_clicks": 9,
+    "total_impressions": 1745,
     "roas": 0.0,
-    "cpc": 0.83,
-    "ctr": 0.55,
+    "cpc": 0.77,
+    "ctr": 0.52,
     "is_traffic": false
    },
    {
@@ -26388,7 +26429,7 @@ const FIN_DATA = {
      0.0,
      1.58,
      2.72,
-     0
+     0.0
     ],
     "sales": [
      0,
@@ -26402,7 +26443,7 @@ const FIN_DATA = {
      0.0,
      24.4,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26415,8 +26456,8 @@ const FIN_DATA = {
      80,
      279,
      200,
-     505,
-     0
+     524,
+     10
     ],
     "clicks": [
      0,
@@ -26435,10 +26476,10 @@ const FIN_DATA = {
     "total_spend": 4.3,
     "total_sales": 24.4,
     "total_clicks": 6,
-    "total_impressions": 1064,
+    "total_impressions": 1093,
     "roas": 5.67,
     "cpc": 0.72,
-    "ctr": 0.56,
+    "ctr": 0.55,
     "is_traffic": false
    },
    {
@@ -26459,7 +26500,7 @@ const FIN_DATA = {
      2.04,
      0.67,
      0.0,
-     0
+     0.0
     ],
     "sales": [
      0,
@@ -26473,7 +26514,7 @@ const FIN_DATA = {
      0.0,
      0.0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26486,8 +26527,8 @@ const FIN_DATA = {
      73,
      338,
      530,
-     217,
-     0
+     226,
+     7
     ],
     "clicks": [
      0,
@@ -26506,81 +26547,10 @@ const FIN_DATA = {
     "total_spend": 2.71,
     "total_sales": 0.0,
     "total_clicks": 4,
-    "total_impressions": 1158,
+    "total_impressions": 1174,
     "roas": 0.0,
     "cpc": 0.68,
-    "ctr": 0.35,
-    "is_traffic": false
-   },
-   {
-    "id": "274634330594386",
-    "campaign_id": "274634330594386",
-    "name": "SBV_GR_WL_@laurasnursingcare_PT_2026-11-13",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0,
-     1.51,
-     1.13,
-     0.0,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0,
-     0.0,
-     34.88,
-     0.0,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     83,
-     544,
-     216,
-     381,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     2,
-     0,
-     0
-    ],
-    "total_spend": 2.64,
-    "total_sales": 34.88,
-    "total_clicks": 4,
-    "total_impressions": 1224,
-    "roas": 13.21,
-    "cpc": 0.66,
-    "ctr": 0.33,
+    "ctr": 0.34,
     "is_traffic": false
    },
    {
@@ -26601,7 +26571,7 @@ const FIN_DATA = {
      0,
      0,
      1.58,
-     0
+     1.07
     ],
     "sales": [
      0,
@@ -26615,7 +26585,7 @@ const FIN_DATA = {
      0,
      0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26628,8 +26598,8 @@ const FIN_DATA = {
      0,
      0,
      0,
-     359,
-     0
+     470,
+     204
     ],
     "clicks": [
      0,
@@ -26643,15 +26613,86 @@ const FIN_DATA = {
      0,
      0,
      2,
+     1
+    ],
+    "total_spend": 2.65,
+    "total_sales": 0.0,
+    "total_clicks": 3,
+    "total_impressions": 674,
+    "roas": 0.0,
+    "cpc": 0.88,
+    "ctr": 0.45,
+    "is_traffic": false
+   },
+   {
+    "id": "274634330594386",
+    "campaign_id": "274634330594386",
+    "name": "SBV_GR_WL_@laurasnursingcare_PT_2026-11-13",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     1.51,
+     1.13,
+     0.0,
+     0.0
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0.0,
+     34.88,
+     0.0,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     83,
+     544,
+     216,
+     389,
+     20
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
      0
     ],
-    "total_spend": 1.58,
-    "total_sales": 0.0,
-    "total_clicks": 2,
-    "total_impressions": 359,
-    "roas": 0.0,
-    "cpc": 0.79,
-    "ctr": 0.56,
+    "total_spend": 2.64,
+    "total_sales": 34.88,
+    "total_clicks": 4,
+    "total_impressions": 1252,
+    "roas": 13.21,
+    "cpc": 0.66,
+    "ctr": 0.32,
     "is_traffic": false
    },
    {
@@ -26672,7 +26713,7 @@ const FIN_DATA = {
      0,
      0,
      1.38,
-     0
+     0.79
     ],
     "sales": [
      0,
@@ -26686,7 +26727,7 @@ const FIN_DATA = {
      0,
      0,
      0.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -26699,8 +26740,8 @@ const FIN_DATA = {
      0,
      0,
      0,
-     535,
-     0
+     615,
+     231
     ],
     "clicks": [
      0,
@@ -26714,15 +26755,86 @@ const FIN_DATA = {
      0,
      0,
      2,
-     0
+     1
     ],
-    "total_spend": 1.38,
+    "total_spend": 2.17,
     "total_sales": 0.0,
-    "total_clicks": 2,
-    "total_impressions": 535,
+    "total_clicks": 3,
+    "total_impressions": 846,
     "roas": 0.0,
-    "cpc": 0.69,
-    "ctr": 0.37,
+    "cpc": 0.72,
+    "ctr": 0.35,
+    "is_traffic": false
+   },
+   {
+    "id": "8123063506727",
+    "campaign_id": "8123063506727",
+    "name": "SBV_GR_PT_Stage2PPSU_2026-12-02",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0.83
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     207,
+     20
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "total_spend": 0.83,
+    "total_sales": 0.0,
+    "total_clicks": 1,
+    "total_impressions": 227,
+    "roas": 0.0,
+    "cpc": 0.83,
+    "ctr": 0.44,
     "is_traffic": false
    },
    {
@@ -26816,7 +26928,7 @@ const FIN_DATA = {
      4.74,
      4.08,
      2.4,
-     0
+     0.62
     ],
     "sales": [
      115.28,
@@ -26830,7 +26942,7 @@ const FIN_DATA = {
      146.02,
      99.5,
      77.5,
-     0
+     65.3
     ],
     "impressions": [
      4675,
@@ -26843,8 +26955,8 @@ const FIN_DATA = {
      5027,
      6304,
      7017,
-     5442,
-     0
+     5654,
+     625
     ],
     "clicks": [
      23,
@@ -26858,13 +26970,13 @@ const FIN_DATA = {
      48,
      38,
      27,
-     0
+     7
     ],
-    "total_spend": 37.02,
-    "total_sales": 1482.77,
-    "total_clicks": 361,
-    "total_impressions": 58277,
-    "roas": 40.05,
+    "total_spend": 37.64,
+    "total_sales": 1548.07,
+    "total_clicks": 368,
+    "total_impressions": 59114,
+    "roas": 41.13,
     "cpc": 0.1,
     "ctr": 0.62,
     "is_traffic": false
@@ -26886,8 +26998,8 @@ const FIN_DATA = {
      93.45,
      190.54,
      135.89,
-     147.02,
-     0
+     154.33,
+     11.76
     ],
     "sales": [
      4701.36,
@@ -26900,8 +27012,8 @@ const FIN_DATA = {
      1687.57,
      2595.32,
      2538.1,
-     1430.63,
-     0
+     1584.43,
+     221.2
     ],
     "impressions": [
      11929,
@@ -26914,8 +27026,8 @@ const FIN_DATA = {
      8618,
      13919,
      11712,
-     12018,
-     0
+     12630,
+     1287
     ],
     "clicks": [
      575,
@@ -26928,16 +27040,16 @@ const FIN_DATA = {
      192,
      362,
      248,
-     258,
-     0
+     273,
+     20
     ],
-    "total_spend": 1436.72,
-    "total_sales": 22167.59,
-    "total_clicks": 3017,
-    "total_impressions": 95751,
-    "roas": 15.43,
+    "total_spend": 1455.79,
+    "total_sales": 22542.59,
+    "total_clicks": 3052,
+    "total_impressions": 97650,
+    "roas": 15.48,
     "cpc": 0.48,
-    "ctr": 3.15,
+    "ctr": 3.13,
     "is_traffic": false
    },
    {
@@ -26957,8 +27069,8 @@ const FIN_DATA = {
      331.4,
      540.89,
      666.64,
-     436.78,
-     0
+     452.48,
+     41.58
     ],
     "sales": [
      6300.78,
@@ -26971,8 +27083,8 @@ const FIN_DATA = {
      5120.53,
      6377.9,
      8569.48,
-     5322.09,
-     0
+     5591.18,
+     535.47
     ],
     "impressions": [
      45208,
@@ -26985,8 +27097,8 @@ const FIN_DATA = {
      55013,
      83889,
      93934,
-     77837,
-     0
+     81814,
+     9002
     ],
     "clicks": [
      653,
@@ -26999,14 +27111,14 @@ const FIN_DATA = {
      515,
      706,
      866,
-     633,
-     0
+     659,
+     63
     ],
-    "total_spend": 4312.82,
-    "total_sales": 64185.14,
-    "total_clicks": 6635,
-    "total_impressions": 681317,
-    "roas": 14.88,
+    "total_spend": 4370.1,
+    "total_sales": 64989.7,
+    "total_clicks": 6724,
+    "total_impressions": 694296,
+    "roas": 14.87,
     "cpc": 0.65,
     "ctr": 0.97,
     "is_traffic": false
@@ -27028,8 +27140,8 @@ const FIN_DATA = {
      158.19,
      231.37,
      109.34,
-     210.55,
-     0
+     222.19,
+     16.62
     ],
     "sales": [
      3146.03,
@@ -27042,8 +27154,8 @@ const FIN_DATA = {
      1905.31,
      2714.56,
      1228.87,
-     2362.59,
-     0
+     2502.39,
+     140.8
     ],
     "impressions": [
      10391,
@@ -27056,8 +27168,8 @@ const FIN_DATA = {
      31030,
      17645,
      8889,
-     27660,
-     0
+     29445,
+     974
     ],
     "clicks": [
      510,
@@ -27070,16 +27182,16 @@ const FIN_DATA = {
      420,
      434,
      185,
-     455,
-     0
+     480,
+     37
     ],
-    "total_spend": 1541.3,
-    "total_sales": 19137.75,
-    "total_clicks": 3374,
-    "total_impressions": 127967,
-    "roas": 12.42,
+    "total_spend": 1569.56,
+    "total_sales": 19418.35,
+    "total_clicks": 3436,
+    "total_impressions": 130726,
+    "roas": 12.37,
     "cpc": 0.46,
-    "ctr": 2.64,
+    "ctr": 2.63,
     "is_traffic": false
    },
    {
@@ -27099,8 +27211,8 @@ const FIN_DATA = {
      103.58,
      243.06,
      249.21,
-     153.68,
-     0
+     160.17,
+     20.79
     ],
     "sales": [
      1943.3,
@@ -27113,8 +27225,8 @@ const FIN_DATA = {
      1164.54,
      1948.95,
      2011.92,
-     1271.88,
-     0
+     1383.02,
+     138.98
     ],
     "impressions": [
      6689,
@@ -27127,8 +27239,8 @@ const FIN_DATA = {
      9987,
      10897,
      12752,
-     9990,
-     0
+     10658,
+     1386
     ],
     "clicks": [
      242,
@@ -27141,16 +27253,16 @@ const FIN_DATA = {
      172,
      288,
      312,
-     210,
-     0
+     219,
+     26
     ],
-    "total_spend": 1551.09,
-    "total_sales": 17132.63,
-    "total_clicks": 2614,
-    "total_impressions": 97754,
-    "roas": 11.05,
-    "cpc": 0.59,
-    "ctr": 2.67,
+    "total_spend": 1578.37,
+    "total_sales": 17382.75,
+    "total_clicks": 2649,
+    "total_impressions": 99808,
+    "roas": 11.01,
+    "cpc": 0.6,
+    "ctr": 2.65,
     "is_traffic": false
    },
    {
@@ -27170,8 +27282,8 @@ const FIN_DATA = {
      22.77,
      58.09,
      40.96,
-     45.37,
-     0
+     45.8,
+     1.35
     ],
     "sales": [
      0,
@@ -27185,7 +27297,7 @@ const FIN_DATA = {
      291.32,
      164.28,
      411.59,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -27198,8 +27310,8 @@ const FIN_DATA = {
      2509,
      5096,
      3323,
-     3214,
-     0
+     3421,
+     329
     ],
     "clicks": [
      0,
@@ -27212,16 +27324,16 @@ const FIN_DATA = {
      35,
      68,
      40,
-     60,
-     0
+     61,
+     2
     ],
-    "total_spend": 254.91,
+    "total_spend": 256.69,
     "total_sales": 2525.39,
-    "total_clicks": 323,
-    "total_impressions": 26350,
-    "roas": 9.91,
+    "total_clicks": 326,
+    "total_impressions": 26886,
+    "roas": 9.84,
     "cpc": 0.79,
-    "ctr": 1.23,
+    "ctr": 1.21,
     "is_traffic": false
    },
    {
@@ -27241,8 +27353,8 @@ const FIN_DATA = {
      122.21,
      203.26,
      141.4,
-     136.81,
-     0
+     149.72,
+     14.05
     ],
     "sales": [
      1043.47,
@@ -27255,8 +27367,8 @@ const FIN_DATA = {
      1952.41,
      1620.45,
      1325.3,
-     1193.04,
-     0
+     1261.44,
+     63.2
     ],
     "impressions": [
      68805,
@@ -27269,8 +27381,8 @@ const FIN_DATA = {
      93430,
      178473,
      136887,
-     95859,
-     0
+     101583,
+     8382
     ],
     "clicks": [
      370,
@@ -27283,14 +27395,14 @@ const FIN_DATA = {
      270,
      489,
      345,
-     303,
-     0
+     332,
+     30
     ],
-    "total_spend": 1689.72,
-    "total_sales": 14203.12,
-    "total_clicks": 3853,
-    "total_impressions": 977225,
-    "roas": 8.41,
+    "total_spend": 1716.68,
+    "total_sales": 14334.72,
+    "total_clicks": 3912,
+    "total_impressions": 991331,
+    "roas": 8.35,
     "cpc": 0.44,
     "ctr": 0.39,
     "is_traffic": false
@@ -27312,8 +27424,8 @@ const FIN_DATA = {
      1884.96,
      2790.62,
      3331.96,
-     1686.45,
-     0
+     1685.9,
+     199.21
     ],
     "sales": [
      5258.67,
@@ -27326,8 +27438,8 @@ const FIN_DATA = {
      14276.11,
      16839.86,
      19973.73,
-     10524.39,
-     0
+     10709.89,
+     1210.2
     ],
     "impressions": [
      218998,
@@ -27340,8 +27452,8 @@ const FIN_DATA = {
      355645,
      533168,
      613863,
-     327678,
-     0
+     332411,
+     40457
     ],
     "clicks": [
      1332,
@@ -27354,13 +27466,13 @@ const FIN_DATA = {
      2468,
      4173,
      4353,
-     2047,
-     0
+     2046,
+     236
     ],
-    "total_spend": 17276.49,
-    "total_sales": 124706.15,
-    "total_clicks": 25672,
-    "total_impressions": 3652080,
+    "total_spend": 17475.15,
+    "total_sales": 126101.85,
+    "total_clicks": 25907,
+    "total_impressions": 3697270,
     "roas": 7.22,
     "cpc": 0.67,
     "ctr": 0.7,
@@ -27579,77 +27691,6 @@ const FIN_DATA = {
     "roas": 0.0,
     "cpc": 1.17,
     "ctr": 0.42,
-    "is_traffic": false
-   },
-   {
-    "id": "7358464188795",
-    "campaign_id": "7358464188795",
-    "name": "SBV_GR_KW_Stage2SS_2026-12-03",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     39.25,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0,
-     0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     9147,
-     0
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     50,
-     0
-    ],
-    "total_spend": 39.25,
-    "total_sales": 0.0,
-    "total_clicks": 50,
-    "total_impressions": 9147,
-    "roas": 0.0,
-    "cpc": 0.79,
-    "ctr": 0.55,
     "is_traffic": false
    },
    {
@@ -27935,6 +27976,77 @@ const FIN_DATA = {
     "cpc": 197.23,
     "ctr": 0.19,
     "is_traffic": false
+   },
+   {
+    "id": "19635255251916",
+    "campaign_id": "19635255251916",
+    "name": "Stainless_Manual_20260820",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi JP",
+    "spend": [
+     62583.27,
+     70478.5,
+     47604.0,
+     103947.82,
+     87062.99,
+     69105.17,
+     78034.52,
+     53270.61,
+     52315.56,
+     35309.69,
+     0,
+     0.0
+    ],
+    "sales": [
+     0.0,
+     11272.0,
+     14872.0,
+     16908.0,
+     33080.0,
+     20726.0,
+     25636.0,
+     27817.0,
+     16908.0,
+     22181.0,
+     0,
+     0.0
+    ],
+    "impressions": [
+     226661,
+     205434,
+     150942,
+     354025,
+     270027,
+     206154,
+     166408,
+     146187,
+     139336,
+     89699,
+     0,
+     0
+    ],
+    "clicks": [
+     318,
+     347,
+     257,
+     555,
+     526,
+     370,
+     405,
+     285,
+     288,
+     194,
+     0,
+     0
+    ],
+    "total_spend": 659712.13,
+    "total_sales": 189400.0,
+    "total_clicks": 3545,
+    "total_impressions": 1954873,
+    "roas": 0.29,
+    "cpc": 186.1,
+    "ctr": 0.18,
+    "is_traffic": false
    }
   ],
   "weekly_top_traffic": [
@@ -28112,7 +28224,7 @@ const FIN_DATA = {
      273109.25,
      342345.29,
      228775.38,
-     0
+     0.0
     ],
     "sales": [
      0,
@@ -28126,7 +28238,7 @@ const FIN_DATA = {
      80341.0,
      85586.0,
      92542.0,
-     0
+     0.0
     ],
     "impressions": [
      0,
@@ -28183,7 +28295,7 @@ const FIN_DATA = {
      33851.83,
      38423.63,
      33743.65,
-     4046.08
+     4921.55
     ],
     "sales": [
      114631.85,
@@ -28197,7 +28309,7 @@ const FIN_DATA = {
      81638.75,
      99247.82,
      100735.31,
-     10822.24
+     13230.84
     ],
     "impressions": [
      9020797,
@@ -28211,7 +28323,7 @@ const FIN_DATA = {
      6835901,
      7037625,
      7499511,
-     1178780
+     1427629
     ],
     "clicks": [
      36575,
@@ -28225,12 +28337,12 @@ const FIN_DATA = {
      30299,
      34963,
      30121,
-     3890
+     4719
     ],
-    "total_spend": 496437.77,
-    "total_sales": 1108985.16,
-    "total_clicks": 376632,
-    "total_impressions": 100121755,
+    "total_spend": 497313.24,
+    "total_sales": 1111393.76,
+    "total_clicks": 377461,
+    "total_impressions": 100370604,
     "roas": 2.23,
     "cpc": 1.32,
     "ctr": 0.38,
@@ -28325,7 +28437,7 @@ const FIN_DATA = {
      11565.46,
      17149.04,
      30310.11,
-     4874.69
+     5809.7
     ],
     "sales": [
      88209.24,
@@ -28339,7 +28451,7 @@ const FIN_DATA = {
      75957.45,
      84861.83,
      119459.47,
-     16026.75
+     19106.45
     ],
     "impressions": [
      3112877,
@@ -28353,7 +28465,7 @@ const FIN_DATA = {
      3300108,
      4339380,
      6705555,
-     1152312
+     1412247
     ],
     "clicks": [
      22723,
@@ -28367,13 +28479,13 @@ const FIN_DATA = {
      19977,
      27168,
      35701,
-     5634
+     6732
     ],
-    "total_spend": 178302.3,
-    "total_sales": 1006406.61,
-    "total_clicks": 274054,
-    "total_impressions": 48787520,
-    "roas": 5.64,
+    "total_spend": 179237.31,
+    "total_sales": 1009486.31,
+    "total_clicks": 275152,
+    "total_impressions": 49047455,
+    "roas": 5.63,
     "cpc": 0.65,
     "ctr": 0.56,
     "is_traffic": false
@@ -28969,7 +29081,7 @@ const FIN_DATA = {
      3202.71,
      5290.84,
      9614.06,
-     1202.0
+     1400.66
     ],
     "sales": [
      17928.76,
@@ -28983,7 +29095,7 @@ const FIN_DATA = {
      25457.16,
      44577.25,
      64300.11,
-     7273.53
+     8669.23
     ],
     "impressions": [
      704873,
@@ -28997,7 +29109,7 @@ const FIN_DATA = {
      912883,
      1178596,
      1882733,
-     243881
+     289071
     ],
     "clicks": [
      2956,
@@ -29011,13 +29123,13 @@ const FIN_DATA = {
      5538,
      8781,
      13319,
-     1464
+     1699
     ],
-    "total_spend": 35858.69,
-    "total_sales": 290708.42,
-    "total_clicks": 56627,
-    "total_impressions": 12171943,
-    "roas": 8.11,
+    "total_spend": 36057.35,
+    "total_sales": 292104.12,
+    "total_clicks": 56862,
+    "total_impressions": 12217133,
+    "roas": 8.1,
     "cpc": 0.63,
     "ctr": 0.47,
     "is_traffic": false
@@ -29040,7 +29152,7 @@ const FIN_DATA = {
      5382.04,
      6503.65,
      2149.05,
-     146.84
+     181.15
     ],
     "sales": [
      0,
@@ -29054,7 +29166,7 @@ const FIN_DATA = {
      13496.26,
      17125.33,
      6430.35,
-     399.9
+     590.5
     ],
     "impressions": [
      0,
@@ -29068,7 +29180,7 @@ const FIN_DATA = {
      1472770,
      1518811,
      561039,
-     35114
+     43738
     ],
     "clicks": [
      0,
@@ -29082,12 +29194,12 @@ const FIN_DATA = {
      5833,
      7303,
      2412,
-     163
+     201
     ],
-    "total_spend": 34328.57,
-    "total_sales": 84430.49,
-    "total_clicks": 36519,
-    "total_impressions": 9065501,
+    "total_spend": 34362.88,
+    "total_sales": 84621.09,
+    "total_clicks": 36557,
+    "total_impressions": 9074125,
     "roas": 2.46,
     "cpc": 0.94,
     "ctr": 0.4,
@@ -29111,7 +29223,7 @@ const FIN_DATA = {
      1415.85,
      859.58,
      766.52,
-     120.86
+     144.78
     ],
     "sales": [
      9575.87,
@@ -29125,7 +29237,7 @@ const FIN_DATA = {
      4235.37,
      3369.66,
      2735.57,
-     482.77
+     511.47
     ],
     "impressions": [
      792936,
@@ -29139,7 +29251,7 @@ const FIN_DATA = {
      345390,
      275495,
      386908,
-     56439
+     68901
     ],
     "clicks": [
      6658,
@@ -29153,13 +29265,13 @@ const FIN_DATA = {
      2769,
      2386,
      2028,
-     319
+     381
     ],
-    "total_spend": 34015.2,
-    "total_sales": 90667.87,
-    "total_clicks": 61415,
-    "total_impressions": 10058853,
-    "roas": 2.67,
+    "total_spend": 34039.12,
+    "total_sales": 90696.57,
+    "total_clicks": 61477,
+    "total_impressions": 10071315,
+    "roas": 2.66,
     "cpc": 0.55,
     "ctr": 0.61,
     "is_traffic": false
@@ -29542,7 +29654,7 @@ const FIN_DATA = {
      2477.46,
      3393.0,
      3300.41,
-     672.76
+     772.93
     ],
     "sales": [
      3097.77,
@@ -29556,7 +29668,7 @@ const FIN_DATA = {
      9646.25,
      8161.15,
      6682.32,
-     913.6
+     1449.36
     ],
     "impressions": [
      74253,
@@ -29570,7 +29682,7 @@ const FIN_DATA = {
      92091,
      125304,
      106876,
-     18224
+     20962
     ],
     "clicks": [
      1604,
@@ -29584,13 +29696,13 @@ const FIN_DATA = {
      1952,
      2562,
      2270,
-     393
+     454
     ],
-    "total_spend": 20309.22,
-    "total_sales": 66313.18,
-    "total_clicks": 21315,
-    "total_impressions": 944253,
-    "roas": 3.27,
+    "total_spend": 20409.39,
+    "total_sales": 66848.94,
+    "total_clicks": 21376,
+    "total_impressions": 946991,
+    "roas": 3.28,
     "cpc": 0.95,
     "ctr": 2.26,
     "is_traffic": false
@@ -30110,7 +30222,7 @@ const FIN_DATA = {
      1497.24,
      1428.06,
      2014.0,
-     323.39
+     380.67
     ],
     "sales": [
      41295.7,
@@ -30124,7 +30236,7 @@ const FIN_DATA = {
      23663.27,
      22793.76,
      29166.73,
-     3740.85
+     4545.41
     ],
     "impressions": [
      166093,
@@ -30138,7 +30250,7 @@ const FIN_DATA = {
      214160,
      230758,
      322027,
-     61765
+     74744
     ],
     "clicks": [
      3486,
@@ -30152,13 +30264,13 @@ const FIN_DATA = {
      2571,
      2368,
      2882,
-     474
+     563
     ],
-    "total_spend": 15826.36,
-    "total_sales": 320964.62,
-    "total_clicks": 32683,
-    "total_impressions": 3082774,
-    "roas": 20.28,
+    "total_spend": 15883.64,
+    "total_sales": 321769.18,
+    "total_clicks": 32772,
+    "total_impressions": 3095753,
+    "roas": 20.26,
     "cpc": 0.48,
     "ctr": 1.06,
     "is_traffic": false
@@ -30181,7 +30293,7 @@ const FIN_DATA = {
      3529.81,
      5108.9,
      5457.66,
-     610.52
+     769.8
     ],
     "sales": [
      0,
@@ -30195,7 +30307,7 @@ const FIN_DATA = {
      21225.13,
      25857.59,
      21053.96,
-     1429.64
+     1984.14
     ],
     "impressions": [
      0,
@@ -30209,7 +30321,7 @@ const FIN_DATA = {
      230441,
      236400,
      463432,
-     46239
+     56124
     ],
     "clicks": [
      0,
@@ -30223,13 +30335,13 @@ const FIN_DATA = {
      5004,
      5988,
      6100,
-     667
+     850
     ],
-    "total_spend": 15412.65,
-    "total_sales": 76976.78,
-    "total_clicks": 19177,
-    "total_impressions": 1082076,
-    "roas": 4.99,
+    "total_spend": 15571.93,
+    "total_sales": 77531.28,
+    "total_clicks": 19360,
+    "total_impressions": 1091961,
+    "roas": 4.98,
     "cpc": 0.8,
     "ctr": 1.77,
     "is_traffic": false
@@ -30252,7 +30364,7 @@ const FIN_DATA = {
      3928.99,
      3203.23,
      5410.96,
-     862.6
+     1016.04
     ],
     "sales": [
      0,
@@ -30266,7 +30378,7 @@ const FIN_DATA = {
      18394.24,
      17795.42,
      29597.94,
-     2812.33
+     3637.43
     ],
     "impressions": [
      0,
@@ -30280,7 +30392,7 @@ const FIN_DATA = {
      553897,
      688199,
      943640,
-     149643
+     176517
     ],
     "clicks": [
      0,
@@ -30294,12 +30406,12 @@ const FIN_DATA = {
      5060,
      4456,
      6292,
-     1270
+     1470
     ],
-    "total_spend": 15388.08,
-    "total_sales": 80256.3,
-    "total_clicks": 19154,
-    "total_impressions": 2542612,
+    "total_spend": 15541.52,
+    "total_sales": 81081.4,
+    "total_clicks": 19354,
+    "total_impressions": 2569486,
     "roas": 5.22,
     "cpc": 0.8,
     "ctr": 0.75,
@@ -30394,7 +30506,7 @@ const FIN_DATA = {
      666.82,
      1787.65,
      1319.38,
-     152.18
+     174.6
     ],
     "sales": [
      0,
@@ -30422,7 +30534,7 @@ const FIN_DATA = {
      105263,
      685887,
      2390301,
-     321817
+     374413
     ],
     "clicks": [
      0,
@@ -30436,13 +30548,13 @@ const FIN_DATA = {
      520,
      1607,
      1579,
-     200
+     232
     ],
-    "total_spend": 12855.97,
+    "total_spend": 12878.39,
     "total_sales": 79773.64,
-    "total_clicks": 10436,
-    "total_impressions": 4342462,
-    "roas": 6.21,
+    "total_clicks": 10468,
+    "total_impressions": 4395058,
+    "roas": 6.19,
     "cpc": 1.23,
     "ctr": 0.24,
     "is_traffic": false
@@ -30465,7 +30577,7 @@ const FIN_DATA = {
      1087.16,
      497.87,
      478.18,
-     123.3
+     142.37
     ],
     "sales": [
      31055.2,
@@ -30479,7 +30591,7 @@ const FIN_DATA = {
      19614.75,
      7006.84,
      7767.72,
-     1155.1
+     1530.1
     ],
     "impressions": [
      61373,
@@ -30493,7 +30605,7 @@ const FIN_DATA = {
      55920,
      30253,
      39760,
-     9580
+     11479
     ],
     "clicks": [
      2995,
@@ -30507,15 +30619,15 @@ const FIN_DATA = {
      2552,
      1087,
      926,
-     216
+     251
     ],
-    "total_spend": 11857.72,
-    "total_sales": 228646.34,
-    "total_clicks": 26854,
-    "total_impressions": 587452,
+    "total_spend": 11876.79,
+    "total_sales": 229021.34,
+    "total_clicks": 26889,
+    "total_impressions": 589351,
     "roas": 19.28,
     "cpc": 0.44,
-    "ctr": 4.57,
+    "ctr": 4.56,
     "is_traffic": false
    },
    {
@@ -30536,7 +30648,7 @@ const FIN_DATA = {
      954.32,
      484.43,
      592.35,
-     161.74
+     190.0
     ],
     "sales": [
      22532.68,
@@ -30550,7 +30662,7 @@ const FIN_DATA = {
      15546.73,
      6032.52,
      7022.01,
-     1788.5
+     2069.1
     ],
     "impressions": [
      42726,
@@ -30564,7 +30676,7 @@ const FIN_DATA = {
      45574,
      25933,
      74656,
-     13448
+     16207
     ],
     "clicks": [
      2509,
@@ -30578,15 +30690,15 @@ const FIN_DATA = {
      2246,
      1069,
      1285,
-     316
+     378
     ],
-    "total_spend": 11536.04,
-    "total_sales": 202156.1,
-    "total_clicks": 26478,
-    "total_impressions": 561702,
-    "roas": 17.52,
+    "total_spend": 11564.3,
+    "total_sales": 202436.7,
+    "total_clicks": 26540,
+    "total_impressions": 564461,
+    "roas": 17.51,
     "cpc": 0.44,
-    "ctr": 4.71,
+    "ctr": 4.7,
     "is_traffic": false
    },
    {
@@ -30607,7 +30719,7 @@ const FIN_DATA = {
      1674.12,
      2308.45,
      1858.5,
-     294.24
+     353.47
     ],
     "sales": [
      3321.0,
@@ -30621,7 +30733,7 @@ const FIN_DATA = {
      2312.4,
      3933.54,
      1672.8,
-     464.94
+     563.34
     ],
     "impressions": [
      234664,
@@ -30635,7 +30747,7 @@ const FIN_DATA = {
      359885,
      495420,
      532136,
-     85479
+     100835
     ],
     "clicks": [
      1367,
@@ -30649,12 +30761,12 @@ const FIN_DATA = {
      1709,
      2631,
      2024,
-     307
+     371
     ],
-    "total_spend": 11499.62,
-    "total_sales": 23783.28,
-    "total_clicks": 13171,
-    "total_impressions": 2844529,
+    "total_spend": 11558.85,
+    "total_sales": 23881.68,
+    "total_clicks": 13235,
+    "total_impressions": 2859885,
     "roas": 2.07,
     "cpc": 0.87,
     "ctr": 0.46,
@@ -30749,7 +30861,7 @@ const FIN_DATA = {
      512.19,
      551.6,
      715.73,
-     111.94
+     139.22
     ],
     "sales": [
      26535.58,
@@ -30763,7 +30875,7 @@ const FIN_DATA = {
      7750.15,
      6603.26,
      6787.51,
-     879.98
+     1130.1
     ],
     "impressions": [
      62659,
@@ -30777,7 +30889,7 @@ const FIN_DATA = {
      28167,
      36203,
      44260,
-     8028
+     10082
     ],
     "clicks": [
      3122,
@@ -30791,15 +30903,15 @@ const FIN_DATA = {
      1056,
      1087,
      1019,
-     155
+     190
     ],
-    "total_spend": 9004.01,
-    "total_sales": 132794.91,
-    "total_clicks": 17030,
-    "total_impressions": 405152,
-    "roas": 14.75,
+    "total_spend": 9031.29,
+    "total_sales": 133045.03,
+    "total_clicks": 17065,
+    "total_impressions": 407206,
+    "roas": 14.73,
     "cpc": 0.53,
-    "ctr": 4.2,
+    "ctr": 4.19,
     "is_traffic": false
    },
    {
@@ -30967,7 +31079,7 @@ const FIN_DATA = {
      1805.68,
      2337.76,
      3068.65,
-     423.55
+     492.59
     ],
     "sales": [
      0,
@@ -30981,7 +31093,7 @@ const FIN_DATA = {
      5456.3,
      7067.62,
      11396.3,
-     1039.3
+     1159.1
     ],
     "impressions": [
      0,
@@ -30995,7 +31107,7 @@ const FIN_DATA = {
      119730,
      178316,
      272856,
-     36514
+     42029
     ],
     "clicks": [
      0,
@@ -31009,13 +31121,13 @@ const FIN_DATA = {
      1786,
      1714,
      2507,
-     461
+     532
     ],
-    "total_spend": 8074.52,
-    "total_sales": 26139.32,
-    "total_clicks": 6818,
-    "total_impressions": 642332,
-    "roas": 3.24,
+    "total_spend": 8143.56,
+    "total_sales": 26259.12,
+    "total_clicks": 6889,
+    "total_impressions": 647847,
+    "roas": 3.22,
     "cpc": 1.18,
     "ctr": 1.06,
     "is_traffic": false
@@ -31322,7 +31434,7 @@ const FIN_DATA = {
      727.99,
      733.87,
      624.14,
-     110.68
+     137.64
     ],
     "sales": [
      6766.17,
@@ -31336,7 +31448,7 @@ const FIN_DATA = {
      5028.46,
      5750.39,
      6138.98,
-     960.98
+     1092.58
     ],
     "impressions": [
      612270,
@@ -31350,7 +31462,7 @@ const FIN_DATA = {
      283604,
      289448,
      524440,
-     64970
+     79076
     ],
     "clicks": [
      1515,
@@ -31364,13 +31476,13 @@ const FIN_DATA = {
      1643,
      1641,
      1463,
-     238
+     297
     ],
-    "total_spend": 6927.98,
-    "total_sales": 64719.57,
-    "total_clicks": 16643,
-    "total_impressions": 8687144,
-    "roas": 9.34,
+    "total_spend": 6954.94,
+    "total_sales": 64851.17,
+    "total_clicks": 16702,
+    "total_impressions": 8701250,
+    "roas": 9.32,
     "cpc": 0.42,
     "ctr": 0.19,
     "is_traffic": false
@@ -31839,7 +31951,7 @@ const FIN_DATA = {
      924.41,
      1374.81,
      665.89,
-     147.85
+     174.26
     ],
     "sales": [
      0,
@@ -31853,7 +31965,7 @@ const FIN_DATA = {
      1410.0,
      2505.11,
      2423.01,
-     545.09
+     688.69
     ],
     "impressions": [
      0,
@@ -31867,7 +31979,7 @@ const FIN_DATA = {
      23211,
      32097,
      19606,
-     4292
+     5174
     ],
     "clicks": [
      0,
@@ -31881,13 +31993,13 @@ const FIN_DATA = {
      627,
      961,
      641,
-     155
+     184
     ],
-    "total_spend": 4143.96,
-    "total_sales": 9115.91,
-    "total_clicks": 3094,
-    "total_impressions": 107922,
-    "roas": 2.2,
+    "total_spend": 4170.37,
+    "total_sales": 9259.51,
+    "total_clicks": 3123,
+    "total_impressions": 108804,
+    "roas": 2.22,
     "cpc": 1.34,
     "ctr": 2.87,
     "is_traffic": false
@@ -31910,7 +32022,7 @@ const FIN_DATA = {
      1618.91,
      835.77,
      617.22,
-     55.02
+     72.85
     ],
     "sales": [
      0,
@@ -31938,7 +32050,7 @@ const FIN_DATA = {
      118106,
      80056,
      95743,
-     6796
+     8342
     ],
     "clicks": [
      0,
@@ -31952,13 +32064,13 @@ const FIN_DATA = {
      1953,
      1018,
      806,
-     119
+     146
     ],
-    "total_spend": 3897.31,
+    "total_spend": 3915.14,
     "total_sales": 8063.9,
-    "total_clicks": 4262,
-    "total_impressions": 370958,
-    "roas": 2.07,
+    "total_clicks": 4289,
+    "total_impressions": 372504,
+    "roas": 2.06,
     "cpc": 0.91,
     "ctr": 1.15,
     "is_traffic": false
@@ -32194,7 +32306,7 @@ const FIN_DATA = {
      631.04,
      999.42,
      1263.75,
-     200.31
+     230.17
     ],
     "sales": [
      0,
@@ -32208,7 +32320,7 @@ const FIN_DATA = {
      2940.49,
      6233.76,
      10399.51,
-     1364.61
+     1678.51
     ],
     "impressions": [
      0,
@@ -32222,7 +32334,7 @@ const FIN_DATA = {
      242560,
      238055,
      127434,
-     9885
+     11819
     ],
     "clicks": [
      0,
@@ -32236,15 +32348,15 @@ const FIN_DATA = {
      695,
      1047,
      1359,
-     247
+     286
     ],
-    "total_spend": 3115.6,
-    "total_sales": 21184.57,
-    "total_clicks": 3373,
-    "total_impressions": 621024,
-    "roas": 6.8,
+    "total_spend": 3145.46,
+    "total_sales": 21498.47,
+    "total_clicks": 3412,
+    "total_impressions": 622958,
+    "roas": 6.83,
     "cpc": 0.92,
-    "ctr": 0.54,
+    "ctr": 0.55,
     "is_traffic": false
    },
    {
@@ -32549,7 +32661,7 @@ const FIN_DATA = {
      1042.76,
      683.36,
      150.28,
-     1.9
+     2.2
     ],
     "sales": [
      0,
@@ -32577,7 +32689,7 @@ const FIN_DATA = {
      79559,
      64967,
      23028,
-     385
+     478
     ],
     "clicks": [
      0,
@@ -32591,12 +32703,12 @@ const FIN_DATA = {
      1246,
      913,
      186,
-     4
+     5
     ],
-    "total_spend": 2738.65,
+    "total_spend": 2738.95,
     "total_sales": 8085.87,
-    "total_clicks": 3198,
-    "total_impressions": 235224,
+    "total_clicks": 3199,
+    "total_impressions": 235317,
     "roas": 2.95,
     "cpc": 0.86,
     "ctr": 1.36,
@@ -32620,7 +32732,7 @@ const FIN_DATA = {
      571.17,
      1028.9,
      903.07,
-     180.64
+     210.92
     ],
     "sales": [
      0,
@@ -32634,7 +32746,7 @@ const FIN_DATA = {
      867.8,
      1762.4,
      2561.53,
-     267.04
+     295.74
     ],
     "impressions": [
      0,
@@ -32648,7 +32760,7 @@ const FIN_DATA = {
      18916,
      34884,
      28553,
-     5904
+     7029
     ],
     "clicks": [
      0,
@@ -32662,14 +32774,14 @@ const FIN_DATA = {
      387,
      800,
      900,
-     195
+     230
     ],
-    "total_spend": 2683.78,
-    "total_sales": 5458.77,
-    "total_clicks": 2282,
-    "total_impressions": 88257,
-    "roas": 2.03,
-    "cpc": 1.18,
+    "total_spend": 2714.06,
+    "total_sales": 5487.47,
+    "total_clicks": 2317,
+    "total_impressions": 89382,
+    "roas": 2.02,
+    "cpc": 1.17,
     "ctr": 2.59,
     "is_traffic": false
    },
@@ -32833,7 +32945,7 @@ const FIN_DATA = {
      0,
      1110.66,
      1161.45,
-     233.3
+     272.66
     ],
     "sales": [
      0,
@@ -32847,7 +32959,7 @@ const FIN_DATA = {
      0,
      2275.88,
      6841.49,
-     1074.9
+     1242.7
     ],
     "impressions": [
      0,
@@ -32861,7 +32973,7 @@ const FIN_DATA = {
      0,
      291959,
      102403,
-     11177
+     13745
     ],
     "clicks": [
      0,
@@ -32875,15 +32987,15 @@ const FIN_DATA = {
      0,
      947,
      1104,
-     274
+     324
     ],
-    "total_spend": 2505.41,
-    "total_sales": 10192.27,
-    "total_clicks": 2325,
-    "total_impressions": 405539,
+    "total_spend": 2544.77,
+    "total_sales": 10360.07,
+    "total_clicks": 2375,
+    "total_impressions": 408107,
     "roas": 4.07,
-    "cpc": 1.08,
-    "ctr": 0.57,
+    "cpc": 1.07,
+    "ctr": 0.58,
     "is_traffic": false
    },
    {
@@ -32975,7 +33087,7 @@ const FIN_DATA = {
      837.86,
      516.33,
      24.52,
-     0.95
+     1.96
     ],
     "sales": [
      0,
@@ -33003,7 +33115,7 @@ const FIN_DATA = {
      41659,
      26636,
      2068,
-     249
+     313
     ],
     "clicks": [
      0,
@@ -33017,15 +33129,86 @@ const FIN_DATA = {
      627,
      412,
      23,
-     1
+     2
     ],
-    "total_spend": 2318.85,
+    "total_spend": 2319.86,
     "total_sales": 4475.99,
-    "total_clicks": 1758,
-    "total_impressions": 115290,
+    "total_clicks": 1759,
+    "total_impressions": 115354,
     "roas": 1.93,
     "cpc": 1.32,
     "ctr": 1.52,
+    "is_traffic": false
+   },
+   {
+    "id": "334627488021466",
+    "campaign_id": "334627488021466",
+    "name": "SD_AudienceTargeting",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     110.05,
+     192.48,
+     466.3,
+     246.15,
+     262.92,
+     94.66,
+     151.6,
+     106.1,
+     216.83,
+     284.37,
+     141.3
+    ],
+    "sales": [
+     0,
+     148.9,
+     473.69,
+     912.08,
+     232.8,
+     132.6,
+     50.7,
+     221.0,
+     196.89,
+     552.94,
+     97.58,
+     0.0
+    ],
+    "impressions": [
+     0,
+     51145,
+     79941,
+     136499,
+     72666,
+     70346,
+     34418,
+     48216,
+     37390,
+     67747,
+     43506,
+     20894
+    ],
+    "clicks": [
+     0,
+     171,
+     302,
+     826,
+     405,
+     401,
+     152,
+     258,
+     169,
+     329,
+     450,
+     203
+    ],
+    "total_spend": 2272.76,
+    "total_sales": 3019.18,
+    "total_clicks": 3666,
+    "total_impressions": 662768,
+    "roas": 1.33,
+    "cpc": 0.62,
+    "ctr": 0.55,
     "is_traffic": false
    },
    {
@@ -33100,74 +33283,74 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "334627488021466",
-    "campaign_id": "334627488021466",
-    "name": "SD_AudienceTargeting",
+    "id": "163651293531353",
+    "campaign_id": "163651293531353",
+    "name": "SP_AL_Auto",
     "platform": "Amazon Ads",
-    "brand": "Grosmimi",
+    "brand": "Naeiae",
     "spend": [
      0,
-     110.05,
-     192.48,
-     466.3,
-     246.15,
-     262.92,
-     94.66,
-     151.6,
-     106.1,
-     216.83,
-     284.37,
-     113.18
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     135.53,
+     806.04,
+     974.58,
+     208.52
     ],
     "sales": [
      0,
-     148.9,
-     473.69,
-     912.08,
-     232.8,
-     132.6,
-     50.7,
-     221.0,
-     196.89,
-     552.94,
-     97.58,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     384.3,
+     494.1,
+     1152.9,
      0.0
     ],
     "impressions": [
      0,
-     51145,
-     79941,
-     136499,
-     72666,
-     70346,
-     34418,
-     48216,
-     37390,
-     67747,
-     43506,
-     17518
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15408,
+     67684,
+     101563,
+     21621
     ],
     "clicks": [
      0,
-     171,
-     302,
-     826,
-     405,
-     401,
-     152,
-     258,
-     169,
-     329,
-     450,
-     166
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     202,
+     942,
+     1085,
+     276
     ],
-    "total_spend": 2244.64,
-    "total_sales": 3019.18,
-    "total_clicks": 3629,
-    "total_impressions": 659392,
-    "roas": 1.35,
-    "cpc": 0.62,
-    "ctr": 0.55,
+    "total_spend": 2124.67,
+    "total_sales": 2031.3,
+    "total_clicks": 2505,
+    "total_impressions": 206276,
+    "roas": 0.96,
+    "cpc": 0.85,
+    "ctr": 1.21,
     "is_traffic": false
    },
    {
@@ -33313,77 +33496,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "163651293531353",
-    "campaign_id": "163651293531353",
-    "name": "SP_AL_Auto",
-    "platform": "Amazon Ads",
-    "brand": "Naeiae",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     135.53,
-     806.04,
-     974.58,
-     145.88
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     384.3,
-     494.1,
-     1152.9,
-     0.0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     15408,
-     67684,
-     101563,
-     14639
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     202,
-     942,
-     1085,
-     201
-    ],
-    "total_spend": 2062.03,
-    "total_sales": 2031.3,
-    "total_clicks": 2430,
-    "total_impressions": 199294,
-    "roas": 0.99,
-    "cpc": 0.85,
-    "ctr": 1.22,
-    "is_traffic": false
-   },
-   {
     "id": "23642987933",
     "campaign_id": "23642987933",
     "name": "ONZ | Search | Product | High Intent",
@@ -33472,7 +33584,7 @@ const FIN_DATA = {
      570.45,
      1028.71,
      197.99,
-     23.13
+     25.09
     ],
     "sales": [
      0,
@@ -33486,7 +33598,7 @@ const FIN_DATA = {
      943.39,
      2266.82,
      850.38,
-     98.6
+     124.5
     ],
     "impressions": [
      0,
@@ -33500,7 +33612,7 @@ const FIN_DATA = {
      28086,
      48197,
      11982,
-     1277
+     1518
     ],
     "clicks": [
      0,
@@ -33514,13 +33626,13 @@ const FIN_DATA = {
      419,
      800,
      180,
-     24
+     26
     ],
-    "total_spend": 1820.28,
-    "total_sales": 4159.19,
-    "total_clicks": 1423,
-    "total_impressions": 89542,
-    "roas": 2.28,
+    "total_spend": 1822.24,
+    "total_sales": 4185.09,
+    "total_clicks": 1425,
+    "total_impressions": 89783,
+    "roas": 2.3,
     "cpc": 1.28,
     "ctr": 1.59,
     "is_traffic": false
@@ -33543,7 +33655,7 @@ const FIN_DATA = {
      143.21,
      1465.78,
      160.41,
-     40.56
+     46.78
     ],
     "sales": [
      0,
@@ -33557,7 +33669,7 @@ const FIN_DATA = {
      202.3,
      1860.4,
      512.66,
-     124.1
+     149.9
     ],
     "impressions": [
      0,
@@ -33571,7 +33683,7 @@ const FIN_DATA = {
      82432,
      189691,
      41732,
-     7352
+     9205
     ],
     "clicks": [
      0,
@@ -33585,13 +33697,13 @@ const FIN_DATA = {
      277,
      3111,
      530,
-     91
+     106
     ],
-    "total_spend": 1809.96,
-    "total_sales": 2699.46,
-    "total_clicks": 4009,
-    "total_impressions": 321207,
-    "roas": 1.49,
+    "total_spend": 1816.18,
+    "total_sales": 2725.26,
+    "total_clicks": 4024,
+    "total_impressions": 323060,
+    "roas": 1.5,
     "cpc": 0.45,
     "ctr": 1.25,
     "is_traffic": false
@@ -33614,7 +33726,7 @@ const FIN_DATA = {
      618.02,
      359.85,
      468.48,
-     13.55
+     14.05
     ],
     "sales": [
      0,
@@ -33642,7 +33754,7 @@ const FIN_DATA = {
      31939,
      28384,
      57778,
-     1633
+     1934
     ],
     "clicks": [
      0,
@@ -33656,12 +33768,12 @@ const FIN_DATA = {
      1896,
      538,
      1086,
-     43
+     45
     ],
-    "total_spend": 1785.32,
+    "total_spend": 1785.82,
     "total_sales": 2166.0,
-    "total_clicks": 3737,
-    "total_impressions": 167503,
+    "total_clicks": 3739,
+    "total_impressions": 167804,
     "roas": 1.21,
     "cpc": 0.48,
     "ctr": 2.23,
@@ -33832,7 +33944,7 @@ const FIN_DATA = {
      508.74,
      435.59,
      652.73,
-     8.17
+     11.19
     ],
     "sales": [
      0,
@@ -33860,7 +33972,7 @@ const FIN_DATA = {
      166754,
      314557,
      309620,
-     5611
+     6531
     ],
     "clicks": [
      0,
@@ -33874,13 +33986,13 @@ const FIN_DATA = {
      458,
      472,
      675,
-     14
+     18
     ],
-    "total_spend": 1615.14,
+    "total_spend": 1618.16,
     "total_sales": 8874.23,
-    "total_clicks": 1630,
-    "total_impressions": 811060,
-    "roas": 5.49,
+    "total_clicks": 1634,
+    "total_impressions": 811980,
+    "roas": 5.48,
     "cpc": 0.99,
     "ctr": 0.2,
     "is_traffic": false
@@ -34192,7 +34304,7 @@ const FIN_DATA = {
      319.62,
      566.27,
      462.71,
-     69.77
+     84.97
     ],
     "sales": [
      0,
@@ -34220,7 +34332,7 @@ const FIN_DATA = {
      73389,
      105419,
      94851,
-     14015
+     17109
     ],
     "clicks": [
      0,
@@ -34234,13 +34346,13 @@ const FIN_DATA = {
      288,
      530,
      414,
-     62
+     75
     ],
-    "total_spend": 1418.37,
+    "total_spend": 1433.57,
     "total_sales": 2164.8,
-    "total_clicks": 1294,
-    "total_impressions": 287674,
-    "roas": 1.53,
+    "total_clicks": 1307,
+    "total_impressions": 290768,
+    "roas": 1.51,
     "cpc": 1.1,
     "ctr": 0.45,
     "is_traffic": false
@@ -34263,7 +34375,7 @@ const FIN_DATA = {
      276.34,
      390.57,
      259.28,
-     50.93
+     60.61
     ],
     "sales": [
      0,
@@ -34291,7 +34403,7 @@ const FIN_DATA = {
      40981,
      53496,
      38213,
-     5565
+     6623
     ],
     "clicks": [
      0,
@@ -34305,13 +34417,13 @@ const FIN_DATA = {
      197,
      408,
      250,
-     46
+     55
     ],
-    "total_spend": 1336.12,
+    "total_spend": 1345.8,
     "total_sales": 2578.08,
-    "total_clicks": 1208,
-    "total_impressions": 216720,
-    "roas": 1.93,
+    "total_clicks": 1217,
+    "total_impressions": 217778,
+    "roas": 1.92,
     "cpc": 1.11,
     "ctr": 0.56,
     "is_traffic": false
@@ -34907,7 +35019,7 @@ const FIN_DATA = {
      447.85,
      235.48,
      220.05,
-     20.23
+     24.08
     ],
     "sales": [
      0,
@@ -34935,7 +35047,7 @@ const FIN_DATA = {
      126801,
      82319,
      85398,
-     11842
+     14190
     ],
     "clicks": [
      0,
@@ -34949,13 +35061,13 @@ const FIN_DATA = {
      454,
      341,
      294,
-     26
+     31
     ],
-    "total_spend": 923.61,
+    "total_spend": 927.46,
     "total_sales": 1033.2,
-    "total_clicks": 1115,
-    "total_impressions": 306360,
-    "roas": 1.12,
+    "total_clicks": 1120,
+    "total_impressions": 308708,
+    "roas": 1.11,
     "cpc": 0.83,
     "ctr": 0.36,
     "is_traffic": false
@@ -35049,7 +35161,7 @@ const FIN_DATA = {
      105.25,
      89.74,
      186.6,
-     44.72
+     52.43
     ],
     "sales": [
      0,
@@ -35063,7 +35175,7 @@ const FIN_DATA = {
      51.69,
      77.5,
      99.43,
-     37.5
+     59.5
     ],
     "impressions": [
      0,
@@ -35077,7 +35189,7 @@ const FIN_DATA = {
      34043,
      23450,
      38943,
-     6988
+     8125
     ],
     "clicks": [
      0,
@@ -35091,14 +35203,14 @@ const FIN_DATA = {
      78,
      71,
      133,
-     37
+     41
     ],
-    "total_spend": 890.86,
-    "total_sales": 765.42,
-    "total_clicks": 631,
-    "total_impressions": 238929,
-    "roas": 0.86,
-    "cpc": 1.41,
+    "total_spend": 898.57,
+    "total_sales": 787.42,
+    "total_clicks": 635,
+    "total_impressions": 240066,
+    "roas": 0.88,
+    "cpc": 1.42,
     "ctr": 0.26,
     "is_traffic": false
    },
@@ -35835,7 +35947,7 @@ const FIN_DATA = {
      115.82,
      129.76,
      321.11,
-     181.95
+     187.2
     ],
     "sales": [
      0,
@@ -35863,7 +35975,7 @@ const FIN_DATA = {
      18243,
      16158,
      62358,
-     16954
+     18045
     ],
     "clicks": [
      0,
@@ -35877,15 +35989,15 @@ const FIN_DATA = {
      167,
      281,
      1260,
-     289
+     296
     ],
-    "total_spend": 748.64,
+    "total_spend": 753.89,
     "total_sales": 3107.83,
-    "total_clicks": 1997,
-    "total_impressions": 113715,
-    "roas": 4.15,
-    "cpc": 0.37,
-    "ctr": 1.76,
+    "total_clicks": 2004,
+    "total_impressions": 114806,
+    "roas": 4.12,
+    "cpc": 0.38,
+    "ctr": 1.75,
     "is_traffic": false
    },
    {
@@ -36048,7 +36160,7 @@ const FIN_DATA = {
      249.27,
      135.59,
      225.37,
-     58.56
+     63.06
     ],
     "sales": [
      0,
@@ -36076,7 +36188,7 @@ const FIN_DATA = {
      109954,
      70301,
      124330,
-     37661
+     43094
     ],
     "clicks": [
      0,
@@ -36090,13 +36202,13 @@ const FIN_DATA = {
      347,
      255,
      406,
-     188
+     201
     ],
-    "total_spend": 668.79,
+    "total_spend": 673.29,
     "total_sales": 1830.24,
-    "total_clicks": 1196,
-    "total_impressions": 342263,
-    "roas": 2.74,
+    "total_clicks": 1209,
+    "total_impressions": 347696,
+    "roas": 2.72,
     "cpc": 0.56,
     "ctr": 0.35,
     "is_traffic": false
@@ -36244,6 +36356,77 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "206705285775504",
+    "campaign_id": "206705285775504",
+    "name": "SBV_GR_WL_@thepartlysunny.ot_KW_2026-11-13",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     404.6,
+     211.05
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1251.64,
+     453.1
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     46815,
+     20502
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     493,
+     233
+    ],
+    "total_spend": 615.65,
+    "total_sales": 1704.74,
+    "total_clicks": 726,
+    "total_impressions": 67317,
+    "roas": 2.77,
+    "cpc": 0.85,
+    "ctr": 1.08,
+    "is_traffic": false
+   },
+   {
     "id": "213588649867527",
     "campaign_id": "213588649867527",
     "name": "SP_Naeiae_PT_Expansion_2026-06-22",
@@ -36289,7 +36472,7 @@ const FIN_DATA = {
      20520,
      16619,
      14427,
-     1013
+     1241
     ],
     "clicks": [
      0,
@@ -36308,10 +36491,10 @@ const FIN_DATA = {
     "total_spend": 610.52,
     "total_sales": 2801.94,
     "total_clicks": 688,
-    "total_impressions": 88752,
+    "total_impressions": 88980,
     "roas": 4.59,
     "cpc": 0.89,
-    "ctr": 0.78,
+    "ctr": 0.77,
     "is_traffic": false
    },
    {
@@ -36332,7 +36515,7 @@ const FIN_DATA = {
      162.46,
      193.57,
      190.84,
-     11.07
+     12.35
     ],
     "sales": [
      0,
@@ -36360,7 +36543,7 @@ const FIN_DATA = {
      8833,
      10159,
      15177,
-     1117
+     1220
     ],
     "clicks": [
      0,
@@ -36374,13 +36557,13 @@ const FIN_DATA = {
      199,
      181,
      221,
-     18
+     20
     ],
-    "total_spend": 608.27,
+    "total_spend": 609.55,
     "total_sales": 1506.34,
-    "total_clicks": 696,
-    "total_impressions": 39062,
-    "roas": 2.48,
+    "total_clicks": 698,
+    "total_impressions": 39165,
+    "roas": 2.47,
     "cpc": 0.87,
     "ctr": 1.78,
     "is_traffic": false
@@ -36528,77 +36711,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "206705285775504",
-    "campaign_id": "206705285775504",
-    "name": "SBV_GR_WL_@thepartlysunny.ot_KW_2026-11-13",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     404.6,
-     182.06
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1251.64,
-     453.1
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     46815,
-     17116
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     493,
-     200
-    ],
-    "total_spend": 586.66,
-    "total_sales": 1704.74,
-    "total_clicks": 693,
-    "total_impressions": 63931,
-    "roas": 2.91,
-    "cpc": 0.85,
-    "ctr": 1.08,
-    "is_traffic": false
-   },
-   {
     "id": "85561416836841",
     "campaign_id": "85561416836841",
     "name": "SBV_AL_Support Seat_2026-10-21",
@@ -36616,7 +36728,7 @@ const FIN_DATA = {
      0,
      331.23,
      149.72,
-     105.26
+     118.01
     ],
     "sales": [
      0,
@@ -36644,7 +36756,7 @@ const FIN_DATA = {
      0,
      21314,
      14861,
-     9685
+     10799
     ],
     "clicks": [
      0,
@@ -36658,15 +36770,15 @@ const FIN_DATA = {
      0,
      159,
      213,
-     153
+     173
     ],
-    "total_spend": 586.21,
+    "total_spend": 598.96,
     "total_sales": 1262.7,
-    "total_clicks": 525,
-    "total_impressions": 45860,
-    "roas": 2.15,
-    "cpc": 1.12,
-    "ctr": 1.14,
+    "total_clicks": 545,
+    "total_impressions": 46974,
+    "roas": 2.11,
+    "cpc": 1.1,
+    "ctr": 1.16,
     "is_traffic": false
    },
    {
@@ -37167,6 +37279,77 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "206936520753788",
+    "campaign_id": "206936520753788",
+    "name": "SBV_GR_WL_@chatter.with.sam_KW_2026-11-13",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     348.18,
+     95.83
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1144.62,
+     198.9
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     39111,
+     12640
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     418,
+     108
+    ],
+    "total_spend": 444.01,
+    "total_sales": 1343.52,
+    "total_clicks": 526,
+    "total_impressions": 51751,
+    "roas": 3.03,
+    "cpc": 0.84,
+    "ctr": 1.02,
+    "is_traffic": false
+   },
+   {
     "id": "184994514113808",
     "campaign_id": "184994514113808",
     "name": "SBV_Grosmimi_S03_F04_RotatingHandles_2026-07-27",
@@ -37238,9 +37421,9 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "206936520753788",
-    "campaign_id": "206936520753788",
-    "name": "SBV_GR_WL_@chatter.with.sam_KW_2026-11-13",
+    "id": "74089555620364",
+    "campaign_id": "74089555620364",
+    "name": "SBV_GR_WL_@laurasnursingcare_KW_2026-11-13",
     "platform": "Amazon Ads",
     "brand": "Grosmimi",
     "spend": [
@@ -37254,8 +37437,8 @@ const FIN_DATA = {
      0,
      0,
      0,
-     348.18,
-     86.04
+     267.42,
+     165.62
     ],
     "sales": [
      0,
@@ -37268,8 +37451,8 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1144.62,
-     198.9
+     804.22,
+     287.69
     ],
     "impressions": [
      0,
@@ -37282,8 +37465,8 @@ const FIN_DATA = {
      0,
      0,
      0,
-     39111,
-     10698
+     31156,
+     21175
     ],
     "clicks": [
      0,
@@ -37296,15 +37479,15 @@ const FIN_DATA = {
      0,
      0,
      0,
-     418,
-     96
+     338,
+     202
     ],
-    "total_spend": 434.22,
-    "total_sales": 1343.52,
-    "total_clicks": 514,
-    "total_impressions": 49809,
-    "roas": 3.09,
-    "cpc": 0.84,
+    "total_spend": 433.04,
+    "total_sales": 1091.91,
+    "total_clicks": 540,
+    "total_impressions": 52331,
+    "roas": 2.52,
+    "cpc": 0.8,
     "ctr": 1.03,
     "is_traffic": false
    },
@@ -37593,77 +37776,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "74089555620364",
-    "campaign_id": "74089555620364",
-    "name": "SBV_GR_WL_@laurasnursingcare_KW_2026-11-13",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     267.42,
-     141.48
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     804.22,
-     287.69
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     31156,
-     18013
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     338,
-     170
-    ],
-    "total_spend": 408.9,
-    "total_sales": 1091.91,
-    "total_clicks": 508,
-    "total_impressions": 49169,
-    "roas": 2.67,
-    "cpc": 0.8,
-    "ctr": 1.03,
-    "is_traffic": false
-   },
-   {
     "id": "117742958929525",
     "campaign_id": "117742958929525",
     "name": "SBV_AL_Comfort First_2026-10-21",
@@ -37681,7 +37793,7 @@ const FIN_DATA = {
      0,
      297.99,
      57.23,
-     24.01
+     26.09
     ],
     "sales": [
      0,
@@ -37709,7 +37821,7 @@ const FIN_DATA = {
      0,
      29596,
      6391,
-     2839
+     3234
     ],
     "clicks": [
      0,
@@ -37723,14 +37835,14 @@ const FIN_DATA = {
      0,
      140,
      66,
-     34
+     37
     ],
-    "total_spend": 379.23,
+    "total_spend": 381.31,
     "total_sales": 751.72,
-    "total_clicks": 240,
-    "total_impressions": 38826,
-    "roas": 1.98,
-    "cpc": 1.58,
+    "total_clicks": 243,
+    "total_impressions": 39221,
+    "roas": 1.97,
+    "cpc": 1.57,
     "ctr": 0.62,
     "is_traffic": false
    },
@@ -37752,7 +37864,7 @@ const FIN_DATA = {
      0,
      234.03,
      134.11,
-     9.84
+     11.99
     ],
     "sales": [
      0,
@@ -37780,7 +37892,7 @@ const FIN_DATA = {
      0,
      11681,
      6352,
-     433
+     475
     ],
     "clicks": [
      0,
@@ -37794,13 +37906,13 @@ const FIN_DATA = {
      0,
      179,
      114,
-     9
+     11
     ],
-    "total_spend": 377.98,
+    "total_spend": 380.13,
     "total_sales": 1207.27,
-    "total_clicks": 302,
-    "total_impressions": 18466,
-    "roas": 3.19,
+    "total_clicks": 304,
+    "total_impressions": 18508,
+    "roas": 3.18,
     "cpc": 1.25,
     "ctr": 1.64,
     "is_traffic": false
@@ -39160,6 +39272,77 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "143778161002396",
+    "campaign_id": "143778161002396",
+    "name": "SBV_GR_WL_@maylog_6to9_PT_2026-11-12",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     165.52,
+     95.68
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     982.52,
+     523.2
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4554,
+     3575
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     166,
+     111
+    ],
+    "total_spend": 261.2,
+    "total_sales": 1505.72,
+    "total_clicks": 277,
+    "total_impressions": 8129,
+    "roas": 5.76,
+    "cpc": 0.94,
+    "ctr": 3.41,
+    "is_traffic": false
+   },
+   {
     "id": "193107310929150",
     "campaign_id": "193107310929150",
     "name": "SBV_Grosmimi_V8_Stainless_Defense_2026-10-06",
@@ -39177,7 +39360,7 @@ const FIN_DATA = {
      0,
      46.32,
      169.33,
-     39.26
+     41.04
     ],
     "sales": [
      0,
@@ -39205,7 +39388,7 @@ const FIN_DATA = {
      0,
      6762,
      16940,
-     2648
+     3184
     ],
     "clicks": [
      0,
@@ -39219,86 +39402,15 @@ const FIN_DATA = {
      0,
      66,
      203,
-     54
+     57
     ],
-    "total_spend": 254.91,
+    "total_spend": 256.69,
     "total_sales": 2525.39,
-    "total_clicks": 323,
-    "total_impressions": 26350,
-    "roas": 9.91,
+    "total_clicks": 326,
+    "total_impressions": 26886,
+    "roas": 9.84,
     "cpc": 0.79,
-    "ctr": 1.23,
-    "is_traffic": false
-   },
-   {
-    "id": "143778161002396",
-    "campaign_id": "143778161002396",
-    "name": "SBV_GR_WL_@maylog_6to9_PT_2026-11-12",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     165.52,
-     84.82
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     982.52,
-     454.8
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     4554,
-     3028
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     166,
-     98
-    ],
-    "total_spend": 250.34,
-    "total_sales": 1437.32,
-    "total_clicks": 264,
-    "total_impressions": 7582,
-    "roas": 5.74,
-    "cpc": 0.95,
-    "ctr": 3.48,
+    "ctr": 1.21,
     "is_traffic": false
    },
    {
@@ -39390,7 +39502,7 @@ const FIN_DATA = {
      11.64,
      14.61,
      16.89,
-     1.96
+     2.58
     ],
     "sales": [
      1386.58,
@@ -39404,7 +39516,7 @@ const FIN_DATA = {
      563.0,
      684.29,
      575.22,
-     62.0
+     127.3
     ],
     "impressions": [
      20552,
@@ -39418,7 +39530,7 @@ const FIN_DATA = {
      22639,
      20549,
      26897,
-     4262
+     5099
     ],
     "clicks": [
      266,
@@ -39432,13 +39544,13 @@ const FIN_DATA = {
      109,
      140,
      168,
-     22
+     29
     ],
-    "total_spend": 233.5,
-    "total_sales": 9875.45,
-    "total_clicks": 2122,
-    "total_impressions": 310177,
-    "roas": 42.29,
+    "total_spend": 234.12,
+    "total_sales": 9940.75,
+    "total_clicks": 2129,
+    "total_impressions": 311014,
+    "roas": 42.46,
     "cpc": 0.11,
     "ctr": 0.68,
     "is_traffic": false
@@ -39986,7 +40098,7 @@ const FIN_DATA = {
      0,
      0,
      21027,
-     119
+     156
     ],
     "clicks": [
      0,
@@ -40005,7 +40117,7 @@ const FIN_DATA = {
     "total_spend": 174.25,
     "total_sales": 329.4,
     "total_clicks": 173,
-    "total_impressions": 21146,
+    "total_impressions": 21183,
     "roas": 1.89,
     "cpc": 1.01,
     "ctr": 0.82,
@@ -40029,7 +40141,7 @@ const FIN_DATA = {
      0.0,
      0.0,
      107.83,
-     51.3
+     55.35
     ],
     "sales": [
      0,
@@ -40057,7 +40169,7 @@ const FIN_DATA = {
      23,
      61,
      14891,
-     5576
+     6258
     ],
     "clicks": [
      0,
@@ -40071,15 +40183,15 @@ const FIN_DATA = {
      0,
      0,
      112,
-     51
+     55
     ],
-    "total_spend": 160.28,
+    "total_spend": 164.33,
     "total_sales": 123.0,
-    "total_clicks": 164,
-    "total_impressions": 20880,
-    "roas": 0.77,
+    "total_clicks": 168,
+    "total_impressions": 21562,
+    "roas": 0.75,
     "cpc": 0.98,
-    "ctr": 0.79,
+    "ctr": 0.78,
     "is_traffic": false
    },
    {
@@ -40455,7 +40567,7 @@ const FIN_DATA = {
      0,
      0,
      93.77,
-     16.64
+     21.23
     ],
     "sales": [
      0,
@@ -40483,7 +40595,7 @@ const FIN_DATA = {
      0,
      0,
      18957,
-     3692
+     4211
     ],
     "clicks": [
      0,
@@ -40497,15 +40609,15 @@ const FIN_DATA = {
      0,
      0,
      124,
-     19
+     24
     ],
-    "total_spend": 110.41,
+    "total_spend": 115.0,
     "total_sales": 162.95,
-    "total_clicks": 143,
-    "total_impressions": 22649,
-    "roas": 1.48,
-    "cpc": 0.77,
-    "ctr": 0.63,
+    "total_clicks": 148,
+    "total_impressions": 23168,
+    "roas": 1.42,
+    "cpc": 0.78,
+    "ctr": 0.64,
     "is_traffic": false
    },
    {
@@ -40952,7 +41064,7 @@ const FIN_DATA = {
      0,
      65.51,
      10.59,
-     0.99
+     1.86
     ],
     "sales": [
      0,
@@ -40980,7 +41092,7 @@ const FIN_DATA = {
      0,
      12711,
      3531,
-     650
+     746
     ],
     "clicks": [
      0,
@@ -40994,15 +41106,15 @@ const FIN_DATA = {
      0,
      54,
      17,
-     2
+     3
     ],
-    "total_spend": 77.09,
+    "total_spend": 77.96,
     "total_sales": 307.9,
-    "total_clicks": 73,
-    "total_impressions": 16892,
-    "roas": 3.99,
-    "cpc": 1.06,
-    "ctr": 0.43,
+    "total_clicks": 74,
+    "total_impressions": 16988,
+    "roas": 3.95,
+    "cpc": 1.05,
+    "ctr": 0.44,
     "is_traffic": false
    },
    {
@@ -41094,7 +41206,7 @@ const FIN_DATA = {
      21.43,
      18.13,
      11.93,
-     3.4
+     4.18
     ],
     "sales": [
      0,
@@ -41122,7 +41234,7 @@ const FIN_DATA = {
      2350,
      4746,
      4523,
-     598
+     933
     ],
     "clicks": [
      0,
@@ -41136,13 +41248,13 @@ const FIN_DATA = {
      20,
      19,
      12,
-     4
+     5
     ],
-    "total_spend": 74.23,
+    "total_spend": 75.01,
     "total_sales": 196.8,
-    "total_clicks": 77,
-    "total_impressions": 19623,
-    "roas": 2.65,
+    "total_clicks": 78,
+    "total_impressions": 19958,
+    "roas": 2.62,
     "cpc": 0.96,
     "ctr": 0.39,
     "is_traffic": false
@@ -41503,6 +41615,77 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "7358464188795",
+    "campaign_id": "7358464188795",
+    "name": "SBV_GR_KW_Stage2SS_2026-12-03",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     51.62
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24.9
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12252
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     67
+    ],
+    "total_spend": 51.62,
+    "total_sales": 24.9,
+    "total_clicks": 67,
+    "total_impressions": 12252,
+    "roas": 0.48,
+    "cpc": 0.77,
+    "ctr": 0.55,
+    "is_traffic": false
+   },
+   {
     "id": "187032932501150",
     "campaign_id": "187032932501150",
     "name": "SBV_CHA_Found it first_2026-10-16",
@@ -41548,7 +41731,7 @@ const FIN_DATA = {
      0,
      3310,
      919,
-     144
+     182
     ],
     "clicks": [
      0,
@@ -41567,7 +41750,7 @@ const FIN_DATA = {
     "total_spend": 43.27,
     "total_sales": 109.2,
     "total_clicks": 29,
-    "total_impressions": 4373,
+    "total_impressions": 4411,
     "roas": 2.52,
     "cpc": 1.49,
     "ctr": 0.66,
@@ -41716,77 +41899,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "7358464188795",
-    "campaign_id": "7358464188795",
-    "name": "SBV_GR_KW_Stage2SS_2026-12-03",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     39.25
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     9147
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     50
-    ],
-    "total_spend": 39.25,
-    "total_sales": 0.0,
-    "total_clicks": 50,
-    "total_impressions": 9147,
-    "roas": 0.0,
-    "cpc": 0.79,
-    "ctr": 0.55,
-    "is_traffic": false
-   },
-   {
     "id": "23696184605",
     "campaign_id": "23696184605",
     "name": "Mint | Search | Product | CHA&MOM Problem Keywords",
@@ -41929,6 +42041,148 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "3678538497674",
+    "campaign_id": "3678538497674",
+    "name": "SBV_GR_KW_Stage2PPSU_2026-12-02",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17.62
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     113.94
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3529
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22
+    ],
+    "total_spend": 17.62,
+    "total_sales": 113.94,
+    "total_clicks": 22,
+    "total_impressions": 3529,
+    "roas": 6.47,
+    "cpc": 0.8,
+    "ctr": 0.62,
+    "is_traffic": false
+   },
+   {
+    "id": "217119779122002",
+    "campaign_id": "217119779122002",
+    "name": "SBV_GR_BottleToStraw_PT_2026-11-12",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12.64,
+     4.29
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     41.4,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1138,
+     362
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     6
+    ],
+    "total_spend": 16.93,
+    "total_sales": 41.4,
+    "total_clicks": 23,
+    "total_impressions": 1500,
+    "roas": 2.45,
+    "cpc": 0.74,
+    "ctr": 1.53,
+    "is_traffic": false
+   },
+   {
     "id": "80766555649644",
     "campaign_id": "80766555649644",
     "name": "SP_Naeiae_TierC_HappyBaby_2026-05-06",
@@ -42000,148 +42254,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "217119779122002",
-    "campaign_id": "217119779122002",
-    "name": "SBV_GR_BottleToStraw_PT_2026-11-12",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     12.64,
-     2.88
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     41.4,
-     0.0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1138,
-     302
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     17,
-     4
-    ],
-    "total_spend": 15.52,
-    "total_sales": 41.4,
-    "total_clicks": 21,
-    "total_impressions": 1440,
-    "roas": 2.67,
-    "cpc": 0.74,
-    "ctr": 1.46,
-    "is_traffic": false
-   },
-   {
-    "id": "3678538497674",
-    "campaign_id": "3678538497674",
-    "name": "SBV_GR_KW_Stage2PPSU_2026-12-02",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     15.19
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     113.94
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2793
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     19
-    ],
-    "total_spend": 15.19,
-    "total_sales": 113.94,
-    "total_clicks": 19,
-    "total_impressions": 2793,
-    "roas": 7.5,
-    "cpc": 0.8,
-    "ctr": 0.68,
-    "is_traffic": false
-   },
-   {
     "id": "25229794560819",
     "campaign_id": "25229794560819",
     "name": "SBV_GR_WL_@chatter.with.sam_PT_2026-11-13",
@@ -42187,7 +42299,7 @@ const FIN_DATA = {
      0,
      0,
      5542,
-     654
+     755
     ],
     "clicks": [
      0,
@@ -42206,10 +42318,10 @@ const FIN_DATA = {
     "total_spend": 14.32,
     "total_sales": 38.76,
     "total_clicks": 19,
-    "total_impressions": 6196,
+    "total_impressions": 6297,
     "roas": 2.71,
     "cpc": 0.75,
-    "ctr": 0.31,
+    "ctr": 0.3,
     "is_traffic": false
    },
    {
@@ -42426,6 +42538,77 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
+    "id": "2616361478909",
+    "campaign_id": "2616361478909",
+    "name": "SBV_GR_KW_Stage1PPSU_2026-12-03",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6.89
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1745
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9
+    ],
+    "total_spend": 6.89,
+    "total_sales": 0.0,
+    "total_clicks": 9,
+    "total_impressions": 1745,
+    "roas": 0.0,
+    "cpc": 0.77,
+    "ctr": 0.52,
+    "is_traffic": false
+   },
+   {
     "id": "86634996318984",
     "campaign_id": "86634996318984",
     "name": "CHA&MOM_Branded_SP_Manual",
@@ -42497,77 +42680,6 @@ const FIN_DATA = {
     "is_traffic": false
    },
    {
-    "id": "2616361478909",
-    "campaign_id": "2616361478909",
-    "name": "SBV_GR_KW_Stage1PPSU_2026-12-03",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     5.79
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1274
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     7
-    ],
-    "total_spend": 5.79,
-    "total_sales": 0.0,
-    "total_clicks": 7,
-    "total_impressions": 1274,
-    "roas": 0.0,
-    "cpc": 0.83,
-    "ctr": 0.55,
-    "is_traffic": false
-   },
-   {
     "id": "107935014299231",
     "campaign_id": "107935014299231",
     "name": "SBV_GR_WL_@thepartlysunny.ot_PT_2026-11-13",
@@ -42613,7 +42725,7 @@ const FIN_DATA = {
      0,
      0,
      597,
-     467
+     496
     ],
     "clicks": [
      0,
@@ -42632,10 +42744,10 @@ const FIN_DATA = {
     "total_spend": 4.3,
     "total_sales": 24.4,
     "total_clicks": 6,
-    "total_impressions": 1064,
+    "total_impressions": 1093,
     "roas": 5.67,
     "cpc": 0.72,
-    "ctr": 0.56,
+    "ctr": 0.55,
     "is_traffic": false
    },
    {
@@ -42684,7 +42796,7 @@ const FIN_DATA = {
      0,
      0,
      1019,
-     139
+     155
     ],
     "clicks": [
      0,
@@ -42703,10 +42815,81 @@ const FIN_DATA = {
     "total_spend": 2.71,
     "total_sales": 0.0,
     "total_clicks": 4,
-    "total_impressions": 1158,
+    "total_impressions": 1174,
     "roas": 0.0,
     "cpc": 0.68,
-    "ctr": 0.35,
+    "ctr": 0.34,
+    "is_traffic": false
+   },
+   {
+    "id": "121155029074577",
+    "campaign_id": "121155029074577",
+    "name": "SBV_GR_WL_KW_@maylog_6to9_horizontal_2026-12-04",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.65
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     674
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ],
+    "total_spend": 2.65,
+    "total_sales": 0.0,
+    "total_clicks": 3,
+    "total_impressions": 674,
+    "roas": 0.0,
+    "cpc": 0.88,
+    "ctr": 0.45,
     "is_traffic": false
    },
    {
@@ -42755,7 +42938,7 @@ const FIN_DATA = {
      0,
      0,
      890,
-     334
+     362
     ],
     "clicks": [
      0,
@@ -42774,81 +42957,10 @@ const FIN_DATA = {
     "total_spend": 2.64,
     "total_sales": 34.88,
     "total_clicks": 4,
-    "total_impressions": 1224,
+    "total_impressions": 1252,
     "roas": 13.21,
     "cpc": 0.66,
-    "ctr": 0.33,
-    "is_traffic": false
-   },
-   {
-    "id": "121155029074577",
-    "campaign_id": "121155029074577",
-    "name": "SBV_GR_WL_KW_@maylog_6to9_horizontal_2026-12-04",
-    "platform": "Amazon Ads",
-    "brand": "Grosmimi",
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1.58
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0
-    ],
-    "impressions": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     359
-    ],
-    "clicks": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2
-    ],
-    "total_spend": 1.58,
-    "total_sales": 0.0,
-    "total_clicks": 2,
-    "total_impressions": 359,
-    "roas": 0.0,
-    "cpc": 0.79,
-    "ctr": 0.56,
+    "ctr": 0.32,
     "is_traffic": false
    },
    {
@@ -42869,7 +42981,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1.38
+     2.17
     ],
     "sales": [
      0,
@@ -42897,7 +43009,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     535
+     846
     ],
     "clicks": [
      0,
@@ -42911,15 +43023,15 @@ const FIN_DATA = {
      0,
      0,
      0,
-     2
+     3
     ],
-    "total_spend": 1.38,
+    "total_spend": 2.17,
     "total_sales": 0.0,
-    "total_clicks": 2,
-    "total_impressions": 535,
+    "total_clicks": 3,
+    "total_impressions": 846,
     "roas": 0.0,
-    "cpc": 0.69,
-    "ctr": 0.37,
+    "cpc": 0.72,
+    "ctr": 0.35,
     "is_traffic": false
    },
    {
@@ -42991,6 +43103,77 @@ const FIN_DATA = {
     "roas": 0.0,
     "cpc": 1.0,
     "ctr": 10.0,
+    "is_traffic": false
+   },
+   {
+    "id": "8123063506727",
+    "campaign_id": "8123063506727",
+    "name": "SBV_GR_PT_Stage2PPSU_2026-12-02",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.83
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0
+    ],
+    "impressions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     227
+    ],
+    "clicks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "total_spend": 0.83,
+    "total_sales": 0.0,
+    "total_clicks": 1,
+    "total_impressions": 227,
+    "roas": 0.0,
+    "cpc": 0.83,
+    "ctr": 0.44,
     "is_traffic": false
    },
    {
@@ -43084,7 +43267,7 @@ const FIN_DATA = {
      11.64,
      14.61,
      16.89,
-     1.96
+     2.58
     ],
     "sales": [
      1386.58,
@@ -43098,7 +43281,7 @@ const FIN_DATA = {
      563.0,
      684.29,
      575.22,
-     62.0
+     127.3
     ],
     "impressions": [
      20552,
@@ -43112,7 +43295,7 @@ const FIN_DATA = {
      22639,
      20549,
      26897,
-     4262
+     5099
     ],
     "clicks": [
      266,
@@ -43126,13 +43309,13 @@ const FIN_DATA = {
      109,
      140,
      168,
-     22
+     29
     ],
-    "total_spend": 233.5,
-    "total_sales": 9875.45,
-    "total_clicks": 2122,
-    "total_impressions": 310177,
-    "roas": 42.29,
+    "total_spend": 234.12,
+    "total_sales": 9940.75,
+    "total_clicks": 2129,
+    "total_impressions": 311014,
+    "roas": 42.46,
     "cpc": 0.11,
     "ctr": 0.68,
     "is_traffic": false
@@ -43155,7 +43338,7 @@ const FIN_DATA = {
      1497.24,
      1428.06,
      2014.0,
-     323.39
+     380.67
     ],
     "sales": [
      41295.7,
@@ -43169,7 +43352,7 @@ const FIN_DATA = {
      23663.27,
      22793.76,
      29166.73,
-     3740.85
+     4545.41
     ],
     "impressions": [
      166093,
@@ -43183,7 +43366,7 @@ const FIN_DATA = {
      214160,
      230758,
      322027,
-     61765
+     74744
     ],
     "clicks": [
      3486,
@@ -43197,13 +43380,13 @@ const FIN_DATA = {
      2571,
      2368,
      2882,
-     474
+     563
     ],
-    "total_spend": 15826.36,
-    "total_sales": 320964.62,
-    "total_clicks": 32683,
-    "total_impressions": 3082774,
-    "roas": 20.28,
+    "total_spend": 15883.64,
+    "total_sales": 321769.18,
+    "total_clicks": 32772,
+    "total_impressions": 3095753,
+    "roas": 20.26,
     "cpc": 0.48,
     "ctr": 1.06,
     "is_traffic": false
@@ -43226,7 +43409,7 @@ const FIN_DATA = {
      1087.16,
      497.87,
      478.18,
-     123.3
+     142.37
     ],
     "sales": [
      31055.2,
@@ -43240,7 +43423,7 @@ const FIN_DATA = {
      19614.75,
      7006.84,
      7767.72,
-     1155.1
+     1530.1
     ],
     "impressions": [
      61373,
@@ -43254,7 +43437,7 @@ const FIN_DATA = {
      55920,
      30253,
      39760,
-     9580
+     11479
     ],
     "clicks": [
      2995,
@@ -43268,15 +43451,15 @@ const FIN_DATA = {
      2552,
      1087,
      926,
-     216
+     251
     ],
-    "total_spend": 11857.72,
-    "total_sales": 228646.34,
-    "total_clicks": 26854,
-    "total_impressions": 587452,
+    "total_spend": 11876.79,
+    "total_sales": 229021.34,
+    "total_clicks": 26889,
+    "total_impressions": 589351,
     "roas": 19.28,
     "cpc": 0.44,
-    "ctr": 4.57,
+    "ctr": 4.56,
     "is_traffic": false
    },
    {
@@ -43297,7 +43480,7 @@ const FIN_DATA = {
      954.32,
      484.43,
      592.35,
-     161.74
+     190.0
     ],
     "sales": [
      22532.68,
@@ -43311,7 +43494,7 @@ const FIN_DATA = {
      15546.73,
      6032.52,
      7022.01,
-     1788.5
+     2069.1
     ],
     "impressions": [
      42726,
@@ -43325,7 +43508,7 @@ const FIN_DATA = {
      45574,
      25933,
      74656,
-     13448
+     16207
     ],
     "clicks": [
      2509,
@@ -43339,15 +43522,15 @@ const FIN_DATA = {
      2246,
      1069,
      1285,
-     316
+     378
     ],
-    "total_spend": 11536.04,
-    "total_sales": 202156.1,
-    "total_clicks": 26478,
-    "total_impressions": 561702,
-    "roas": 17.52,
+    "total_spend": 11564.3,
+    "total_sales": 202436.7,
+    "total_clicks": 26540,
+    "total_impressions": 564461,
+    "roas": 17.51,
     "cpc": 0.44,
-    "ctr": 4.71,
+    "ctr": 4.7,
     "is_traffic": false
    },
    {
@@ -43368,7 +43551,7 @@ const FIN_DATA = {
      512.19,
      551.6,
      715.73,
-     111.94
+     139.22
     ],
     "sales": [
      26535.58,
@@ -43382,7 +43565,7 @@ const FIN_DATA = {
      7750.15,
      6603.26,
      6787.51,
-     879.98
+     1130.1
     ],
     "impressions": [
      62659,
@@ -43396,7 +43579,7 @@ const FIN_DATA = {
      28167,
      36203,
      44260,
-     8028
+     10082
     ],
     "clicks": [
      3122,
@@ -43410,15 +43593,15 @@ const FIN_DATA = {
      1056,
      1087,
      1019,
-     155
+     190
     ],
-    "total_spend": 9004.01,
-    "total_sales": 132794.91,
-    "total_clicks": 17030,
-    "total_impressions": 405152,
-    "roas": 14.75,
+    "total_spend": 9031.29,
+    "total_sales": 133045.03,
+    "total_clicks": 17065,
+    "total_impressions": 407206,
+    "roas": 14.73,
     "cpc": 0.53,
-    "ctr": 4.2,
+    "ctr": 4.19,
     "is_traffic": false
    },
    {
@@ -43439,7 +43622,7 @@ const FIN_DATA = {
      0,
      46.32,
      169.33,
-     39.26
+     41.04
     ],
     "sales": [
      0,
@@ -43467,7 +43650,7 @@ const FIN_DATA = {
      0,
      6762,
      16940,
-     2648
+     3184
     ],
     "clicks": [
      0,
@@ -43481,15 +43664,15 @@ const FIN_DATA = {
      0,
      66,
      203,
-     54
+     57
     ],
-    "total_spend": 254.91,
+    "total_spend": 256.69,
     "total_sales": 2525.39,
-    "total_clicks": 323,
-    "total_impressions": 26350,
-    "roas": 9.91,
+    "total_clicks": 326,
+    "total_impressions": 26886,
+    "roas": 9.84,
     "cpc": 0.79,
-    "ctr": 1.23,
+    "ctr": 1.21,
     "is_traffic": false
    },
    {
@@ -43510,7 +43693,7 @@ const FIN_DATA = {
      727.99,
      733.87,
      624.14,
-     110.68
+     137.64
     ],
     "sales": [
      6766.17,
@@ -43524,7 +43707,7 @@ const FIN_DATA = {
      5028.46,
      5750.39,
      6138.98,
-     960.98
+     1092.58
     ],
     "impressions": [
      612270,
@@ -43538,7 +43721,7 @@ const FIN_DATA = {
      283604,
      289448,
      524440,
-     64970
+     79076
     ],
     "clicks": [
      1515,
@@ -43552,13 +43735,13 @@ const FIN_DATA = {
      1643,
      1641,
      1463,
-     238
+     297
     ],
-    "total_spend": 6927.98,
-    "total_sales": 64719.57,
-    "total_clicks": 16643,
-    "total_impressions": 8687144,
-    "roas": 9.34,
+    "total_spend": 6954.94,
+    "total_sales": 64851.17,
+    "total_clicks": 16702,
+    "total_impressions": 8701250,
+    "roas": 9.32,
     "cpc": 0.42,
     "ctr": 0.19,
     "is_traffic": false
@@ -44977,23 +45160,23 @@ const FIN_DATA = {
     "platform": "Amazon Ads",
     "brand": "Grosmimi",
     "spend": [
-     39.25
+     51.62
     ],
     "sales": [
-     0.0
+     24.9
     ],
     "impressions": [
-     9147
+     12252
     ],
     "clicks": [
-     50
+     67
     ],
-    "total_spend": 39.25,
-    "total_sales": 0.0,
-    "total_clicks": 50,
-    "total_impressions": 9147,
-    "roas": 0.0,
-    "cpc": 0.79,
+    "total_spend": 51.62,
+    "total_sales": 24.9,
+    "total_clicks": 67,
+    "total_impressions": 12252,
+    "roas": 0.48,
+    "cpc": 0.77,
     "ctr": 0.55,
     "is_traffic": false
    },
@@ -45004,24 +45187,24 @@ const FIN_DATA = {
     "platform": "Amazon Ads",
     "brand": "Grosmimi",
     "spend": [
-     15.19
+     17.62
     ],
     "sales": [
      113.94
     ],
     "impressions": [
-     2793
+     3529
     ],
     "clicks": [
-     19
+     22
     ],
-    "total_spend": 15.19,
+    "total_spend": 17.62,
     "total_sales": 113.94,
-    "total_clicks": 19,
-    "total_impressions": 2793,
-    "roas": 7.5,
+    "total_clicks": 22,
+    "total_impressions": 3529,
+    "roas": 6.47,
     "cpc": 0.8,
-    "ctr": 0.68,
+    "ctr": 0.62,
     "is_traffic": false
    },
    {
@@ -45031,24 +45214,24 @@ const FIN_DATA = {
     "platform": "Amazon Ads",
     "brand": "Grosmimi",
     "spend": [
-     5.79
+     6.89
     ],
     "sales": [
      0.0
     ],
     "impressions": [
-     1274
+     1745
     ],
     "clicks": [
-     7
+     9
     ],
-    "total_spend": 5.79,
+    "total_spend": 6.89,
     "total_sales": 0.0,
-    "total_clicks": 7,
-    "total_impressions": 1274,
+    "total_clicks": 9,
+    "total_impressions": 1745,
     "roas": 0.0,
-    "cpc": 0.83,
-    "ctr": 0.55,
+    "cpc": 0.77,
+    "ctr": 0.52,
     "is_traffic": false
    },
    {
@@ -45058,24 +45241,24 @@ const FIN_DATA = {
     "platform": "Amazon Ads",
     "brand": "Grosmimi",
     "spend": [
-     1.58
+     2.65
     ],
     "sales": [
      0.0
     ],
     "impressions": [
-     359
+     674
     ],
     "clicks": [
-     2
+     3
     ],
-    "total_spend": 1.58,
+    "total_spend": 2.65,
     "total_sales": 0.0,
-    "total_clicks": 2,
-    "total_impressions": 359,
+    "total_clicks": 3,
+    "total_impressions": 674,
     "roas": 0.0,
-    "cpc": 0.79,
-    "ctr": 0.56,
+    "cpc": 0.88,
+    "ctr": 0.45,
     "is_traffic": false
    },
    {
@@ -45085,24 +45268,51 @@ const FIN_DATA = {
     "platform": "Amazon Ads",
     "brand": "Grosmimi",
     "spend": [
-     1.38
+     2.17
     ],
     "sales": [
      0.0
     ],
     "impressions": [
-     535
+     846
     ],
     "clicks": [
-     2
+     3
     ],
-    "total_spend": 1.38,
+    "total_spend": 2.17,
     "total_sales": 0.0,
-    "total_clicks": 2,
-    "total_impressions": 535,
+    "total_clicks": 3,
+    "total_impressions": 846,
     "roas": 0.0,
-    "cpc": 0.69,
-    "ctr": 0.37,
+    "cpc": 0.72,
+    "ctr": 0.35,
+    "is_traffic": false
+   },
+   {
+    "id": "8123063506727",
+    "campaign_id": "8123063506727",
+    "name": "SBV_GR_PT_Stage2PPSU_2026-12-02",
+    "platform": "Amazon Ads",
+    "brand": "Grosmimi",
+    "spend": [
+     0.83
+    ],
+    "sales": [
+     0.0
+    ],
+    "impressions": [
+     227
+    ],
+    "clicks": [
+     1
+    ],
+    "total_spend": 0.83,
+    "total_sales": 0.0,
+    "total_clicks": 1,
+    "total_impressions": 227,
+    "roas": 0.0,
+    "cpc": 0.83,
+    "ctr": 0.44,
     "is_traffic": false
    }
   ],
@@ -45182,7 +45392,7 @@ const FIN_DATA = {
      84065.65,
      103016.46,
      106969.3,
-     15216.12
+     18153.05
     ],
     "sales": [
      376892.95,
@@ -45196,7 +45406,7 @@ const FIN_DATA = {
      346129.4,
      399553.28,
      463597.91,
-     55604.92
+     66935.8
     ],
     "impressions": [
      15047131,
@@ -45210,7 +45420,7 @@ const FIN_DATA = {
      16160042,
      19251313,
      23706360,
-     3589555
+     4332241
     ],
     "clicks": [
      85254,
@@ -45224,7 +45434,7 @@ const FIN_DATA = {
      100647,
      120036,
      120983,
-     18088
+     21518
     ],
     "color": "#8b5cf6"
    },
@@ -45241,7 +45451,7 @@ const FIN_DATA = {
      3850.96,
      5485.58,
      4452.18,
-     772.11
+     943.24
     ],
     "sales": [
      5928.6,
@@ -45255,7 +45465,7 @@ const FIN_DATA = {
      5309.4,
      9489.04,
      6389.34,
-     858.04
+     956.44
     ],
     "impressions": [
      302995,
@@ -45269,7 +45479,7 @@ const FIN_DATA = {
      707741,
      909139,
      935881,
-     152172
+     183935
     ],
     "clicks": [
      2078,
@@ -45283,7 +45493,7 @@ const FIN_DATA = {
      3528,
      5626,
      4825,
-     893
+     1088
     ],
     "color": "#eab308"
    },
@@ -45479,7 +45689,7 @@ const FIN_DATA = {
      5636.65,
      4691.15,
      3563.53,
-     725.39
+     825.56
     ],
     "sales": [
      33809.13,
@@ -45493,7 +45703,7 @@ const FIN_DATA = {
      17273.48,
      9807.62,
      6914.81,
-     913.6
+     1449.36
     ],
     "impressions": [
      577976,
@@ -45507,7 +45717,7 @@ const FIN_DATA = {
      160951,
      154034,
      109544,
-     18936
+     21674
     ],
     "clicks": [
      17068,
@@ -45521,7 +45731,7 @@ const FIN_DATA = {
      3825,
      3209,
      2354,
-     412
+     473
     ],
     "color": "#8b5cf6"
    },
@@ -46005,7 +46215,6 @@ const FIN_DATA = {
  },
  "brand_ad_daily": {
   "dates": [
-   "2025-07-30",
    "2025-07-31",
    "2025-08-01",
    "2025-08-02",
@@ -46499,11 +46708,11 @@ const FIN_DATA = {
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "Grosmimi": {
    "amz_spend": [
-    0,
     0,
     0,
     0,
@@ -46996,11 +47205,11 @@ const FIN_DATA = {
     2914.46,
     2563.7,
     2248.44,
-    2505.37,
-    2094.86
+    2506.69,
+    3002.82,
+    2027.65
    ],
    "amz_clicks": [
-    0,
     0,
     0,
     0,
@@ -47493,11 +47702,11 @@ const FIN_DATA = {
     3496.0,
     3095.0,
     2664.0,
-    2900.0,
-    2454.0
+    2901.0,
+    3533.0,
+    2350.0
    ],
    "amz_sales": [
-    0,
     0,
     0,
     0,
@@ -47990,11 +48199,11 @@ const FIN_DATA = {
     10608.38,
     8658.48,
     8461.16,
-    9322.39,
-    8088.59
+    9677.48,
+    11790.3,
+    7274.08
    ],
    "mt_spend": [
-    0,
     0,
     0,
     0,
@@ -48488,10 +48697,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_clicks": [
-    0,
     0,
     0,
     0,
@@ -48985,10 +49194,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_sales": [
-    0,
     0,
     0,
     0,
@@ -49482,10 +49691,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_spend": [
-    182.99,
     191.51,
     194.78,
     192.05,
@@ -49979,10 +50188,10 @@ const FIN_DATA = {
     118.37,
     114.83,
     101.41,
-    137.69
+    145.62,
+    92.24
    ],
    "mc_clicks": [
-    307.0,
     287.0,
     302.0,
     308.0,
@@ -50476,10 +50685,10 @@ const FIN_DATA = {
     79.0,
     88.0,
     53.0,
-    80.0
+    85.0,
+    56.0
    ],
    "mc_sales": [
-    1269.3,
     1284.82,
     740.11,
     735.4,
@@ -50973,10 +51182,10 @@ const FIN_DATA = {
     118.41,
     337.35,
     43.0,
-    330.15
+    520.34,
+    345.57
    ],
    "gads_spend": [
-    468.16,
     483.11,
     423.69,
     401.96,
@@ -51470,10 +51679,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "gads_clicks": [
-    384.0,
     352.0,
     344.0,
     525.0,
@@ -51967,10 +52176,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "gads_sales": [
-    1942.24,
     1689.65,
     1126.2,
     560.8,
@@ -52464,12 +52673,12 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ]
   },
   "Naeiae": {
    "amz_spend": [
-    0,
     0,
     0,
     0,
@@ -52962,11 +53171,11 @@ const FIN_DATA = {
     135.04,
     119.87,
     120.22,
-    153.17,
-    107.98
+    154.24,
+    170.43,
+    107.61
    ],
    "amz_clicks": [
-    0,
     0,
     0,
     0,
@@ -53459,11 +53668,11 @@ const FIN_DATA = {
     156.0,
     139.0,
     140.0,
-    179.0,
+    180.0,
+    194.0,
     125.0
    ],
    "amz_sales": [
-    0,
     0,
     0,
     0,
@@ -53956,11 +54165,11 @@ const FIN_DATA = {
     153.3,
     200.04,
     253.0,
-    128.7,
-    49.2
+    177.9,
+    98.4,
+    0.0
    ],
    "mt_spend": [
-    0,
     0,
     0,
     0,
@@ -54454,10 +54663,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_clicks": [
-    0,
     0,
     0,
     0,
@@ -54951,10 +55160,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_spend": [
-    0,
     0,
     0,
     0,
@@ -55448,10 +55657,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_clicks": [
-    0,
     0,
     0,
     0,
@@ -55945,10 +56154,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_sales": [
-    0,
     0,
     0,
     0,
@@ -56442,12 +56651,12 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ]
   },
   "CHA&MOM": {
    "amz_spend": [
-    0,
     0,
     0,
     0,
@@ -56941,10 +57150,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "amz_clicks": [
-    0,
     0,
     0,
     0,
@@ -57438,10 +57647,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "amz_sales": [
-    0,
     0,
     0,
     0,
@@ -57935,10 +58144,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_spend": [
-    0,
     0,
     0,
     0,
@@ -58432,10 +58641,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_clicks": [
-    0,
     0,
     0,
     0,
@@ -58929,10 +59138,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_spend": [
-    0.0,
     0,
     7.44,
     24.31,
@@ -59426,10 +59635,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_clicks": [
-    0.0,
     0,
     4.0,
     14.0,
@@ -59923,10 +60132,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_sales": [
-    0.0,
     0,
     0.0,
     84.86,
@@ -60420,6 +60629,7 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "gads_spend": [
@@ -60664,9 +60874,9 @@ const FIN_DATA = {
     0,
     0,
     0,
-    0,
     16.57,
     15.09,
+    0,
     0,
     0,
     0,
@@ -61161,9 +61371,9 @@ const FIN_DATA = {
     0,
     0,
     0,
-    0,
     17.0,
     14.0,
+    0,
     0,
     0,
     0,
@@ -61419,7 +61629,6 @@ const FIN_DATA = {
   },
   "Alpremio": {
    "mc_spend": [
-    0,
     0,
     0,
     0,
@@ -61913,10 +62122,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_clicks": [
-    0,
     0,
     0,
     0,
@@ -62410,10 +62619,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_sales": [
-    0,
     0,
     0,
     0,
@@ -62907,12 +63116,12 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ]
   },
   "Other": {
    "amz_spend": [
-    0,
     0,
     0,
     0,
@@ -63406,10 +63615,10 @@ const FIN_DATA = {
     0.0,
     0.0,
     0.0,
-    0
+    0.0,
+    0.0
    ],
    "amz_clicks": [
-    0,
     0,
     0,
     0,
@@ -63903,10 +64112,10 @@ const FIN_DATA = {
     0.0,
     0.0,
     0.0,
-    0
+    0.0,
+    0.0
    ],
    "amz_sales": [
-    0,
     0,
     0,
     0,
@@ -64400,10 +64609,10 @@ const FIN_DATA = {
     0.0,
     0.0,
     0.0,
-    0
+    0.0,
+    0.0
    ],
    "mt_spend": [
-    70.16,
     68.24,
     67.83,
     68.07,
@@ -64897,10 +65106,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_clicks": [
-    935.0,
     815.0,
     798.0,
     745.0,
@@ -65394,10 +65603,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mt_sales": [
-    0.0,
     0.0,
     0.0,
     0.0,
@@ -65891,10 +66100,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_spend": [
-    0,
     0,
     48.12,
     51.29,
@@ -66388,10 +66597,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_clicks": [
-    0,
     0,
     131.0,
     134.0,
@@ -66885,10 +67094,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "mc_sales": [
-    0,
     0,
     0.0,
     322.04,
@@ -67382,6 +67591,7 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ]
   }
@@ -67428,8 +67638,8 @@ const FIN_DATA = {
      12423,
      14438,
      19853,
-     14476,
-     0
+     14615,
+     2356
     ],
     "color": "#8b5cf6"
    },
@@ -67497,7 +67707,7 @@ const FIN_DATA = {
      1487,
      2513,
      1552,
-     0
+     33
     ],
     "color": "#94a3b8"
    }
@@ -67533,7 +67743,7 @@ const FIN_DATA = {
      1366,
      5283,
      1956,
-     0
+     191
     ],
     "color": "#ec4899"
    },
@@ -67549,8 +67759,8 @@ const FIN_DATA = {
      2971,
      2849,
      3761,
-     3989,
-     0
+     4018,
+     497
     ],
     "color": "#ef4444"
    }
@@ -67568,8 +67778,8 @@ const FIN_DATA = {
      108414,
      116385,
      87700,
-     20992,
-     0
+     21965,
+     2135
     ],
     "sales": [
      88530,
@@ -67582,8 +67792,8 @@ const FIN_DATA = {
      133389,
      154414,
      166151,
-     79789,
-     0
+     83944,
+     7274
     ],
     "impressions": [
      4052228,
@@ -67596,8 +67806,8 @@ const FIN_DATA = {
      5026688,
      6718639,
      7006936,
-     4812519,
-     0
+     5043299,
+     543669
     ],
     "clicks": [
      26906,
@@ -67610,8 +67820,8 @@ const FIN_DATA = {
      23607,
      34002,
      35671,
-     24636,
-     0
+     25786,
+     2475
     ],
     "color": "#f59e0b"
    },
@@ -67627,8 +67837,8 @@ const FIN_DATA = {
      1495,
      1449,
      1522,
-     920,
-     0
+     928,
+     92
     ],
     "sales": [
      8115,
@@ -67641,8 +67851,8 @@ const FIN_DATA = {
      2311,
      1953,
      1257,
-     1062,
-     0
+     1252,
+     346
     ],
     "impressions": [
      65639,
@@ -67655,8 +67865,8 @@ const FIN_DATA = {
      34906,
      35524,
      26323,
-     21604,
-     0
+     21851,
+     2491
     ],
     "clicks": [
      1429,
@@ -67669,8 +67879,8 @@ const FIN_DATA = {
      757,
      701,
      712,
-     489,
-     0
+     494,
+     56
     ],
     "color": "#3b82f6"
    },
@@ -67806,8 +68016,8 @@ const FIN_DATA = {
      2658,
      2714,
      2097,
-     920,
-     0
+     928,
+     92
     ],
     "revenue": [
      25,
@@ -67838,8 +68048,8 @@ const FIN_DATA = {
      108414,
      119412,
      91913,
-     21560,
-     0
+     22533,
+     2135
     ],
     "revenue": [
      0,
@@ -67872,8 +68082,8 @@ const FIN_DATA = {
      12423,
      14438,
      19853,
-     14476,
-     0
+     14615,
+     2356
     ],
     "ad_spend": [
      22141,
@@ -67886,8 +68096,8 @@ const FIN_DATA = {
      20773,
      32976,
      37259,
-     21525,
-     0
+     22442,
+     2120
     ],
     "ad_sales": [
      86269,
@@ -67900,8 +68110,8 @@ const FIN_DATA = {
      97360,
      125008,
      131874,
-     79634,
-     0
+     83881,
+     7620
     ],
     "organic": [
      0,
@@ -67945,8 +68155,8 @@ const FIN_DATA = {
      1052,
      1331,
      949,
-     906,
-     0
+     969,
+     108
     ],
     "ad_sales": [
      1504,
@@ -67959,7 +68169,7 @@ const FIN_DATA = {
      1407,
      2107,
      778,
-     1217,
+     1315,
      0
     ],
     "organic": [
@@ -68109,7 +68319,7 @@ const FIN_DATA = {
      1487,
      2513,
      1552,
-     0
+     33
     ],
     "ad_spend": [
      120335,
@@ -68151,7 +68361,7 @@ const FIN_DATA = {
      0,
      0,
      1552,
-     0
+     33
     ],
     "color": "#94a3b8"
    }
@@ -68168,8 +68378,8 @@ const FIN_DATA = {
     17809,
     18485,
     26490,
-    18724,
-    0
+    18862,
+    2422
    ],
    "cogs": [
     0,
@@ -68196,8 +68406,8 @@ const FIN_DATA = {
     17809,
     18485,
     26490,
-    18724,
-    0
+    18862,
+    2422
    ],
    "shipping_cost": [
     6236,
@@ -68210,8 +68420,8 @@ const FIN_DATA = {
     4452,
     4621,
     6622,
-    4681,
-    0
+    4716,
+    605
    ],
    "ad_spend": [
     143489,
@@ -68224,8 +68434,8 @@ const FIN_DATA = {
     111072,
     122126,
     94010,
-    22480,
-    0
+    23460,
+    2227
    ],
    "discounts": [
     1210,
@@ -68238,8 +68448,8 @@ const FIN_DATA = {
     2284,
     1951,
     4586,
-    2873,
-    0
+    2877,
+    123
    ],
    "mkt_total": [
     144699,
@@ -68252,8 +68462,8 @@ const FIN_DATA = {
     113355,
     124077,
     98596,
-    25353,
-    0
+    26337,
+    2350
    ],
    "contribution_margin": [
     -125990,
@@ -68266,8 +68476,8 @@ const FIN_DATA = {
     -99998,
     -110213,
     -78728,
-    -11310,
-    0
+    -12191,
+    -534
    ]
   },
   "channel_pnl": {
@@ -68325,8 +68535,8 @@ const FIN_DATA = {
      2658,
      2714,
      2097,
-     920,
-     0
+     928,
+     92
     ],
     "gross_margin": [
      25,
@@ -68353,8 +68563,8 @@ const FIN_DATA = {
      -2658,
      -2714,
      -2097,
-     -920,
-     0
+     -928,
+     -92
     ],
     "color": "#6366f1"
    },
@@ -68370,8 +68580,8 @@ const FIN_DATA = {
      2971,
      2849,
      3761,
-     3989,
-     0
+     4018,
+     497
     ],
     "cogs": [
      1280,
@@ -68384,8 +68594,8 @@ const FIN_DATA = {
      800,
      740,
      870,
-     1040,
-     0
+     1050,
+     130
     ],
     "fees": [
      0,
@@ -68426,8 +68636,8 @@ const FIN_DATA = {
      2171,
      2109,
      2891,
-     2949,
-     0
+     2968,
+     367
     ],
     "contribution_margin": [
      4350,
@@ -68440,8 +68650,8 @@ const FIN_DATA = {
      2171,
      2109,
      2891,
-     2949,
-     0
+     2968,
+     367
     ],
     "color": "#ef4444"
    }
@@ -68460,8 +68670,8 @@ const FIN_DATA = {
       18835.15,
       27923.67,
       31484.19,
-      20087.06,
-      0
+      20996.34,
+      2027.65
      ],
      "sales": [
       78489.69,
@@ -68474,8 +68684,8 @@ const FIN_DATA = {
       92173.99,
       120318.07,
       129920.39,
-      78572.19,
-      0
+      82628.99,
+      7274.08
      ],
      "impressions": [
       3407365,
@@ -68488,8 +68698,8 @@ const FIN_DATA = {
       4578172,
       6214180,
       6649165,
-      4628032,
-      0
+      4848967,
+      521751
      ],
      "clicks": [
       25085,
@@ -68502,8 +68712,8 @@ const FIN_DATA = {
       21995,
       32090,
       34440,
-      23594,
-      0
+      24674,
+      2350
      ],
      "color": "#8b5cf6"
     },
@@ -68519,8 +68729,8 @@ const FIN_DATA = {
       1052.23,
       1331.23,
       856.81,
-      905.41,
-      0
+      968.93,
+      107.61
      ],
      "sales": [
       1503.9,
@@ -68533,8 +68743,8 @@ const FIN_DATA = {
       1406.94,
       2106.6,
       777.9,
-      1217.08,
-      0
+      1315.48,
+      0.0
      ],
      "impressions": [
       220187,
@@ -68547,8 +68757,8 @@ const FIN_DATA = {
       213741,
       268974,
       202497,
-      184487,
-      0
+      194332,
+      21918
      ],
      "clicks": [
       1100,
@@ -68561,8 +68771,8 @@ const FIN_DATA = {
       1160,
       1451,
       935,
-      1042,
-      0
+      1112,
+      125
      ],
      "color": "#eab308"
     },
@@ -68579,7 +68789,7 @@ const FIN_DATA = {
       87129.78,
       55358.86,
       0.0,
-      0
+      0.0
      ],
      "sales": [
       8536.0,
@@ -68593,7 +68803,7 @@ const FIN_DATA = {
       31989.0,
       35453.0,
       0.0,
-      0
+      0.0
      ],
      "impressions": [
       424676,
@@ -68639,8 +68849,8 @@ const FIN_DATA = {
       774.29,
       759.97,
       987.31,
-      870.27,
-      0
+      878.2,
+      92.24
      ],
      "sales": [
       5235.16,
@@ -68653,8 +68863,8 @@ const FIN_DATA = {
       1937.73,
       1543.35,
       1097.36,
-      1062.15,
-      0
+      1252.34,
+      345.57
      ],
      "impressions": [
       34702,
@@ -68667,8 +68877,8 @@ const FIN_DATA = {
       25123,
       25106,
       20714,
-      21225,
-      0
+      21472,
+      2491
      ],
      "clicks": [
       761,
@@ -68681,8 +68891,8 @@ const FIN_DATA = {
       564,
       485,
       512,
-      479,
-      0
+      484,
+      56
      ],
      "color": "#8b5cf6"
     },
@@ -69041,10 +69251,10 @@ const FIN_DATA = {
     "category": "PPSU Straw Cup",
     "brand": "Grosmimi",
     "asin_count": 43,
-    "sales_7d": 131981,
-    "units_7d": 5424,
-    "sales_30d": 606382,
-    "units_30d": 25352,
+    "sales_7d": 113527,
+    "units_7d": 4503,
+    "sales_30d": 606455,
+    "units_30d": 25357,
     "sales_weekly": [
      102930,
      113491,
@@ -69056,8 +69266,8 @@ const FIN_DATA = {
      107195,
      148592,
      184311,
-     131422,
-     559
+     131344,
+     15123
     ],
     "units_weekly": [
      4028,
@@ -69070,8 +69280,8 @@ const FIN_DATA = {
      4059,
      6377,
      8277,
-     5402,
-     22
+     5399,
+     595
     ],
     "daily_sales": [
      18963,
@@ -69162,8 +69372,8 @@ const FIN_DATA = {
      13586,
      12306,
      12548,
-     15966,
-     559
+     15889,
+     15123
     ],
     "daily_units": [
      706,
@@ -69254,8 +69464,8 @@ const FIN_DATA = {
      529,
      491,
      491,
-     627,
-     22
+     624,
+     595
     ],
     "top_keywords": [
      {
@@ -69275,13 +69485,54 @@ const FIN_DATA = {
       ],
       "click_share": 18.52,
       "conv_share": 25.0,
-      "ads_spend_30d": 75,
-      "ads_clicks_30d": 122,
-      "ads_sales_30d": 761,
+      "ads_spend_30d": 80,
+      "ads_clicks_30d": 129,
+      "ads_sales_30d": 790,
       "ads_acos": 0.1,
-      "google_volume": 328,
-      "google_ads_impressions": 106,
+      "google_volume": 329,
+      "google_ads_impressions": 105,
       "google_ads_clicks": 13
+     },
+     {
+      "keyword": "grosmimi stage 2 straw cup",
+      "search_freq_rank": 2778269,
+      "rank_weekly": [
+       1999034,
+       1999034,
+       1999034,
+       2845468,
+       2845468,
+       2845468,
+       2574816,
+       2574816,
+       2574816,
+       2778269,
+       2778269,
+       2778269
+      ],
+      "rank_week_labels": [
+       "2026-10-04",
+       "2026-10-04",
+       "2026-10-04",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-29",
+       "2026-11-29",
+       "2026-11-29"
+      ],
+      "click_share": 15.15,
+      "conv_share": 0.0,
+      "ads_spend_30d": 114,
+      "ads_clicks_30d": 139,
+      "ads_sales_30d": 1078,
+      "ads_acos": 0.11,
+      "google_volume": 0,
+      "google_ads_impressions": 0,
+      "google_ads_clicks": 0
      },
      {
       "keyword": "teteros para niño de 2 año",
@@ -69353,6 +69604,47 @@ const FIN_DATA = {
       "google_ads_clicks": 0
      },
      {
+      "keyword": "grosmimi stage 2",
+      "search_freq_rank": 2260743,
+      "rank_weekly": [
+       2761543,
+       2761543,
+       2246565,
+       2246565,
+       2755064,
+       2755064,
+       2755064,
+       1712821,
+       1712821,
+       2260743,
+       2260743,
+       2260743
+      ],
+      "rank_week_labels": [
+       "2026-11-01",
+       "2026-11-01",
+       "2026-11-08",
+       "2026-11-08",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-29",
+       "2026-11-29",
+       "2026-11-29"
+      ],
+      "click_share": 14.63,
+      "conv_share": 0.0,
+      "ads_spend_30d": 123,
+      "ads_clicks_30d": 182,
+      "ads_sales_30d": 1603,
+      "ads_acos": 0.08,
+      "google_volume": 62,
+      "google_ads_impressions": 24,
+      "google_ads_clicks": 4
+     },
+     {
       "keyword": "stainless steel baby sippy cup",
       "search_freq_rank": 2555792,
       "rank_weekly": [
@@ -69363,8 +69655,8 @@ const FIN_DATA = {
       ],
       "click_share": 14.29,
       "conv_share": 0.0,
-      "ads_spend_30d": 24,
-      "ads_clicks_30d": 23,
+      "ads_spend_30d": 21,
+      "ads_clicks_30d": 20,
       "ads_sales_30d": 0,
       "ads_acos": 0,
       "google_volume": 2,
@@ -69372,72 +69664,42 @@ const FIN_DATA = {
       "google_ads_clicks": 0
      },
      {
-      "keyword": "vaso entrenador para bebe de 2 años",
-      "search_freq_rank": 1544634,
+      "keyword": "grosmimi straw cup stage 1",
+      "search_freq_rank": 2159138,
       "rank_weekly": [
-       1127008,
-       1532394,
-       1753870,
-       1062339,
-       1544634
+       2013281,
+       2013281,
+       2013281,
+       1603726,
+       1603726,
+       1603726,
+       1682653,
+       1682653,
+       1682653,
+       2159138,
+       2159138,
+       2159138
       ],
       "rank_week_labels": [
-       "2026-10-04",
-       "2026-10-11",
-       "2026-10-18",
-       "2026-11-01",
-       "2026-11-15"
+       "2026-11-08",
+       "2026-11-08",
+       "2026-11-08",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-29",
+       "2026-11-29",
+       "2026-11-29"
       ],
-      "click_share": 13.21,
+      "click_share": 13.95,
       "conv_share": 0.0,
-      "ads_spend_30d": 5,
-      "ads_clicks_30d": 5,
-      "ads_sales_30d": 0,
-      "ads_acos": 0,
-      "google_volume": 0,
-      "google_ads_impressions": 0,
-      "google_ads_clicks": 0
-     },
-     {
-      "keyword": "vaso para leche de niño 2 años",
-      "search_freq_rank": 2151256,
-      "rank_weekly": [
-       2620992,
-       2101174,
-       2151256
-      ],
-      "rank_week_labels": [
-       "2026-08-23",
-       "2026-08-30",
-       "2026-09-06"
-      ],
-      "click_share": 12.9,
-      "conv_share": 0.0,
-      "ads_spend_30d": 5,
-      "ads_clicks_30d": 5,
-      "ads_sales_30d": 0,
-      "ads_acos": 0,
-      "google_volume": 0,
-      "google_ads_impressions": 0,
-      "google_ads_clicks": 0
-     },
-     {
-      "keyword": "1 year old milk cup",
-      "search_freq_rank": 2082522,
-      "rank_weekly": [
-       2129468,
-       2082522
-      ],
-      "rank_week_labels": [
-       "2026-08-16",
-       "2026-11-15"
-      ],
-      "click_share": 12.82,
-      "conv_share": 20.0,
-      "ads_spend_30d": 15,
-      "ads_clicks_30d": 16,
-      "ads_sales_30d": 83,
-      "ads_acos": 0.18,
+      "ads_spend_30d": 240,
+      "ads_clicks_30d": 500,
+      "ads_sales_30d": 1948,
+      "ads_acos": 0.12,
       "google_volume": 0,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
@@ -69445,10 +69707,6 @@ const FIN_DATA = {
     ],
     "sfr_branded": [],
     "asins": [
-     {
-      "asin": "B0842DMZ3H",
-      "name": "GROSMIMI Baby Straw Cup, Spill-Proof PPSU Sippy Cup with Rotating Handles for Ba"
-     },
      {
       "asin": "B0F9Q2F89Y",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
@@ -69474,11 +69732,15 @@ const FIN_DATA = {
       "name": "GROSMIMI PPSU Straw Cup Stage 2, 12M+ Bite-Ready, 6oz (Unicorn) | Babies & Toddl"
      },
      {
+      "asin": "B0F9PVZMR1",
+      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
+     },
+     {
       "asin": "B0F9PY2LBV",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PVZMR1",
+      "asin": "B0F9PX51FX",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69487,10 +69749,6 @@ const FIN_DATA = {
      },
      {
       "asin": "B0F9PZPMH8",
-      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
-     },
-     {
-      "asin": "B0F9PX51FX",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69510,20 +69768,8 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 10oz (Peach) | Babies"
      },
      {
-      "asin": "B0842D5Z17",
-      "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 10oz (Pink) | Babies "
-     },
-     {
-      "asin": "B083986L91",
-      "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 10oz (White) | Babies"
-     },
-     {
       "asin": "B07YKH98WT",
       "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Aqua Green) | Ba"
-     },
-     {
-      "asin": "B08398KZ2B",
-      "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Beige) | Babies "
      },
      {
       "asin": "B0BZYSL3BH",
@@ -69540,14 +69786,6 @@ const FIN_DATA = {
      {
       "asin": "B07YKKWFTN",
       "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Pink) | Babies &"
-     },
-     {
-      "asin": "B07YKJ18D5",
-      "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Sky Blue) | Babi"
-     },
-     {
-      "asin": "B082SSPN4X",
-      "name": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (White) | Babies "
      },
      {
       "asin": "B0DCV7MTLS",
@@ -69614,6 +69852,30 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup Stage 2, 12M+, Bite-Ready, 10oz (Unicorn) | Babies & Tod"
      },
      {
+      "asin": "B08398KZ2B",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
+     },
+     {
+      "asin": "B082SSPN4X",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
+     },
+     {
+      "asin": "B07YKJ18D5",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
+     },
+     {
+      "asin": "B0842DMZ3H",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
+     },
+     {
+      "asin": "B0842D5Z17",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
+     },
+     {
+      "asin": "B083986L91",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
+     },
+     {
       "asin": "B083XT642K",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      }
@@ -69622,222 +69884,222 @@ const FIN_DATA = {
    {
     "category": "Stainless Straw Cup",
     "brand": "Grosmimi",
-    "asin_count": 14,
-    "sales_7d": 22411,
-    "units_7d": 546,
-    "sales_30d": 121818,
-    "units_30d": 2971,
+    "asin_count": 13,
+    "sales_7d": 17437,
+    "units_7d": 413,
+    "sales_30d": 110816,
+    "units_30d": 2724,
     "sales_weekly": [
-     19621,
-     22188,
-     49178,
-     20995,
-     19690,
-     20186,
-     20109,
-     18774,
-     32345,
-     42252,
-     22364,
-     47
+     16414,
+     18819,
+     37695,
+     18234,
+     17490,
+     17986,
+     17931,
+     15765,
+     28086,
+     40261,
+     21759,
+     2146
     ],
     "units_weekly": [
-     445,
-     500,
-     1272,
-     479,
-     442,
-     458,
-     453,
-     420,
-     801,
-     1067,
-     545,
-     1
+     376,
+     428,
+     973,
+     419,
+     395,
+     406,
+     407,
+     357,
+     700,
+     1019,
+     535,
+     48
     ],
     "daily_sales": [
-     4473,
-     3765,
-     3793,
-     2966,
-     3874,
-     3041,
-     3934,
-     2789,
-     3140,
-     2456,
-     2945,
-     3212,
-     3125,
-     3243,
-     3018,
-     2447,
-     1925,
-     2941,
-     2923,
-     3843,
-     3245,
-     3399,
-     3048,
-     2801,
-     3040,
+     3584,
+     3203,
+     3372,
+     2732,
+     3312,
+     2713,
+     3654,
+     2462,
+     2532,
+     2129,
+     2477,
+     2532,
+     2470,
+     2821,
+     2431,
+     2166,
+     1550,
+     2473,
+     2502,
+     3000,
+     2777,
+     2790,
      2814,
-     4232,
-     15460,
-     13773,
-     6824,
-     3611,
-     2333,
-     2945,
-     3614,
-     2931,
-     3717,
-     2993,
-     2634,
-     2229,
-     2877,
-     3744,
-     2768,
-     3001,
-     2483,
-     2604,
-     2526,
-     2564,
-     2923,
-     3087,
-     2916,
-     2701,
-     2440,
-     2603,
-     3516,
-     3415,
-     2760,
-     2760,
-     2517,
-     2621,
-     3051,
-     2986,
-     2728,
-     2768,
-     3022,
-     2807,
-     2939,
-     2095,
-     2414,
+     2286,
+     2759,
+     2393,
+     3905,
+     12418,
+     9084,
+     4268,
+     3210,
+     2146,
+     2665,
+     3099,
+     2510,
+     3390,
+     2525,
+     2400,
+     1855,
+     2456,
+     3183,
+     2487,
+     2813,
+     2296,
+     2276,
+     2105,
+     2330,
+     2642,
+     2759,
+     2448,
+     2467,
      2206,
-     2768,
-     3002,
-     5398,
-     6759,
-     5476,
-     6736,
-     6225,
-     6000,
-     4462,
+     2416,
+     3048,
+     2854,
+     2479,
+     2386,
+     2470,
+     2200,
+     2744,
+     2798,
+     2260,
+     2300,
+     2533,
+     2386,
+     2331,
+     1933,
+     2022,
+     1832,
+     2487,
+     2581,
+     4626,
+     5899,
+     4521,
+     6139,
+     5469,
+     5379,
+     4104,
      3301,
-     6400,
-     8936,
-     6926,
-     6595,
+     6336,
+     8808,
+     6862,
+     6467,
      5761,
-     1653,
-     1806,
-     2057,
-     1795,
-     2696,
-     47
+     1589,
+     1614,
+     2011,
+     1667,
+     2649,
+     2146
     ],
     "daily_units": [
-     86,
-     85,
-     86,
-     68,
-     89,
-     69,
-     74,
      66,
      73,
-     55,
-     68,
-     74,
-     71,
-     74,
-     68,
-     56,
-     44,
-     65,
-     67,
-     87,
-     72,
-     76,
-     69,
-     63,
-     70,
-     63,
-     96,
-     421,
-     376,
-     174,
-     83,
-     54,
-     68,
-     82,
-     69,
-     85,
-     69,
-     60,
-     50,
-     64,
-     83,
-     61,
-     69,
-     54,
-     59,
-     56,
-     60,
-     66,
-     72,
-     66,
-     59,
-     55,
-     60,
-     80,
      77,
-     62,
+     63,
+     77,
      61,
-     58,
-     58,
      68,
-     69,
-     61,
-     62,
-     67,
-     64,
-     66,
+     59,
+     59,
      48,
-     52,
+     58,
+     60,
+     57,
+     64,
+     56,
      50,
-     61,
-     65,
-     135,
-     175,
-     142,
-     173,
-     161,
-     152,
-     115,
-     87,
-     167,
-     209,
-     176,
-     172,
-     147,
-     37,
-     40,
-     47,
-     40,
+     36,
+     55,
+     58,
+     69,
      62,
-     1
+     63,
+     64,
+     52,
+     64,
+     54,
+     89,
+     340,
+     251,
+     106,
+     75,
+     50,
+     62,
+     71,
+     60,
+     78,
+     58,
+     55,
+     42,
+     55,
+     71,
+     55,
+     65,
+     50,
+     52,
+     47,
+     55,
+     60,
+     64,
+     55,
+     54,
+     49,
+     55,
+     69,
+     65,
+     56,
+     53,
+     57,
+     49,
+     62,
+     65,
+     51,
+     52,
+     57,
+     54,
+     53,
+     45,
+     45,
+     42,
+     55,
+     56,
+     117,
+     154,
+     118,
+     158,
+     142,
+     137,
+     105,
+     87,
+     166,
+     207,
+     175,
+     170,
+     147,
+     36,
+     37,
+     46,
+     38,
+     61,
+     48
     ],
     "top_keywords": [
      {
@@ -69852,11 +70114,11 @@ const FIN_DATA = {
       "click_share": 40.0,
       "conv_share": 50.0,
       "ads_spend_30d": 21,
-      "ads_clicks_30d": 20,
+      "ads_clicks_30d": 19,
       "ads_sales_30d": 161,
       "ads_acos": 0.13,
-      "google_volume": 187,
-      "google_ads_impressions": 45,
+      "google_volume": 185,
+      "google_ads_impressions": 41,
       "google_ads_clicks": 3
      },
      {
@@ -69876,32 +70138,11 @@ const FIN_DATA = {
       "conv_share": 0.0,
       "ads_spend_30d": 30,
       "ads_clicks_30d": 32,
-      "ads_sales_30d": 189,
+      "ads_sales_30d": 183,
       "ads_acos": 0.16,
       "google_volume": 0,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
-     },
-     {
-      "keyword": "grosmimi stainless steel",
-      "search_freq_rank": 2696990,
-      "rank_weekly": [
-       2696990,
-       2696990
-      ],
-      "rank_week_labels": [
-       "2026-06-21",
-       "2026-06-21"
-      ],
-      "click_share": 21.88,
-      "conv_share": 14.29,
-      "ads_spend_30d": 41,
-      "ads_clicks_30d": 50,
-      "ads_sales_30d": 251,
-      "ads_acos": 0.16,
-      "google_volume": 1110,
-      "google_ads_impressions": 314,
-      "google_ads_clicks": 41
      },
      {
       "keyword": "grosmini",
@@ -69932,7 +70173,7 @@ const FIN_DATA = {
       "ads_clicks_30d": 38,
       "ads_sales_30d": 563,
       "ads_acos": 0.04,
-      "google_volume": 194,
+      "google_volume": 204,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
      },
@@ -69947,8 +70188,8 @@ const FIN_DATA = {
       ],
       "click_share": 20.0,
       "conv_share": 0.0,
-      "ads_spend_30d": 21,
-      "ads_clicks_30d": 20,
+      "ads_spend_30d": 23,
+      "ads_clicks_30d": 21,
       "ads_sales_30d": 0,
       "ads_acos": 0,
       "google_volume": 18,
@@ -69972,9 +70213,50 @@ const FIN_DATA = {
       "ads_clicks_30d": 8,
       "ads_sales_30d": 0,
       "ads_acos": 0,
-      "google_volume": 4,
+      "google_volume": 6,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
+     },
+     {
+      "keyword": "grosmimi straw cup stainless steel",
+      "search_freq_rank": 2371304,
+      "rank_weekly": [
+       2458235,
+       2458235,
+       2458235,
+       2134978,
+       2134978,
+       2134978,
+       2330217,
+       2330217,
+       2330217,
+       2371304,
+       2371304,
+       2371304
+      ],
+      "rank_week_labels": [
+       "2026-11-08",
+       "2026-11-08",
+       "2026-11-08",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-15",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-22",
+       "2026-11-29",
+       "2026-11-29",
+       "2026-11-29"
+      ],
+      "click_share": 17.95,
+      "conv_share": 0.0,
+      "ads_spend_30d": 168,
+      "ads_clicks_30d": 194,
+      "ads_sales_30d": 1608,
+      "ads_acos": 0.1,
+      "google_volume": 91,
+      "google_ads_impressions": 15,
+      "google_ads_clicks": 3
      },
      {
       "keyword": "grosmimi stainless steel plate",
@@ -69987,10 +70269,10 @@ const FIN_DATA = {
       ],
       "click_share": 16.0,
       "conv_share": 0.0,
-      "ads_spend_30d": 3,
-      "ads_clicks_30d": 6,
+      "ads_spend_30d": 2,
+      "ads_clicks_30d": 5,
       "ads_sales_30d": 20,
-      "ads_acos": 0.15,
+      "ads_acos": 0.12,
       "google_volume": 182,
       "google_ads_impressions": 40,
       "google_ads_clicks": 8
@@ -70005,9 +70287,6 @@ const FIN_DATA = {
        2193971,
        1728633,
        1656478,
-       1883741,
-       1081910,
-       2570815,
        2134937
       ],
       "rank_week_labels": [
@@ -70017,9 +70296,6 @@ const FIN_DATA = {
        "2026-08-16",
        "2026-08-23",
        "2026-08-30",
-       "2026-09-27",
-       "2026-10-04",
-       "2026-10-18",
        "2026-11-01"
       ],
       "click_share": 15.15,
@@ -70028,9 +70304,9 @@ const FIN_DATA = {
       "ads_clicks_30d": 1,
       "ads_sales_30d": 0,
       "ads_acos": 0,
-      "google_volume": 515,
-      "google_ads_impressions": 161,
-      "google_ads_clicks": 33
+      "google_volume": 502,
+      "google_ads_impressions": 154,
+      "google_ads_clicks": 31
      }
     ],
     "sfr_branded": [],
@@ -70052,20 +70328,12 @@ const FIN_DATA = {
       "name": "GROSMIMI Stainless Steel Baby Straw Cup, Spill-Proof, 12M+, 6oz (Peach) | Stage "
      },
      {
-      "asin": "B0FKGFN121",
-      "name": "Grosmimi Stainless Steel Straw Cup Stage 2, 12M+, Flip-Top, 10oz (Balloon) | Bab"
-     },
-     {
       "asin": "B0FHKFQPGR",
       "name": "Grosmimi Stainless Steel Straw Cup Stage 2, 12M+, Flip-Top, 10oz (Balloon) | Bab"
      },
      {
       "asin": "B0FKFW6PND",
       "name": "Grosmimi Stainless Steel Straw Cup Stage 2, 12M+, Flip-Top, 10oz (Bear) | Babies"
-     },
-     {
-      "asin": "B0H2CMFCSJ",
-      "name": "Grosmimi Stainless Steel Straw Cup Stage 2, 12M+, Flip-Top, 10oz (Dinosaur) | Ba"
      },
      {
       "asin": "B0FKFN91X9",
@@ -70090,228 +70358,232 @@ const FIN_DATA = {
      {
       "asin": "B0H2CGC2FB",
       "name": "Grosmimi Stainless Steel Straw Cup Stage 2, 12M+, Flip-Top, 6oz (Unicorn) | Babi"
+     },
+     {
+      "asin": "B0H2CMFCSJ",
+      "name": "Stainless Dino Straw Cup 300ml with Steel Free One-Touch Cap (Midnight Blue) w/S"
      }
     ]
    },
    {
     "category": "Stainless Tumbler",
     "brand": "Grosmimi",
-    "asin_count": 5,
-    "sales_7d": 1544,
-    "units_7d": 31,
-    "sales_30d": 4980,
-    "units_30d": 100,
+    "asin_count": 6,
+    "sales_7d": 1851,
+    "units_7d": 35,
+    "sales_30d": 15209,
+    "units_30d": 329,
     "sales_weekly": [
-     996,
-     946,
-     2789,
-     946,
-     1145,
-     1096,
-     1195,
-     1444,
-     697,
-     946,
-     1544,
-     0
+     4203,
+     4316,
+     14271,
+     3707,
+     3345,
+     3295,
+     3374,
+     4453,
+     4956,
+     2937,
+     2149,
+     327
     ],
     "units_weekly": [
-     21,
-     20,
-     56,
-     19,
-     23,
-     22,
-     24,
-     29,
-     14,
-     19,
-     31,
-     0
+     90,
+     92,
+     355,
+     79,
+     70,
+     74,
+     70,
+     92,
+     115,
+     67,
+     41,
+     6
     ],
     "daily_sales": [
-     249,
-     0,
+     1138,
+     562,
+     571,
+     383,
+     860,
+     577,
+     530,
+     477,
+     957,
+     427,
+     568,
+     1029,
+     705,
+     670,
+     736,
+     480,
+     474,
+     518,
+     620,
+     1091,
+     568,
+     758,
+     234,
+     664,
+     530,
+     471,
+     527,
+     4187,
+     5586,
+     2754,
+     699,
+     237,
+     281,
+     565,
+     471,
+     427,
+     717,
+     334,
+     623,
+     571,
+     562,
+     629,
+     287,
+     436,
+     577,
+     521,
+     334,
+     380,
+     776,
+     617,
+     284,
+     383,
+     287,
+     568,
+     761,
+     331,
+     673,
+     346,
+     421,
+     456,
+     386,
+     717,
+     568,
+     788,
+     820,
+     708,
+     212,
+     641,
+     574,
+     380,
+     521,
+     771,
+     1009,
+     1054,
+     646,
+     905,
+     671,
+     507,
+     100,
+     114,
+     277,
+     363,
+     626,
      149,
-     149,
-     299,
-     249,
-     249,
-     149,
-     349,
-     100,
-     100,
-     349,
-     50,
-     249,
-     149,
-     199,
-     100,
-     50,
-     199,
-     249,
-     100,
-     149,
-     0,
-     149,
-     249,
-     50,
-     199,
-     1145,
-     896,
-     199,
-     299,
-     50,
-     0,
-     50,
-     50,
-     100,
-     249,
-     100,
-     249,
-     149,
-     0,
-     349,
-     100,
-     249,
-     249,
-     100,
-     100,
-     100,
-     448,
-     149,
-     50,
-     149,
-     100,
-     100,
-     199,
-     50,
-     299,
-     299,
-     0,
-     149,
-     199,
-     249,
-     100,
-     299,
-     398,
-     100,
-     50,
-     249,
-     199,
-     100,
-     100,
-     0,
-     149,
-     100,
-     50,
-     149,
-     50,
-     149,
-     100,
-     50,
-     149,
-     299,
-     498,
-     149,
-     249,
-     149,
-     199,
-     50,
-     249,
-     0
+     313,
+     341,
+     246,
+     178,
+     296,
+     327
     ],
     "daily_units": [
-     5,
-     0,
-     3,
-     3,
-     6,
-     5,
-     5,
-     4,
-     7,
-     3,
-     2,
-     7,
-     1,
-     5,
-     3,
-     4,
-     3,
-     1,
-     4,
-     5,
-     2,
-     3,
-     0,
-     3,
-     5,
-     2,
-     4,
-     23,
-     18,
-     4,
-     6,
-     1,
-     0,
-     1,
-     1,
-     2,
-     5,
-     2,
-     5,
-     3,
-     0,
-     7,
-     2,
-     5,
-     5,
-     2,
-     2,
-     2,
-     9,
-     3,
-     1,
-     3,
-     2,
-     2,
-     4,
-     1,
-     6,
-     6,
-     0,
-     3,
-     4,
-     5,
-     2,
-     6,
+     25,
+     12,
+     12,
      8,
-     2,
-     1,
+     18,
+     13,
+     11,
+     11,
+     21,
+     10,
+     12,
+     21,
+     15,
+     15,
+     15,
+     10,
+     11,
+     11,
+     13,
+     23,
+     12,
+     16,
      5,
+     14,
+     11,
+     11,
+     11,
+     104,
+     143,
+     72,
+     14,
+     5,
+     6,
+     12,
+     10,
+     9,
+     16,
+     7,
+     13,
+     12,
+     12,
+     13,
+     6,
+     9,
+     12,
+     11,
+     7,
+     8,
+     17,
+     14,
+     6,
+     9,
+     7,
+     13,
+     16,
+     7,
+     14,
+     7,
+     9,
+     9,
+     8,
+     15,
+     12,
+     16,
+     18,
+     15,
      4,
+     12,
+     12,
+     8,
+     11,
+     18,
+     24,
+     26,
+     16,
+     22,
+     16,
+     13,
      2,
      2,
-     0,
-     3,
-     2,
-     1,
-     3,
-     1,
-     3,
-     2,
-     1,
+     5,
+     7,
+     12,
      3,
      6,
-     10,
-     3,
+     6,
      5,
      3,
-     4,
-     1,
-     5,
-     0
+     6,
+     6
     ],
     "top_keywords": [
      {
@@ -70327,11 +70599,132 @@ const FIN_DATA = {
       "conv_share": 0.0,
       "ads_spend_30d": 19,
       "ads_clicks_30d": 22,
-      "ads_sales_30d": 228,
+      "ads_sales_30d": 253,
       "ads_acos": 0.08,
-      "google_volume": 85,
-      "google_ads_impressions": 21,
+      "google_volume": 81,
+      "google_ads_impressions": 19,
       "google_ads_clicks": 5
+     },
+     {
+      "keyword": "grosmimi insulated straw cup",
+      "search_freq_rank": 2268328,
+      "rank_weekly": [
+       2268328
+      ],
+      "rank_week_labels": [
+       "2026-10-04"
+      ],
+      "click_share": 31.43,
+      "conv_share": 28.57,
+      "ads_spend_30d": 49,
+      "ads_clicks_30d": 47,
+      "ads_sales_30d": 327,
+      "ads_acos": 0.15,
+      "google_volume": 11,
+      "google_ads_impressions": 11,
+      "google_ads_clicks": 1
+     },
+     {
+      "keyword": "grosmimi straw cup stainless steel",
+      "search_freq_rank": 2396628,
+      "rank_weekly": [
+       1548279,
+       1536284,
+       2214078,
+       2041120,
+       2396628
+      ],
+      "rank_week_labels": [
+       "2026-07-12",
+       "2026-08-16",
+       "2026-09-13",
+       "2026-09-27",
+       "2026-10-04"
+      ],
+      "click_share": 18.18,
+      "conv_share": 12.5,
+      "ads_spend_30d": 168,
+      "ads_clicks_30d": 194,
+      "ads_sales_30d": 1608,
+      "ads_acos": 0.1,
+      "google_volume": 91,
+      "google_ads_impressions": 15,
+      "google_ads_clicks": 3
+     },
+     {
+      "keyword": "grossimi",
+      "search_freq_rank": 2539503,
+      "rank_weekly": [
+       2539503
+      ],
+      "rank_week_labels": [
+       "2026-10-04"
+      ],
+      "click_share": 12.9,
+      "conv_share": 0.0,
+      "ads_spend_30d": 0,
+      "ads_clicks_30d": 0,
+      "ads_sales_30d": 0,
+      "ads_acos": 0,
+      "google_volume": 204,
+      "google_ads_impressions": 50,
+      "google_ads_clicks": 10
+     },
+     {
+      "keyword": "grosmimi stainless steel straw cup",
+      "search_freq_rank": 442403,
+      "rank_weekly": [
+       247756,
+       248195,
+       290533,
+       330744,
+       326798,
+       246292,
+       476691,
+       442403
+      ],
+      "rank_week_labels": [
+       "2026-08-09",
+       "2026-08-16",
+       "2026-08-30",
+       "2026-09-13",
+       "2026-09-20",
+       "2026-10-04",
+       "2026-10-11",
+       "2026-10-18"
+      ],
+      "click_share": 10.78,
+      "conv_share": 0.0,
+      "ads_spend_30d": 673,
+      "ads_clicks_30d": 635,
+      "ads_sales_30d": 6053,
+      "ads_acos": 0.11,
+      "google_volume": 461,
+      "google_ads_impressions": 121,
+      "google_ads_clicks": 12
+     },
+     {
+      "keyword": "grossmimi",
+      "search_freq_rank": 2570815,
+      "rank_weekly": [
+       1883741,
+       1081910,
+       2570815
+      ],
+      "rank_week_labels": [
+       "2026-09-27",
+       "2026-10-04",
+       "2026-10-18"
+      ],
+      "click_share": 10.71,
+      "conv_share": 0.0,
+      "ads_spend_30d": 1,
+      "ads_clicks_30d": 1,
+      "ads_sales_30d": 0,
+      "ads_acos": 0,
+      "google_volume": 502,
+      "google_ads_impressions": 154,
+      "google_ads_clicks": 31
      },
      {
       "keyword": "grosmimi sippy cup",
@@ -70340,22 +70733,24 @@ const FIN_DATA = {
        1141405,
        1128822,
        667013,
+       1248955,
        1292616
       ],
       "rank_week_labels": [
        "2026-06-14",
        "2026-06-28",
        "2026-08-16",
+       "2026-09-20",
        "2026-10-25"
       ],
       "click_share": 9.09,
       "conv_share": 0.0,
       "ads_spend_30d": 171,
-      "ads_clicks_30d": 213,
+      "ads_clicks_30d": 208,
       "ads_sales_30d": 1276,
       "ads_acos": 0.13,
-      "google_volume": 171,
-      "google_ads_impressions": 59,
+      "google_volume": 170,
+      "google_ads_impressions": 58,
       "google_ads_clicks": 1
      },
      {
@@ -70373,17 +70768,21 @@ const FIN_DATA = {
       ],
       "click_share": 8.96,
       "conv_share": 0.0,
-      "ads_spend_30d": 218,
-      "ads_clicks_30d": 279,
-      "ads_sales_30d": 2542,
+      "ads_spend_30d": 226,
+      "ads_clicks_30d": 288,
+      "ads_sales_30d": 2547,
       "ads_acos": 0.09,
-      "google_volume": 1857,
-      "google_ads_impressions": 603,
-      "google_ads_clicks": 81
+      "google_volume": 1872,
+      "google_ads_impressions": 586,
+      "google_ads_clicks": 79
      }
     ],
     "sfr_branded": [],
     "asins": [
+     {
+      "asin": "B0FKGFN121",
+      "name": "GROSMIMI - Stainless Steel Baby Straw, Spill Proof | Stage 2 | Flip Lid | Vacuum"
+     },
      {
       "asin": "B0H32T8XBS",
       "name": "GROSMIMI Slow Flow Toddler Tumbler Water Bottle BPA Free 10 oz. (Stainless Steel"
@@ -70410,10 +70809,10 @@ const FIN_DATA = {
     "category": "PPSU Tumbler",
     "brand": "Grosmimi",
     "asin_count": 5,
-    "sales_7d": 766,
-    "units_7d": 22,
-    "sales_30d": 2923,
-    "units_30d": 84,
+    "sales_7d": 800,
+    "units_7d": 23,
+    "sales_30d": 3028,
+    "units_30d": 87,
     "sales_weekly": [
      766,
      487,
@@ -70426,7 +70825,7 @@ const FIN_DATA = {
      522,
      696,
      766,
-     0
+     209
     ],
     "units_weekly": [
      22,
@@ -70440,7 +70839,7 @@ const FIN_DATA = {
      15,
      20,
      22,
-     0
+     6
     ],
     "daily_sales": [
      35,
@@ -70532,7 +70931,7 @@ const FIN_DATA = {
      35,
      70,
      174,
-     0
+     209
     ],
     "daily_units": [
      1,
@@ -70624,7 +71023,7 @@ const FIN_DATA = {
      1,
      2,
      5,
-     0
+     6
     ],
     "top_keywords": [
      {
@@ -70642,10 +71041,10 @@ const FIN_DATA = {
       "conv_share": 0.0,
       "ads_spend_30d": 19,
       "ads_clicks_30d": 22,
-      "ads_sales_30d": 228,
+      "ads_sales_30d": 253,
       "ads_acos": 0.08,
-      "google_volume": 85,
-      "google_ads_impressions": 21,
+      "google_volume": 81,
+      "google_ads_impressions": 19,
       "google_ads_clicks": 5
      }
     ],
@@ -70677,8 +71076,8 @@ const FIN_DATA = {
     "category": "PPSU Baby Bottle",
     "brand": "Grosmimi",
     "asin_count": 14,
-    "sales_7d": 542,
-    "units_7d": 31,
+    "sales_7d": 398,
+    "units_7d": 23,
     "sales_30d": 1696,
     "units_30d": 112,
     "sales_weekly": [
@@ -70693,7 +71092,7 @@ const FIN_DATA = {
      440,
      206,
      542,
-     0
+     9
     ],
     "units_weekly": [
      28,
@@ -70707,7 +71106,7 @@ const FIN_DATA = {
      33,
      15,
      31,
-     0
+     1
     ],
     "daily_sales": [
      65,
@@ -70799,7 +71198,7 @@ const FIN_DATA = {
      0,
      77,
      38,
-     0
+     9
     ],
     "daily_units": [
      5,
@@ -70891,7 +71290,7 @@ const FIN_DATA = {
      0,
      5,
      2,
-     0
+     1
     ],
     "top_keywords": [
      {
@@ -70980,10 +71379,10 @@ const FIN_DATA = {
     "category": "Rice Puff",
     "brand": "Naeiae",
     "asin_count": 2,
-    "sales_7d": 4052,
-    "units_7d": 166,
-    "sales_30d": 18610,
-    "units_30d": 761,
+    "sales_7d": 3781,
+    "units_7d": 155,
+    "sales_30d": 18288,
+    "units_30d": 748,
     "sales_weekly": [
      3567,
      4010,
@@ -70995,8 +71394,8 @@ const FIN_DATA = {
      4684,
      4192,
      4335,
-     4002,
-     49
+     3953,
+     536
     ],
     "units_weekly": [
      145,
@@ -71009,8 +71408,8 @@ const FIN_DATA = {
      191,
      172,
      177,
-     164,
-     2
+     162,
+     22
     ],
     "daily_sales": [
      467,
@@ -71101,8 +71500,8 @@ const FIN_DATA = {
      492,
      418,
      711,
-     566,
-     49
+     517,
+     536
     ],
     "daily_units": [
      19,
@@ -71193,8 +71592,8 @@ const FIN_DATA = {
      20,
      18,
      29,
-     23,
-     2
+     21,
+     22
     ],
     "top_keywords": [
      {
@@ -71210,10 +71609,10 @@ const FIN_DATA = {
       ],
       "click_share": 85.19,
       "conv_share": 100.0,
-      "ads_spend_30d": 23,
-      "ads_clicks_30d": 26,
+      "ads_spend_30d": 22,
+      "ads_clicks_30d": 24,
       "ads_sales_30d": 98,
-      "ads_acos": 0.24,
+      "ads_acos": 0.22,
       "google_volume": 0,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
@@ -71229,8 +71628,8 @@ const FIN_DATA = {
       ],
       "click_share": 20.0,
       "conv_share": 0.0,
-      "ads_spend_30d": 5,
-      "ads_clicks_30d": 6,
+      "ads_spend_30d": 4,
+      "ads_clicks_30d": 5,
       "ads_sales_30d": 0,
       "ads_acos": 0,
       "google_volume": 0,
@@ -71273,39 +71672,6 @@ const FIN_DATA = {
       "google_ads_clicks": 0
      },
      {
-      "keyword": "white rice cakes",
-      "search_freq_rank": 1938853,
-      "rank_weekly": [
-       1145156,
-       1349634,
-       1413865,
-       1107407,
-       1185452,
-       1001963,
-       1497790,
-       1938853
-      ],
-      "rank_week_labels": [
-       "2026-09-20",
-       "2026-10-04",
-       "2026-10-11",
-       "2026-10-18",
-       "2026-10-25",
-       "2026-11-01",
-       "2026-11-08",
-       "2026-11-15"
-      ],
-      "click_share": 11.9,
-      "conv_share": 0.0,
-      "ads_spend_30d": 13,
-      "ads_clicks_30d": 14,
-      "ads_sales_30d": 0,
-      "ads_acos": 0,
-      "google_volume": 0,
-      "google_ads_impressions": 0,
-      "google_ads_clicks": 0
-     },
-     {
       "keyword": "korean rice crackers",
       "search_freq_rank": 2636230,
       "rank_weekly": [
@@ -71334,21 +71700,58 @@ const FIN_DATA = {
      },
      {
       "keyword": "rice popcorn",
-      "search_freq_rank": 1965279,
+      "search_freq_rank": 2559653,
       "rank_weekly": [
        1271776,
        2396628,
-       1965279
+       1965279,
+       2559653
       ],
       "rank_week_labels": [
        "2026-09-20",
        "2026-10-04",
-       "2026-11-01"
+       "2026-11-01",
+       "2026-11-29"
       ],
       "click_share": 11.11,
-      "conv_share": 0.0,
+      "conv_share": 14.29,
       "ads_spend_30d": 10,
-      "ads_clicks_30d": 10,
+      "ads_clicks_30d": 9,
+      "ads_sales_30d": 0,
+      "ads_acos": 0,
+      "google_volume": 0,
+      "google_ads_impressions": 0,
+      "google_ads_clicks": 0
+     },
+     {
+      "keyword": "white rice cakes",
+      "search_freq_rank": 2022360,
+      "rank_weekly": [
+       1145156,
+       1349634,
+       1413865,
+       1107407,
+       1185452,
+       1001963,
+       1497790,
+       1938853,
+       2022360
+      ],
+      "rank_week_labels": [
+       "2026-09-20",
+       "2026-10-04",
+       "2026-10-11",
+       "2026-10-18",
+       "2026-10-25",
+       "2026-11-01",
+       "2026-11-08",
+       "2026-11-15",
+       "2026-11-29"
+      ],
+      "click_share": 10.87,
+      "conv_share": 0.0,
+      "ads_spend_30d": 13,
+      "ads_clicks_30d": 14,
       "ads_sales_30d": 0,
       "ads_acos": 0,
       "google_volume": 0,
@@ -71414,10 +71817,10 @@ const FIN_DATA = {
     "category": "Moisturizer",
     "brand": "CHA&MOM",
     "asin_count": 2,
-    "sales_7d": 430,
-    "units_7d": 15,
-    "sales_30d": 2264,
-    "units_30d": 79,
+    "sales_7d": 517,
+    "units_7d": 18,
+    "sales_30d": 2292,
+    "units_30d": 80,
     "sales_weekly": [
      488,
      344,
@@ -71430,7 +71833,7 @@ const FIN_DATA = {
      344,
      201,
      430,
-     0
+     86
     ],
     "units_weekly": [
      17,
@@ -71444,7 +71847,7 @@ const FIN_DATA = {
      12,
      7,
      15,
-     0
+     3
     ],
     "daily_sales": [
      0,
@@ -71536,7 +71939,7 @@ const FIN_DATA = {
      0,
      86,
      29,
-     0
+     86
     ],
     "daily_units": [
      0,
@@ -71628,7 +72031,7 @@ const FIN_DATA = {
      0,
      3,
      1,
-     0
+     3
     ],
     "top_keywords": [],
     "sfr_branded": [],
@@ -71647,8 +72050,8 @@ const FIN_DATA = {
     "category": "Baby Cream",
     "brand": "CHA&MOM",
     "asin_count": 1,
-    "sales_7d": 178,
-    "units_7d": 6,
+    "sales_7d": 148,
+    "units_7d": 5,
     "sales_30d": 535,
     "units_30d": 18,
     "sales_weekly": [
@@ -71876,8 +72279,8 @@ const FIN_DATA = {
     "category": "Body Wash",
     "brand": "CHA&MOM",
     "asin_count": 1,
-    "sales_7d": 132,
-    "units_7d": 5,
+    "sales_7d": 159,
+    "units_7d": 6,
     "sales_30d": 504,
     "units_30d": 20,
     "sales_weekly": [
@@ -71892,7 +72295,7 @@ const FIN_DATA = {
      186,
      0,
      132,
-     0
+     26
     ],
     "units_weekly": [
      8,
@@ -71906,7 +72309,7 @@ const FIN_DATA = {
      7,
      0,
      5,
-     0
+     1
     ],
     "daily_sales": [
      26,
@@ -71998,7 +72401,7 @@ const FIN_DATA = {
      26,
      26,
      0,
-     0
+     26
     ],
     "daily_units": [
      1,
@@ -72090,7 +72493,7 @@ const FIN_DATA = {
      1,
      1,
      0,
-     0
+     1
     ],
     "top_keywords": [
      {
@@ -72125,8 +72528,8 @@ const FIN_DATA = {
     "category": "Alpremio",
     "brand": "Alpremio",
     "asin_count": 1,
-    "sales_7d": 988,
-    "units_7d": 18,
+    "sales_7d": 769,
+    "units_7d": 14,
     "sales_30d": 4502,
     "units_30d": 82,
     "sales_weekly": [
@@ -72361,7 +72764,7 @@ const FIN_DATA = {
       "ads_clicks_30d": 0,
       "ads_sales_30d": 0,
       "ads_acos": 0,
-      "google_volume": 296,
+      "google_volume": 292,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
      },
@@ -72380,7 +72783,7 @@ const FIN_DATA = {
       "ads_clicks_30d": 0,
       "ads_sales_30d": 0,
       "ads_acos": 0,
-      "google_volume": 158,
+      "google_volume": 162,
       "google_ads_impressions": 0,
       "google_ads_clicks": 0
      },
@@ -72727,8 +73130,8 @@ const FIN_DATA = {
      13586,
      12306,
      12548,
-     15966,
-     559
+     15889,
+     15123
     ],
     "units": [
      706,
@@ -72819,8 +73222,8 @@ const FIN_DATA = {
      529,
      491,
      491,
-     627,
-     22
+     624,
+     595
     ],
     "gsc_daily": [
      0,
@@ -72882,7 +73285,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     416,
+     0,
      502,
      506,
      520,
@@ -72911,8 +73314,8 @@ const FIN_DATA = {
      398,
      394,
      406,
-     240,
-     0
+     442,
+     234
     ],
     "sessions_daily": [
      0,
@@ -73285,188 +73688,188 @@ const FIN_DATA = {
      0
     ],
     "sales": [
-     4473,
-     3765,
-     3793,
-     2966,
-     3874,
-     3041,
-     3934,
-     2789,
-     3140,
-     2456,
-     2945,
-     3212,
-     3125,
-     3243,
-     3018,
-     2447,
-     1925,
-     2941,
-     2923,
-     3843,
-     3245,
-     3399,
-     3048,
-     2801,
-     3040,
+     3584,
+     3203,
+     3372,
+     2732,
+     3312,
+     2713,
+     3654,
+     2462,
+     2532,
+     2129,
+     2477,
+     2532,
+     2470,
+     2821,
+     2431,
+     2166,
+     1550,
+     2473,
+     2502,
+     3000,
+     2777,
+     2790,
      2814,
-     4232,
-     15460,
-     13773,
-     6824,
-     3611,
-     2333,
-     2945,
-     3614,
-     2931,
-     3717,
-     2993,
-     2634,
-     2229,
-     2877,
-     3744,
-     2768,
-     3001,
-     2483,
-     2604,
-     2526,
-     2564,
-     2923,
-     3087,
-     2916,
-     2701,
-     2440,
-     2603,
-     3516,
-     3415,
-     2760,
-     2760,
-     2517,
-     2621,
-     3051,
-     2986,
-     2728,
-     2768,
-     3022,
-     2807,
-     2939,
-     2095,
-     2414,
+     2286,
+     2759,
+     2393,
+     3905,
+     12418,
+     9084,
+     4268,
+     3210,
+     2146,
+     2665,
+     3099,
+     2510,
+     3390,
+     2525,
+     2400,
+     1855,
+     2456,
+     3183,
+     2487,
+     2813,
+     2296,
+     2276,
+     2105,
+     2330,
+     2642,
+     2759,
+     2448,
+     2467,
      2206,
-     2768,
-     3002,
-     5398,
-     6759,
-     5476,
-     6736,
-     6225,
-     6000,
-     4462,
+     2416,
+     3048,
+     2854,
+     2479,
+     2386,
+     2470,
+     2200,
+     2744,
+     2798,
+     2260,
+     2300,
+     2533,
+     2386,
+     2331,
+     1933,
+     2022,
+     1832,
+     2487,
+     2581,
+     4626,
+     5899,
+     4521,
+     6139,
+     5469,
+     5379,
+     4104,
      3301,
-     6400,
-     8936,
-     6926,
-     6595,
+     6336,
+     8808,
+     6862,
+     6467,
      5761,
-     1653,
-     1806,
-     2057,
-     1795,
-     2696,
-     47
+     1589,
+     1614,
+     2011,
+     1667,
+     2649,
+     2146
     ],
     "units": [
-     86,
-     85,
-     86,
-     68,
-     89,
-     69,
-     74,
      66,
      73,
-     55,
-     68,
-     74,
-     71,
-     74,
-     68,
-     56,
-     44,
-     65,
-     67,
-     87,
-     72,
-     76,
-     69,
-     63,
-     70,
-     63,
-     96,
-     421,
-     376,
-     174,
-     83,
-     54,
-     68,
-     82,
-     69,
-     85,
-     69,
-     60,
-     50,
-     64,
-     83,
-     61,
-     69,
-     54,
-     59,
-     56,
-     60,
-     66,
-     72,
-     66,
-     59,
-     55,
-     60,
-     80,
      77,
-     62,
+     63,
+     77,
      61,
-     58,
-     58,
      68,
-     69,
-     61,
-     62,
-     67,
-     64,
-     66,
+     59,
+     59,
      48,
-     52,
+     58,
+     60,
+     57,
+     64,
+     56,
      50,
-     61,
-     65,
-     135,
-     175,
-     142,
-     173,
-     161,
-     152,
-     115,
-     87,
-     167,
-     209,
-     176,
-     172,
-     147,
-     37,
-     40,
-     47,
-     40,
+     36,
+     55,
+     58,
+     69,
      62,
-     1
+     63,
+     64,
+     52,
+     64,
+     54,
+     89,
+     340,
+     251,
+     106,
+     75,
+     50,
+     62,
+     71,
+     60,
+     78,
+     58,
+     55,
+     42,
+     55,
+     71,
+     55,
+     65,
+     50,
+     52,
+     47,
+     55,
+     60,
+     64,
+     55,
+     54,
+     49,
+     55,
+     69,
+     65,
+     56,
+     53,
+     57,
+     49,
+     62,
+     65,
+     51,
+     52,
+     57,
+     54,
+     53,
+     45,
+     45,
+     42,
+     55,
+     56,
+     117,
+     154,
+     118,
+     158,
+     142,
+     137,
+     105,
+     87,
+     166,
+     207,
+     175,
+     170,
+     147,
+     36,
+     37,
+     46,
+     38,
+     61,
+     48
     ],
     "gsc_daily": [
      0,
@@ -73528,7 +73931,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     416,
+     0,
      502,
      506,
      520,
@@ -73557,8 +73960,8 @@ const FIN_DATA = {
      398,
      394,
      406,
-     240,
-     0
+     442,
+     234
     ],
     "sessions_daily": [
      0,
@@ -73931,188 +74334,188 @@ const FIN_DATA = {
      0
     ],
     "sales": [
-     249,
-     0,
+     1138,
+     562,
+     571,
+     383,
+     860,
+     577,
+     530,
+     477,
+     957,
+     427,
+     568,
+     1029,
+     705,
+     670,
+     736,
+     480,
+     474,
+     518,
+     620,
+     1091,
+     568,
+     758,
+     234,
+     664,
+     530,
+     471,
+     527,
+     4187,
+     5586,
+     2754,
+     699,
+     237,
+     281,
+     565,
+     471,
+     427,
+     717,
+     334,
+     623,
+     571,
+     562,
+     629,
+     287,
+     436,
+     577,
+     521,
+     334,
+     380,
+     776,
+     617,
+     284,
+     383,
+     287,
+     568,
+     761,
+     331,
+     673,
+     346,
+     421,
+     456,
+     386,
+     717,
+     568,
+     788,
+     820,
+     708,
+     212,
+     641,
+     574,
+     380,
+     521,
+     771,
+     1009,
+     1054,
+     646,
+     905,
+     671,
+     507,
+     100,
+     114,
+     277,
+     363,
+     626,
      149,
-     149,
-     299,
-     249,
-     249,
-     149,
-     349,
-     100,
-     100,
-     349,
-     50,
-     249,
-     149,
-     199,
-     100,
-     50,
-     199,
-     249,
-     100,
-     149,
-     0,
-     149,
-     249,
-     50,
-     199,
-     1145,
-     896,
-     199,
-     299,
-     50,
-     0,
-     50,
-     50,
-     100,
-     249,
-     100,
-     249,
-     149,
-     0,
-     349,
-     100,
-     249,
-     249,
-     100,
-     100,
-     100,
-     448,
-     149,
-     50,
-     149,
-     100,
-     100,
-     199,
-     50,
-     299,
-     299,
-     0,
-     149,
-     199,
-     249,
-     100,
-     299,
-     398,
-     100,
-     50,
-     249,
-     199,
-     100,
-     100,
-     0,
-     149,
-     100,
-     50,
-     149,
-     50,
-     149,
-     100,
-     50,
-     149,
-     299,
-     498,
-     149,
-     249,
-     149,
-     199,
-     50,
-     249,
-     0
+     313,
+     341,
+     246,
+     178,
+     296,
+     327
     ],
     "units": [
-     5,
-     0,
-     3,
-     3,
-     6,
-     5,
-     5,
-     4,
-     7,
-     3,
-     2,
-     7,
-     1,
-     5,
-     3,
-     4,
-     3,
-     1,
-     4,
-     5,
-     2,
-     3,
-     0,
-     3,
-     5,
-     2,
-     4,
-     23,
-     18,
-     4,
-     6,
-     1,
-     0,
-     1,
-     1,
-     2,
-     5,
-     2,
-     5,
-     3,
-     0,
-     7,
-     2,
-     5,
-     5,
-     2,
-     2,
-     2,
-     9,
-     3,
-     1,
-     3,
-     2,
-     2,
-     4,
-     1,
-     6,
-     6,
-     0,
-     3,
-     4,
-     5,
-     2,
-     6,
+     25,
+     12,
+     12,
      8,
-     2,
-     1,
+     18,
+     13,
+     11,
+     11,
+     21,
+     10,
+     12,
+     21,
+     15,
+     15,
+     15,
+     10,
+     11,
+     11,
+     13,
+     23,
+     12,
+     16,
      5,
+     14,
+     11,
+     11,
+     11,
+     104,
+     143,
+     72,
+     14,
+     5,
+     6,
+     12,
+     10,
+     9,
+     16,
+     7,
+     13,
+     12,
+     12,
+     13,
+     6,
+     9,
+     12,
+     11,
+     7,
+     8,
+     17,
+     14,
+     6,
+     9,
+     7,
+     13,
+     16,
+     7,
+     14,
+     7,
+     9,
+     9,
+     8,
+     15,
+     12,
+     16,
+     18,
+     15,
      4,
+     12,
+     12,
+     8,
+     11,
+     18,
+     24,
+     26,
+     16,
+     22,
+     16,
+     13,
      2,
      2,
-     0,
-     3,
-     2,
-     1,
-     3,
-     1,
-     3,
-     2,
-     1,
+     5,
+     7,
+     12,
      3,
      6,
-     10,
-     3,
+     6,
      5,
      3,
-     4,
-     1,
-     5,
-     0
+     6,
+     6
     ],
     "gsc_daily": [
      0,
@@ -74174,7 +74577,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     416,
+     0,
      502,
      506,
      520,
@@ -74203,8 +74606,8 @@ const FIN_DATA = {
      398,
      394,
      406,
-     240,
-     0
+     442,
+     234
     ],
     "sessions_daily": [
      0,
@@ -74666,7 +75069,7 @@ const FIN_DATA = {
      35,
      70,
      174,
-     0
+     209
     ],
     "units": [
      1,
@@ -74758,7 +75161,7 @@ const FIN_DATA = {
      1,
      2,
      5,
-     0
+     6
     ],
     "gsc_daily": [
      0,
@@ -74820,7 +75223,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     416,
+     0,
      502,
      506,
      520,
@@ -74849,8 +75252,8 @@ const FIN_DATA = {
      398,
      394,
      406,
-     240,
-     0
+     442,
+     234
     ],
     "sessions_daily": [
      0,
@@ -75312,7 +75715,7 @@ const FIN_DATA = {
      0,
      77,
      38,
-     0
+     9
     ],
     "units": [
      5,
@@ -75404,7 +75807,7 @@ const FIN_DATA = {
      0,
      5,
      2,
-     0
+     1
     ],
     "gsc_daily": [
      0,
@@ -75466,7 +75869,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     416,
+     0,
      502,
      506,
      520,
@@ -75495,8 +75898,8 @@ const FIN_DATA = {
      398,
      394,
      406,
-     240,
-     0
+     442,
+     234
     ],
     "sessions_daily": [
      0,
@@ -75957,8 +76360,8 @@ const FIN_DATA = {
      492,
      418,
      711,
-     566,
-     49
+     517,
+     536
     ],
     "units": [
      19,
@@ -76049,8 +76452,8 @@ const FIN_DATA = {
      20,
      18,
      29,
-     23,
-     2
+     21,
+     22
     ],
     "gsc_daily": [
      0,
@@ -76112,7 +76515,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     14,
+     0,
      18,
      18,
      14,
@@ -76141,8 +76544,8 @@ const FIN_DATA = {
      10,
      20,
      2,
-     0,
-     0
+     2,
+     4
     ],
     "sessions_daily": [
      0,
@@ -76604,7 +77007,7 @@ const FIN_DATA = {
      0,
      86,
      29,
-     0
+     86
     ],
     "units": [
      0,
@@ -76696,7 +77099,7 @@ const FIN_DATA = {
      0,
      3,
      1,
-     0
+     3
     ],
     "gsc_daily": [
      0,
@@ -76758,7 +77161,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     12,
+     0,
      12,
      16,
      16,
@@ -76787,8 +77190,8 @@ const FIN_DATA = {
      22,
      30,
      20,
-     12,
-     0
+     20,
+     22
     ],
     "sessions_daily": [
      0,
@@ -77404,7 +77807,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     12,
+     0,
      12,
      16,
      16,
@@ -77433,8 +77836,8 @@ const FIN_DATA = {
      22,
      30,
      20,
-     12,
-     0
+     20,
+     22
     ],
     "sessions_daily": [
      0,
@@ -77896,7 +78299,7 @@ const FIN_DATA = {
      26,
      26,
      0,
-     0
+     26
     ],
     "units": [
      1,
@@ -77988,7 +78391,7 @@ const FIN_DATA = {
      1,
      1,
      0,
-     0
+     1
     ],
     "gsc_daily": [
      0,
@@ -78050,7 +78453,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     12,
+     0,
      12,
      16,
      16,
@@ -78079,8 +78482,8 @@ const FIN_DATA = {
      22,
      30,
      20,
-     12,
-     0
+     20,
+     22
     ],
     "sessions_daily": [
      0,
@@ -78696,7 +79099,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     14,
+     0,
      18,
      18,
      14,
@@ -78725,8 +79128,8 @@ const FIN_DATA = {
      10,
      20,
      2,
-     0,
-     0
+     2,
+     4
     ],
     "sessions_daily": [
      0,
@@ -78928,7 +79331,6 @@ const FIN_DATA = {
   },
   "spend_daily": {
    "dates": [
-    "2026-09-08",
     "2026-09-09",
     "2026-09-10",
     "2026-09-11",
@@ -79017,10 +79419,10 @@ const FIN_DATA = {
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ],
    "amazon": [
-    23174,
     21785,
     19604,
     19350,
@@ -79108,11 +79510,11 @@ const FIN_DATA = {
     3050,
     2684,
     2369,
-    2659,
-    2203
+    2661,
+    3173,
+    2135
    ],
    "meta": [
-    253990,
     232902,
     275573,
     297425,
@@ -79201,10 +79603,10 @@ const FIN_DATA = {
     188117,
     269543,
     244324,
-    159892
+    159900,
+    267581
    ],
    "google": [
-    219,
     203,
     165,
     147,
@@ -79293,10 +79695,10 @@ const FIN_DATA = {
     0,
     0,
     0,
+    0,
     0
    ],
    "amz_clicks": [
-    3554.0,
     4069.0,
     3952.0,
     3250.0,
@@ -79384,11 +79786,11 @@ const FIN_DATA = {
     3652.0,
     3234.0,
     2804.0,
-    3079.0,
-    2579.0
+    3081.0,
+    3727.0,
+    2475.0
    ],
    "amz_total_sales": [
-    27513,
     27598,
     25414,
     21046,
@@ -79477,10 +79879,10 @@ const FIN_DATA = {
     18671,
     17828,
     17699,
-    21992
+    21865,
+    21234
    ],
    "meta_clicks": [
-    6268.0,
     5511.0,
     5982.0,
     5951.0,
@@ -79569,10 +79971,10 @@ const FIN_DATA = {
     2965.0,
     4022.0,
     3942.0,
-    2594.0
+    2599.0,
+    4562.0
    ],
    "meta_sales": [
-    681,
     1743,
     361,
     799,
@@ -79661,10 +80063,10 @@ const FIN_DATA = {
     118,
     337,
     43,
-    330
+    520,
+    346
    ],
    "ga4_sessions": [
-    922,
     982,
     13107,
     12353,
@@ -79753,12 +80155,12 @@ const FIN_DATA = {
     1666,
     1294,
     1160,
+    1320,
     0
    ]
   },
   "cat_ad_daily": {
    "dates": [
-    "2026-09-08",
     "2026-09-09",
     "2026-09-10",
     "2026-09-11",
@@ -79847,11 +80249,11 @@ const FIN_DATA = {
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ],
    "PPSU Straw Cup": {
     "amz_spend": [
-     2357.04,
      2451.81,
      2038.08,
      1302.99,
@@ -79939,11 +80341,11 @@ const FIN_DATA = {
      1836.51,
      1604.83,
      1422.53,
-     1560.08,
-     1270.42
+     1560.93,
+     1942.13,
+     1274.52
     ],
     "amz_clicks": [
-     2315.0,
      2456.0,
      2199.0,
      1633.0,
@@ -80031,11 +80433,11 @@ const FIN_DATA = {
      1992.0,
      1799.0,
      1589.0,
-     1728.0,
-     1443.0
+     1729.0,
+     2202.0,
+     1387.0
     ],
     "amz_sales": [
-     9285.06,
      7002.06,
      5566.55,
      4943.2,
@@ -80123,13 +80525,13 @@ const FIN_DATA = {
      5888.96,
      4318.71,
      4573.15,
-     4770.58,
-     3921.15
+     4925.38,
+     6238.76,
+     3663.81
     ]
    },
    "PPSU Baby Bottle": {
     "amz_spend": [
-     174.25,
      167.45,
      140.32,
      160.49,
@@ -80217,11 +80619,11 @@ const FIN_DATA = {
      257.92,
      254.8,
      244.19,
-     243.38,
-     236.8
+     243.35,
+     255.23,
+     228.69
     ],
     "amz_clicks": [
-     350.0,
      351.0,
      280.0,
      316.0,
@@ -80309,11 +80711,11 @@ const FIN_DATA = {
      361.0,
      348.0,
      326.0,
-     318.0,
-     300.0
+     317.0,
+     340.0,
+     295.0
     ],
     "amz_sales": [
-     2826.08,
      2015.0,
      1496.2,
      1758.2,
@@ -80401,13 +80803,13 @@ const FIN_DATA = {
      1973.3,
      1571.2,
      1428.4,
-     1650.73,
-     1854.9
+     1767.83,
+     2216.9,
+     1572.2
     ]
    },
    "Rice Puff": {
     "amz_spend": [
-     97.34,
      112.09,
      27.51,
      21.58,
@@ -80495,11 +80897,11 @@ const FIN_DATA = {
      135.04,
      119.87,
      120.22,
-     153.17,
-     107.98
+     154.24,
+     170.43,
+     107.61
     ],
     "amz_clicks": [
-     50.0,
      71.0,
      24.0,
      19.0,
@@ -80587,11 +80989,11 @@ const FIN_DATA = {
      156.0,
      139.0,
      140.0,
-     179.0,
+     180.0,
+     194.0,
      125.0
     ],
     "amz_sales": [
-     123.0,
      98.4,
      128.7,
      24.6,
@@ -80679,13 +81081,13 @@ const FIN_DATA = {
      153.3,
      200.04,
      253.0,
-     128.7,
-     49.2
+     177.9,
+     98.4,
+     0.0
     ]
    },
    "Replacements": {
     "amz_spend": [
-     55.55,
      46.53,
      39.49,
      51.58,
@@ -80774,10 +81176,10 @@ const FIN_DATA = {
      53.49,
      47.01,
      57.91,
-     46.39
+     62.09,
+     41.58
     ],
     "amz_clicks": [
-     98.0,
      79.0,
      74.0,
      88.0,
@@ -80866,10 +81268,10 @@ const FIN_DATA = {
      85.0,
      66.0,
      83.0,
-     71.0
+     97.0,
+     63.0
     ],
     "amz_sales": [
-     978.18,
      704.54,
      534.45,
      769.59,
@@ -80957,15 +81359,15 @@ const FIN_DATA = {
      810.63,
      776.05,
      547.47,
-     607.35,
-     515.4
+     614.84,
+     777.0,
+     535.47
     ]
    }
   }
  },
  "search_ranking": {
   "dates": [
-   "2026-09-08",
    "2026-09-09",
    "2026-09-10",
    "2026-09-11",
@@ -81055,7 +81457,8 @@ const FIN_DATA = {
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "brands": {
    "Naeiae": {
@@ -81085,7 +81488,7 @@ const FIN_DATA = {
       "reviews": 0
      },
      "baby rice cracker": {
-      "position": 2,
+      "position": 4,
       "asin": "B0DFW5SSLC",
       "title": "Naeiae Pop Rice Snack, 100% Korean Rice, Air-Popped (Pack of 5)",
       "price": 24.6,
@@ -81117,7 +81520,7 @@ const FIN_DATA = {
       "reviews": 123
      },
      "baby snack": {
-      "position": 44,
+      "position": 40,
       "asin": "B0DFW5SSLC",
       "title": "Naeiae Pop Rice Snack, 100% Korean Rice, Air-Popped (Pack of 5)",
       "price": 24.6,
@@ -81127,6 +81530,7 @@ const FIN_DATA = {
     },
     "history": {
      "korean baby food": {
+      "2026-12-08": 5,
       "2026-12-07": 5,
       "2026-12-06": 5,
       "2026-12-05": 5,
@@ -81215,10 +81619,10 @@ const FIN_DATA = {
       "2026-09-12": 2,
       "2026-09-11": -1,
       "2026-09-10": 2,
-      "2026-09-09": -1,
-      "2026-09-08": 2
+      "2026-09-09": -1
      },
      "organic baby snack": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -81307,10 +81711,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "baby teething wafer": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -81399,10 +81803,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": 34,
-      "2026-09-08": -1
+      "2026-09-09": 34
      },
      "baby rice cracker": {
+      "2026-12-08": 4,
       "2026-12-07": 2,
       "2026-12-06": 4,
       "2026-12-05": 5,
@@ -81491,10 +81895,10 @@ const FIN_DATA = {
       "2026-09-12": 2,
       "2026-09-11": 2,
       "2026-09-10": 2,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "toddler snack": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -81583,10 +81987,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "baby puffs": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -81676,10 +82080,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "baby rice puff": {
+      "2026-12-08": 2,
       "2026-12-07": 2,
       "2026-12-06": 3,
       "2026-12-05": 2,
@@ -81769,10 +82173,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": 1,
-      "2026-09-09": 2,
-      "2026-09-08": -1
+      "2026-09-09": 2
      },
      "baby snack": {
+      "2026-12-08": 40,
       "2026-12-07": 44,
       "2026-12-06": 44,
       "2026-12-05": 38,
@@ -81862,20 +82266,19 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      }
     }
    },
    "Grosmimi": {
     "latest": {
      "baby cup": {
-      "position": -1,
-      "asin": "",
-      "title": "",
-      "price": 0.0,
-      "rating": 0.0,
-      "reviews": 0
+      "position": 25,
+      "asin": "B083WJBR9B",
+      "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Charcoal)",
+      "price": 23.8,
+      "rating": 4.4,
+      "reviews": 3760
      },
      "kids tumbler": {
       "position": -1,
@@ -81894,12 +82297,12 @@ const FIN_DATA = {
       "reviews": 0
      },
      "transition cup": {
-      "position": -1,
-      "asin": "",
-      "title": "",
-      "price": 0.0,
-      "rating": 0.0,
-      "reviews": 0
+      "position": 47,
+      "asin": "B07YKKWFTN",
+      "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Pink)",
+      "price": 22.8,
+      "rating": 4.4,
+      "reviews": 3760
      },
      "weighted straw cup": {
       "position": -1,
@@ -81910,12 +82313,12 @@ const FIN_DATA = {
       "reviews": 0
      },
      "ppsu bottle": {
-      "position": 37,
+      "position": 36,
       "asin": "B083XT642K",
       "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 10oz (Beige)",
       "price": 25.8,
       "rating": 4.3,
-      "reviews": 4331
+      "reviews": 4330
      },
      "training cup": {
       "position": -1,
@@ -81926,15 +82329,15 @@ const FIN_DATA = {
       "reviews": 0
      },
      "toddler straw cup": {
-      "position": 35,
-      "asin": "B083XT642K",
-      "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 10oz (Beige)",
-      "price": 25.8,
-      "rating": 4.3,
-      "reviews": 4331
+      "position": 43,
+      "asin": "B0DB7SPP2P",
+      "title": "Grosmimi PPSU Straw Cup Stage 2, 12M+ Bite-Ready, 10oz (Dinosaur)",
+      "price": 28.7,
+      "rating": 4.4,
+      "reviews": 645
      },
      "baby straw cup": {
-      "position": 23,
+      "position": 29,
       "asin": "B07YKKWFTN",
       "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Pink)",
       "price": 22.8,
@@ -81942,7 +82345,7 @@ const FIN_DATA = {
       "reviews": 3760
      },
      "straw cup": {
-      "position": 35,
+      "position": 34,
       "asin": "B07YKKWFTN",
       "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 6oz (Pink)",
       "price": 22.8,
@@ -81955,7 +82358,7 @@ const FIN_DATA = {
       "title": "Grosmimi PPSU Straw Cup Stage 1, 6M+, Baby Transition Cup, 10oz (Beige)",
       "price": 25.8,
       "rating": 4.3,
-      "reviews": 4331
+      "reviews": 4330
      },
      "sippy cup": {
       "position": -1,
@@ -81968,6 +82371,7 @@ const FIN_DATA = {
     },
     "history": {
      "baby cup": {
+      "2026-12-08": 25,
       "2026-12-07": -1,
       "2026-12-06": 31,
       "2026-12-05": 23,
@@ -82057,10 +82461,10 @@ const FIN_DATA = {
       "2026-09-12": 45,
       "2026-09-11": -1,
       "2026-09-10": 46,
-      "2026-09-09": 41,
-      "2026-09-08": -1
+      "2026-09-09": 41
      },
      "kids tumbler": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -82150,10 +82554,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "toddler tumbler": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -82243,10 +82647,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "transition cup": {
+      "2026-12-08": 47,
       "2026-12-07": -1,
       "2026-12-06": 40,
       "2026-12-05": 40,
@@ -82336,10 +82740,10 @@ const FIN_DATA = {
       "2026-09-12": 17,
       "2026-09-11": 17,
       "2026-09-10": 19,
-      "2026-09-09": 20,
-      "2026-09-08": 21
+      "2026-09-09": 20
      },
      "weighted straw cup": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -82429,10 +82833,10 @@ const FIN_DATA = {
       "2026-09-12": 41,
       "2026-09-11": 37,
       "2026-09-10": 37,
-      "2026-09-09": 43,
-      "2026-09-08": 32
+      "2026-09-09": 43
      },
      "ppsu bottle": {
+      "2026-12-08": 36,
       "2026-12-07": 37,
       "2026-12-06": 35,
       "2026-12-05": 36,
@@ -82522,10 +82926,10 @@ const FIN_DATA = {
       "2026-09-12": 23,
       "2026-09-11": 28,
       "2026-09-10": 28,
-      "2026-09-09": 18,
-      "2026-09-08": 22
+      "2026-09-09": 18
      },
      "training cup": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -82615,10 +83019,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "toddler straw cup": {
+      "2026-12-08": 43,
       "2026-12-07": 35,
       "2026-12-06": 34,
       "2026-12-05": 37,
@@ -82708,10 +83112,10 @@ const FIN_DATA = {
       "2026-09-12": 20,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": 25,
-      "2026-09-08": -1
+      "2026-09-09": 25
      },
      "baby straw cup": {
+      "2026-12-08": 29,
       "2026-12-07": 23,
       "2026-12-06": 22,
       "2026-12-05": 29,
@@ -82801,10 +83205,10 @@ const FIN_DATA = {
       "2026-09-12": 30,
       "2026-09-11": 20,
       "2026-09-10": 36,
-      "2026-09-09": 30,
-      "2026-09-08": 32
+      "2026-09-09": 30
      },
      "straw cup": {
+      "2026-12-08": 34,
       "2026-12-07": 35,
       "2026-12-06": 26,
       "2026-12-05": 21,
@@ -82894,10 +83298,10 @@ const FIN_DATA = {
       "2026-09-12": 42,
       "2026-09-11": 20,
       "2026-09-10": 21,
-      "2026-09-09": 18,
-      "2026-09-08": 34
+      "2026-09-09": 18
      },
      "toddler cup": {
+      "2026-12-08": 42,
       "2026-12-07": 42,
       "2026-12-06": 40,
       "2026-12-05": 41,
@@ -82987,10 +83391,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": 35,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "sippy cup": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -83080,8 +83484,7 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      }
     }
    },
@@ -83122,6 +83525,7 @@ const FIN_DATA = {
     },
     "history": {
      "baby cream": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -83211,10 +83615,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "baby wash": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -83304,10 +83708,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "baby lotion": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": 45,
       "2026-12-05": 40,
@@ -83397,10 +83801,10 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      },
      "baby wipes": {
+      "2026-12-08": -1,
       "2026-12-07": -1,
       "2026-12-06": -1,
       "2026-12-05": -1,
@@ -83490,8 +83894,7 @@ const FIN_DATA = {
       "2026-09-12": -1,
       "2026-09-11": -1,
       "2026-09-10": -1,
-      "2026-09-09": -1,
-      "2026-09-08": -1
+      "2026-09-09": -1
      }
     }
    }
@@ -83764,56 +84167,6 @@ const FIN_DATA = {
    "currency": "JPY"
   },
   "amazon_ads_by_type": {
-   "SB": {
-    "months": [
-     "2025-11",
-     "2025-12",
-     "2026-01",
-     "2026-02",
-     "2026-03",
-     "2026-04",
-     "2026-05",
-     "2026-06",
-     "2026-07",
-     "2026-08",
-     "2026-09",
-     "2026-10",
-     "2026-11",
-     "2026-12"
-    ],
-    "spend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     107643,
-     57250,
-     0,
-     0
-    ],
-    "sales": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     11272,
-     3273,
-     0,
-     0
-    ]
-   },
    "SP": {
     "months": [
      "2025-11",
@@ -83863,6 +84216,56 @@ const FIN_DATA = {
      155022,
      0
     ]
+   },
+   "SB": {
+    "months": [
+     "2025-11",
+     "2025-12",
+     "2026-01",
+     "2026-02",
+     "2026-03",
+     "2026-04",
+     "2026-05",
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11",
+     "2026-12"
+    ],
+    "spend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     107643,
+     57250,
+     0,
+     0
+    ],
+    "sales": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11272,
+     3273,
+     0,
+     0
+    ]
    }
   },
   "meta_ads": {
@@ -83897,7 +84300,7 @@ const FIN_DATA = {
      1192796,
      1502834,
      799665,
-     135533
+     181999
     ],
     "sales": [
      0,
@@ -83929,7 +84332,7 @@ const FIN_DATA = {
      1557997,
      2116233,
      1058327,
-     166224
+     226573
     ],
     "clicks": [
      0,
@@ -83945,7 +84348,7 @@ const FIN_DATA = {
      180686,
      235980,
      143350,
-     19575
+     26375
     ]
    }
   },
@@ -83996,7 +84399,7 @@ const FIN_DATA = {
     1723730,
     2057753,
     1158640,
-    135533
+    181999
    ],
    "total_ad_sales": [
     0,
@@ -84246,7 +84649,7 @@ const FIN_DATA = {
       134359,
       144130,
       156183,
-      0
+      46465
      ],
      "sales": [
       0,
@@ -84274,7 +84677,7 @@ const FIN_DATA = {
       156536,
       160547,
       190057,
-      0
+      60349
      ],
      "clicks": [
       51628,
@@ -84288,7 +84691,7 @@ const FIN_DATA = {
       20617,
       21294,
       22955,
-      0
+      6800
      ],
      "cpc": [
       6.4,
@@ -84302,7 +84705,7 @@ const FIN_DATA = {
       6.5,
       6.8,
       6.8,
-      0
+      6.8
      ],
      "ctr": [
       11.84,
@@ -84316,7 +84719,7 @@ const FIN_DATA = {
       13.17,
       13.26,
       12.08,
-      0
+      11.27
      ]
     },
     "total_spend": [
@@ -84331,7 +84734,7 @@ const FIN_DATA = {
      221489,
      199489,
      156183,
-     0
+     46465
     ],
     "total_sales": [
      8536,
@@ -84350,17 +84753,17 @@ const FIN_DATA = {
    },
    "content_views": [
     80333889,
-    39677360,
-    64532410,
-    56549230,
-    38013226,
-    39841783,
-    40512293,
-    36905646,
-    31262287,
-    23371768,
-    20987021,
-    768
+    39677946,
+    64533534,
+    56961898,
+    38516496,
+    40532674,
+    40524660,
+    37094877,
+    95113111,
+    23513127,
+    21612686,
+    10194
    ],
    "content_by_creator": {
     "shooochan_days": [
@@ -84487,6 +84890,20 @@ const FIN_DATA = {
      0,
      0,
      13686,
+     0
+    ],
+    "instagram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     63828187,
+     0,
+     0,
      0
     ],
     "20180512.t.s": [
@@ -91838,6 +92255,20 @@ const FIN_DATA = {
      0,
      0,
      0
+    ],
+    "_k_a_n_chan_": [
+     0,
+     0,
+     0,
+     389733,
+     487892,
+     688216,
+     10935,
+     185969,
+     21408,
+     140702,
+     624701,
+     6329
     ],
     "emumaru_baby": [
      0,
@@ -110025,20 +110456,6 @@ const FIN_DATA = {
      0,
      0
     ],
-    "alexanderfriends": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
     "wado.jp": [
      0,
      0,
@@ -110046,6 +110463,20 @@ const FIN_DATA = {
      1800,
      18945,
      441,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2244
+    ],
+    "alexanderfriends": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -113631,7 +114062,7 @@ const FIN_DATA = {
      0,
      0,
      1291,
-     310,
+     312,
      0,
      0,
      0,
@@ -129651,7 +130082,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0
+     122
     ],
     "wakana.kimono": [
      0,
@@ -132233,7 +132664,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1074,
+     1077,
      0,
      0,
      0,
@@ -141511,6 +141942,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "__2___boys__mama": [
+     0,
+     586,
+     1124,
+     22929,
+     13115,
+     2242,
+     1432,
+     1165,
+     1229,
+     657,
+     0,
+     492
+    ],
     "mayachi93": [
      0,
      0,
@@ -146061,6 +146506,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "nan_home_life": [
+     0,
+     0,
+     0,
+     0,
+     956,
+     433,
+     0,
+     2095,
+     0,
+     0,
+     0,
+     239
+    ],
     "maeyoshikawa": [
      0,
      0,
@@ -146893,6 +147352,20 @@ const FIN_DATA = {
      0,
      0,
      0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "tsu._.mama": [
+     0,
+     0,
+     0,
+     0,
+     1307,
      0,
      0,
      0,
@@ -148679,6 +149152,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "anna.log8": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2585,
+     0
+    ],
     "azustagram_79": [
      0,
      2572,
@@ -148991,7 +149478,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1629,
+     1632,
      0,
      0,
      0,
@@ -148999,20 +149486,6 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0
-    ],
-    "anna.log8": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1621,
      0
     ],
     "grosmimi_jp": [
@@ -150671,10 +151144,10 @@ const FIN_DATA = {
   },
   "partial_month": {
    "month": "2026-12",
-   "days_elapsed": 6,
+   "days_elapsed": 7,
    "days_in_month": 31,
    "is_partial": true,
-   "multiplier": 5.1667
+   "multiplier": 4.4286
   }
  }
 };
