@@ -1,5 +1,5 @@
 const FIN_DATA = {
- "generated_pst": "2026-12-08 14:06 PST",
+ "generated_pst": "2026-12-08 15:36 PST",
  "through_date": "2026-12-07",
  "months": [
   "2025-09",
@@ -69732,11 +69732,11 @@ const FIN_DATA = {
       "name": "GROSMIMI PPSU Straw Cup Stage 2, 12M+ Bite-Ready, 6oz (Unicorn) | Babies & Toddl"
      },
      {
-      "asin": "B0F9PVZMR1",
+      "asin": "B0F9PZPMH8",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PY2LBV",
+      "asin": "B0F9PVZMR1",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69748,7 +69748,7 @@ const FIN_DATA = {
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PZPMH8",
+      "asin": "B0F9PY2LBV",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69852,10 +69852,6 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup Stage 2, 12M+, Bite-Ready, 10oz (Unicorn) | Babies & Tod"
      },
      {
-      "asin": "B08398KZ2B",
-      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
-     },
-     {
       "asin": "B082SSPN4X",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
      },
@@ -69864,11 +69860,11 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
      },
      {
-      "asin": "B0842DMZ3H",
-      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
+      "asin": "B08398KZ2B",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 200ML with Handle for Baby and Toddlers from "
      },
      {
-      "asin": "B0842D5Z17",
+      "asin": "B083XT642K",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      },
      {
@@ -69876,7 +69872,11 @@ const FIN_DATA = {
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      },
      {
-      "asin": "B083XT642K",
+      "asin": "B0842D5Z17",
+      "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
+     },
+     {
+      "asin": "B0842DMZ3H",
       "name": "Grosmimi PPSU Straw Cup, Sippy Cup 300ML with Handle for Baby and Toddlers from "
      }
     ]
@@ -84755,14 +84755,14 @@ const FIN_DATA = {
     80333889,
     39677946,
     64533534,
-    56961898,
+    56961921,
     38516496,
     40532674,
-    40524660,
+    40524661,
     37094877,
     95113111,
     23513127,
-    21612686,
+    21613311,
     10194
    ],
    "content_by_creator": {
@@ -132664,7 +132664,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1077,
+     1089,
      0,
      0,
      0,
@@ -148900,6 +148900,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "anna.log8": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3210,
+     0
+    ],
     "__aoito_": [
      0,
      0,
@@ -149150,20 +149164,6 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0
-    ],
-    "anna.log8": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2585,
      0
     ],
     "azustagram_79": [
@@ -149478,7 +149478,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1632,
+     1643,
      0,
      0,
      0,
@@ -149495,7 +149495,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1614,
+     1615,
      0,
      0,
      0,
