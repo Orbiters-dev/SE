@@ -249,7 +249,7 @@ curl -sk https://n8n.orbiters.co.kr/healthz
 | `tools/classify_polar_ads.py` / `polar_dashboard_builder.py` / `polar_financial_model.py` | Polar (광고 분류/대시보드/재무) |
 | `tools/create_exhibition_schedule_notion.py` | 전시 스케줄 Notion |
 
-추가 워크플로우: `workflows/grosmimi_monitor_recruitment.md`, `polar_dashboard_builder.md`, `polar_financial_model.md`
+추가 워크플로우: `workflows/no_polar_financial_model.md`. Polar 대시보드·재무 모델 문서(`polar_dashboard_builder.md`, `polar_financial_model.md`)는 `_archive/polar_legacy/` 에 있다.
 
 ---
 

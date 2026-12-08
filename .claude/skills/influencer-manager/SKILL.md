@@ -63,7 +63,6 @@ STEP 12: 투고 완료 → 투고완료 폼 안내 (광고코드·원본 업로�
 ```
 
 **참조 워크플로우:** `workflows/grosmimi_japan_influencer_dm.md` (전체 DM 템플릿)
-**파이프라인 관리:** `workflows/influencer_manager.md`
 
 ---
 
@@ -334,7 +333,6 @@ GROSMIMI JAPAN
 | 문서 | 내용 |
 |------|------|
 | `workflows/grosmimi_japan_influencer_dm.md` | **DM 전체 템플릿 (STEP 1~11 + 특수 케이스)** |
-| `workflows/influencer_manager.md` | 파이프라인 관리 워크플로우 |
 | `workflows/n8n-contract-pipeline-docuseal.json` | DocuSeal n8n 워크플로우 정의 |
 | `.claude/skills/리공이/SKILL.md` | 리공이 스킬 (n8n DM 자동화 + DocuSeal 상세) |
 | `references/contract-template-paid.md` | 유상 계약서 템플릿 |

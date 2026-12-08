@@ -53,7 +53,7 @@ owner 태깅(섹션 헤더 끝 괄호 결정자 명시)은 **안 함** — 2026-
 - **「범위가 광범위/크다」 표현 시 4축 동반 의무**: (a) 어떤 점에서 광범위 / (b) 어떻게 좁힐 / (c) 얼마나 (숫자) / (d) 좁힘 기준 (룰·임계). 4축 중 하나라도 빠지면 X.
 - **수치 1개 이상 인용 안 된 결론·관찰 항목** 금지 (5/13 기존 룰 재강조).
 
-자세한 블록 구조는 노션 마스터 페이지 「📋 TEMPLATE v2 (복제용)」 토글 참조. v1 → v2 마이그레이션 PATCH 스크립트: [tools/notion_template_v2_append.py](tools/notion_template_v2_append.py)
+자세한 블록 구조는 노션 마스터 페이지 「📋 TEMPLATE v2 (복제용)」 토글 참조. v1 → v2 마이그레이션 PATCH 스크립트: [tools/notion_template_v2_append.py](../../../tools/notion_template_v2_append.py)
 
 ---
 

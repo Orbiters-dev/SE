@@ -7,13 +7,15 @@
 
 ## 1. Data Keeper란?
 
-ORBI의 **단일 데이터 수집 게이트웨이**. 7개 채널의 광고/판매 데이터를 하루 2회 자동 수집하여 PostgreSQL에 저장한다. 모든 팀 에이전트는 여기서 데이터를 읽는다.
+ORBI의 **단일 데이터 수집 게이트웨이**. 여러 채널의 광고/판매 데이터를 하루 2회 자동 수집하여 PostgreSQL에 저장한다. 모든 팀 에이전트는 여기서 데이터를 읽는다.
 
 **핵심 원칙: Data Keeper만 쓰기, 나머지는 읽기 전용.**
 
 ---
 
-## 2. 수집 채널 (7개)
+## 2. 수집 채널 (수집기 22개)
+
+`tools/data_keeper.py` 의 `CHANNEL_COLLECTORS` 에 수집기 22개가 등록되어 있다(정본은 이 파일). 아래 표는 핵심 7개 채널이다. 나머지는 Amazon 검색어·키워드·브랜드 분석·캠페인, Amazon·Meta JP 계정, Meta 캠페인, Google 검색어, GSC, DataForSEO, 라쿠텐 주문, Amazon 자동완성, 인플루언서 주문 수집기다. JP 수집기는 US 와 같은 PG 테이블에 저장한다.
 
 | # | 채널 | PG 테이블 | API | 계정 |
 |---|------|----------|-----|------|
@@ -35,7 +37,7 @@ ORBI의 **단일 데이터 수집 게이트웨이**. 7개 채널의 광고/판�
 GitHub Actions (PST 0:00 / 12:00)
   │
   ▼
-data_keeper.py ─── 7채널 순차 수집
+data_keeper.py ─── 등록된 수집기 순차 수집
   │
   ├──▶ .tmp/datakeeper/*.json     (로컬 캐시, 디버깅용)
   ├──▶ PostgreSQL (gk_* 테이블)    (정식 저장소)
@@ -93,8 +95,8 @@ status: pending
 
 ```
 Shared/datakeeper/
-├── latest/                         ← 읽기 전용 JSON (7채널)
-│   ├── manifest.json               ← 채널 목록 + 메타데이터
+├── latest/                         ← 읽기 전용 JSON (테이블별 파일)
+│   ├── manifest.json               ← 채널 목록 + 메타데이터 (전체 파일 목록은 여기 참조)
 │   ├── amazon_ads_daily.json
 │   ├── amazon_sales_daily.json
 │   ├── meta_ads_daily.json

@@ -61,7 +61,7 @@ Firecrawl 트렌드 스크래핑 + 경쟁사 인사이트 + Claude 분석을 결
 - 한국어도 "~해요" "딱 좋아요" 같은 친근 존댓말. "~할 것" "필수" 금지
 - 한국어도 "톡톡·칙·박박" 같은 의성어 남발 금지. JP와 매칭되는 1개만
 
-**참조:** [memory/reference_ad_copy_tone_jp.md](../../../memory/reference_ad_copy_tone_jp.md), [memory/feedback_jp_natural_expression_check.md](../../../memory/feedback_jp_natural_expression_check.md)
+**참조:** [memory/feedback_jp_natural_expression_check.md](../../../memory/feedback_jp_natural_expression_check.md)
 
 ---
 

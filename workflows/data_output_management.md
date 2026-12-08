@@ -46,8 +46,6 @@ Version auto-increments per day. No manual numbering needed.
 | polar_dashboard_builder.py | polar | dashboard_{date}_v{N}.xlsx |
 | classify_polar_ads.py | polar | ads_classification_{date}_v{N}.xlsx |
 | parse_export_documents.py | export | export_summary_{date}_v{N}.xlsx |
-| apply_row_grouping.py | polar | financial_model_{date}_v{N}.xlsx |
-| update_search_volume_model.py | polar | financial_model_{date}_v{N}.xlsx |
 
 ## Using output_utils.py
 

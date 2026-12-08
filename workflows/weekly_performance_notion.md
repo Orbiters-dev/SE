@@ -1,12 +1,14 @@
-# Workflow: Weekly Performance Report (Polar -> Notion)
+# Workflow: Weekly Performance Report (Ad APIs -> Notion)
 
 ## Objective
 
-Pull weekly performance data from Polar Analytics (via MCP), calculate KPMs and OKR metrics, and create a Notion page replicating the Performance Team Weekly Report template.
+Collect campaign-level data for a reporting week directly from the Meta, Google and Amazon ad APIs and from Shopify, calculate the conversion-campaign KPIs, and create a Notion page that follows the Performance Team Weekly Report template (WK8-9 format, excluding Promo Performance Comparison).
 
-**Auto-fills**: OKR table (ROAS, CAC, Email Open Rate) + Key Performance Metrics bullets (Ad Spend, Revenue, ROAS, CPA, Conversion Rate, Email CTR).
+**Auto-filled**: OKR table rows for ROAS and CAC (conversion campaigns), Key Performance Metrics bullets (Total Ad Spend, Revenue, Conversion Campaign ROAS, Traffic Campaign Avg CPC, CAC, campaigns launched), Ad Spend Breakdown, Top/Bottom 5 campaign tables and Newly Added Campaigns.
 
-**Scope**: All ads EXCEPT Grosmimi Amazon PPC. Meta/Google/TikTok all included.
+**Left as placeholders**: Conversion Rate and Email Click-through Rate (`[TBD]`), the Email Open Rate and other manual OKR rows, Traffic Mix by Channel, and Sections 1, 3, 4 and 5.
+
+**Scope**: Meta, Google and Amazon campaigns. Amazon Ads excludes Grosmimi (classified by campaign name).
 
 ---
 
@@ -14,81 +16,45 @@ Pull weekly performance data from Polar Analytics (via MCP), calculate KPMs and 
 
 ### .env Required Keys
 
-```
-NOTION_API_TOKEN=ntn_xxx
-```
+Set these in `.env` (names only, never commit values):
 
-Optional override:
-```
-WEEKLY_REPORT_NOTION_DB_ID=2fb86c6dc04680988f1fe3a5803eb4f0
-```
+- Notion: `NOTION_API_TOKEN`
+- Meta: `META_ACCESS_TOKEN`, `META_AD_ACCOUNT_ID`
+- Google Ads: `GOOGLE_ADS_DEVELOPER_TOKEN`, `GOOGLE_ADS_CLIENT_ID`, `GOOGLE_ADS_CLIENT_SECRET`, `GOOGLE_ADS_REFRESH_TOKEN` (`GOOGLE_ADS_LOGIN_CUSTOMER_ID` has a default)
+- Amazon Ads: `AMZ_ADS_CLIENT_ID`, `AMZ_ADS_CLIENT_SECRET`, `AMZ_ADS_REFRESH_TOKEN` (without them the Amazon step is skipped)
+- Shopify: `SHOPIFY_SHOP`, `SHOPIFY_ACCESS_TOKEN`
 
-### Polar Data Files
-
-JSON files must exist in `.tmp/weekly_polar_data/` before running the script. These are generated via Claude + Polar MCP tools (see Phase A below).
-
----
-
-## Two-Phase Flow
-
-### Phase A: Polar Data Collection (Claude MCP)
-
-Run these 7 queries in Claude using Polar MCP tools. Save results to `.tmp/weekly_polar_data/`.
-
-| File | Query | Key Metrics | Notes |
-|------|-------|-------------|-------|
-| `wk_meta_ads_weekly.json` | Facebook Ads by campaign | spend, purchases_conversion_value, clicks, impressions | weekly granularity |
-| `wk_google_ads_weekly.json` | Google Ads by campaign | cost, conversion_value, clicks, impressions | weekly granularity |
-| `wk_tiktok_ads_weekly.json` | TikTok Ads by campaign | spend, purchases_conversion_value, clicks, impressions | weekly granularity |
-| `wk_amazon_ads_weekly.json` | Amazon Ads by campaign | cost, attributed_sales, clicks, impressions | Script filters Grosmimi |
-| `wk_shopify_weekly.json` | Shopify D2C | gross_sales, total_sales, total_orders | No campaign dimension |
-| `wk_ga4_weekly.json` | GA4 | sessions, ecommerce_purchases | No campaign dimension |
-| `wk_klaviyo_weekly.json` | Klaviyo | open_rate, click_rate, sends, revenue | No campaign dimension |
-
-**Query Parameters**:
-- `dateRangeFrom`: 3 weeks before target week Monday (e.g., 2026-02-02 for W08)
-- `dateRangeTo`: Target week Sunday (e.g., 2026-02-22 for W08)
-- `granularity`: `week`
-- Ads queries: include `campaign` dimension (for brand classification)
-
-### Phase B: Script Execution
-
-```bash
-python tools/weekly_performance_notion.py --week 2026-W08
-```
+The target Notion database ID is fixed in the script (`NOTION_DB`). The integration must be connected to that database.
 
 ---
 
 ## How to Run
 
-### Step 1: Discover (Check Data + Notion DB)
+The week runs Friday to Thursday (PST). The WK number is the ISO week of the ending Thursday. For example, WK10 is 2026-02-27 (Fri) to 2026-03-05 (Thu). The previous week is collected the same way for the "Last Week" comparison.
+
+### Step 1: Dry Run (Verify Numbers)
 
 ```bash
-python tools/weekly_performance_notion.py --discover
+python tools/weekly_performance_notion.py --week WK11 --dry-run
 ```
 
-Shows:
-- Which JSON data files exist and their date ranges
-- Notion database connection and properties
+Collects Meta, Google, Amazon and Shopify data for this week and the previous week, and saves the raw data to `.tmp/wk11_raw_data.json`. It does not create a Notion page.
 
-### Step 2: Dry Run (Verify Numbers)
+### Step 2: Create Notion Page
 
 ```bash
-python tools/weekly_performance_notion.py --week 2026-W08 --dry-run
+python tools/weekly_performance_notion.py --week WK11
 ```
 
-Prints all calculated metrics without creating a Notion page. Use this to verify numbers before creating the actual page.
+Creates the page `[WK11] - Performance Team Weekly Report` in the Notion database. To replace an older page, add `--archive-page <page_id>`, which archives that page first.
 
-### Step 3: Create Notion Page
+For an arbitrary date range, pass the range and a label:
 
 ```bash
-python tools/weekly_performance_notion.py --week 2026-W08
+python tools/weekly_performance_notion.py --start 2026-03-06 --end 2026-03-12 --label WK11
 ```
 
-Creates the page in Notion with:
-- Page properties: Title, Report Date, Team, Member
-- 5-section template with auto-filled numbers in Section 2
-- Placeholder text in Sections 1, 3, 4, 5 (filled manually)
+Add `--skip-amazon` to skip Amazon Ads collection.
 
 ---
 
@@ -96,36 +62,23 @@ Creates the page in Notion with:
 
 | Metric | Formula | Source |
 |--------|---------|--------|
-| Total Ad Spend | meta.spend + google.cost + tiktok.spend + amazon_filtered.cost | All ad platforms |
-| Revenue Generated | shopify.total_sales | Shopify |
-| Overall ROAS | (meta.conv_value + google.conv_value + tiktok.conv_value + amazon.attributed_sales) / Total Ad Spend | Ad platforms |
-| CPA | Total Ad Spend / shopify.total_orders | Ad platforms + Shopify |
-| Conversion Rate | ga4.ecommerce_purchases / ga4.sessions x 100 | GA4 |
-| Email Open Rate | klaviyo.campaign_unique_open_rate x 100 | Klaviyo |
-| Email CTR | klaviyo.campaign_unique_click_rate_excl_bot x 100 | Klaviyo |
+| Total Ad Spend | Meta spend + Google spend + Amazon spend (excl. Grosmimi) | Ad APIs |
+| Revenue Generated | Shopify total sales for the week | Shopify |
+| ROAS (Conversion Campaigns) | Conversion value / spend, conversion campaigns only | Ad APIs |
+| CAC (Conversion Campaigns) | Conversion campaign spend / Shopify orders | Ad APIs + Shopify |
+| Traffic Campaign Avg CPC | Traffic campaign spend / clicks | Ad APIs |
 
-**Amazon Filtering**: Campaigns are classified by keywords (`cha&mom` -> CHA&MOM, `naeiae` -> Naeiae, etc.). Default = Grosmimi. Only non-Grosmimi campaigns are included.
+Campaign type comes from the campaign name: names containing `cvr`, `conversion`, `pmax` or `performance max` are conversion campaigns, and names containing `traffic` or `awareness` are traffic campaigns. Brand comes from the campaign name (landing page URL as a fallback for Meta).
 
 ---
 
 ## OKR Targets
 
-Defined as `OKR_TARGETS` constant at the top of the script. Update quarterly.
-
-```python
-OKR_TARGETS = {
-    "roas": 3.0,
-    "cac": 25.00,
-    "email_open_rate": 50.0,
-}
-```
+The targets are written directly in `build_page()` in the script (ROAS 3.0, CAC $25). Update them there each quarter.
 
 **Status Logic**:
-- On Track (green): >= 100% of target
-- At Risk (yellow): >= 80% of target
-- Behind (red): < 80% of target
-
-CAC uses inverse logic (lower is better).
+- ROAS: Green at or above the target, Yellow at or above 80% of the target, Red below that.
+- CAC (lower is better): Green at or below the target, Yellow up to 120% of the target, Red above that.
 
 ---
 
@@ -133,9 +86,8 @@ CAC uses inverse logic (lower is better).
 
 | Section | Content | Auto-filled? |
 |---------|---------|:---:|
-| Header | Team, Week, Member | Yes |
 | 1. Focus Areas | Primary focus, campaigns, time allocation | No (placeholder) |
-| 2. Results (OKRs) | OKR table + KPM bullets | **Yes** |
+| 2. Results (OKRs) | OKR table, KPM bullets, spend breakdown, Top/Bottom 5 campaign tables, new campaigns | **Yes** (except Conversion Rate, Email, Traffic Mix) |
 | 3. Issues | Challenges, blockers, resource needs | No (placeholder) |
 | 4. Problem Solving | Solutions, learnings, best practices | No (placeholder) |
 | 5. Next Week | Planned tasks, KR focus, support needed | No (placeholder) |
@@ -144,8 +96,7 @@ CAC uses inverse logic (lower is better).
 
 ## Troubleshooting
 
-- **Missing data file**: Run Phase A Polar MCP queries again
+- **Zero or missing platform data**: Check the matching credentials in `.env`. A missing Amazon or Shopify credential prints a skip message and returns no data.
 - **Notion 401**: Check `NOTION_API_TOKEN` in `.env`
 - **Notion 404**: Ensure the integration is connected to the database
-- **Week format error**: Use ISO format `YYYY-Wnn` (e.g., `2026-W08`)
-- **Zero values**: Check if the platform had data for that week (e.g., TikTok may have no spend)
+- **Week format error**: Use the `WKnn` format (for example `WK11`) with `--week`, or pass `--start` and `--end` as `YYYY-MM-DD`.

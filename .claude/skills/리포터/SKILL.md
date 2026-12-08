@@ -68,8 +68,6 @@ Japan 마켓 전용 대시보드를 빌드한다.
 |------|------|
 | `python tools/japan_dashboard_builder.py` | Japan 대시보드 빌드 |
 
-**워크플로우:** `workflows/japan_dashboard_builder.md`
-
 ---
 
 ### 5. Amazon JP PPC 일일 브리핑

@@ -54,8 +54,6 @@ Amazon Seller Central 재고 현황을 스크래핑하여 SKU별 상태를 파�
 - **YELLOW**: Active but no sales 30d, compliance requests, low stock, missing Buy Box
 - **GREEN**: Active, selling, no issues
 
-**워크플로우:** `workflows/amazon_inventory_health.md`
-
 ---
 
 ### 4. KSE OMS 주문처리 (4번부터 — 마존이 영역)

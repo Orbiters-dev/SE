@@ -67,7 +67,7 @@ rows = dk.get("amazon_ads_daily", days=30, brand="Naeiae")
 | 3.0~5.0 | increase_budget | - | +20% |
 | > 5.0 | increase_budget | +10% | +30% |
 
-Budget caps (Naeiae): $120/day total, $50/campaign max, $3.00 bid max
+Budget caps (Naeiae): $150/day total, $100/campaign max, $3.00 bid max (`BRAND_CONFIGS` in `tools/amazon_ppc_executor.py`)
 
 ---
 

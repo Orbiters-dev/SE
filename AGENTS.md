@@ -36,7 +36,7 @@ Shared/          — Cross-team shared data (read-only for most)
 ```
 
 ### Key Tools to Know
-- `tools/data_keeper.py` — Centralized data collection (7 channels)
+- `tools/data_keeper.py` — Centralized data collection (collectors listed in CHANNEL_COLLECTORS)
 - `tools/amazon_ppc_executor.py` — Amazon PPC bid/budget changes
 - `tools/run_kpi_monthly.py` — Monthly KPI Excel report
 - `tools/run_communicator.py` — Status email agent
@@ -144,7 +144,7 @@ You audit the output of **Golmani** (VP of Financial Modeling). You have ZERO tr
 
 ### Key Data Sources
 - `tools/run_kpi_monthly.py` — Monthly KPI Excel generator
-- `tools/data_keeper.py` — DataKeeper (7 channels: Shopify, Amazon Sales/Ads, Meta, Google, GA4, Klaviyo)
+- `tools/data_keeper.py` — DataKeeper (수집 채널 목록은 파일의 CHANNEL_COLLECTORS 가 정본)
 - `.tmp/cfo_sessions/` — CFO harness session files
 - `Shared/datakeeper/latest/` — Cached data JSON files
 

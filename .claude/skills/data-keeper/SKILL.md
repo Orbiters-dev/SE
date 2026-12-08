@@ -26,7 +26,7 @@ PST 0:00 / 12:00 (2x daily)
    GitHub Actions (.github/workflows/data_keeper.yml)
    OR local: python tools/data_keeper.py
         |
-   7 Channel Collectors (sequential)
+   Channel Collectors in CHANNEL_COLLECTORS (sequential)
         |
    +---------+---------+
    v         v         v
@@ -84,7 +84,7 @@ PST 0:00 / 12:00 (2x daily)
 
 | File | Purpose | Schedule |
 |------|---------|----------|
-| `.github/workflows/data_keeper.yml` | 7-channel data collection | PST 0:00 / 12:00 |
+| `.github/workflows/data_keeper.yml` | Data collection (`--channel all`) | PST 0:00 / 12:00 |
 | `.github/workflows/deploy_ec2.yml` | Deploy Django app to EC2 | Manual dispatch |
 
 ## Credential Management
@@ -109,7 +109,9 @@ Loaded via `tools/env_loader.py`:
 | Orbitools PG | `ORBITOOLS_USER`, `ORBITOOLS_PASS` | **Missing** |
 | EC2 Deploy | `EC2_SSH_KEY`, `EC2_HOST`, `EC2_USER` | **Missing** |
 
-## Data Sources (9 Channels)
+## Data Sources (main channels)
+
+The table lists the main channels only. Every registered collector is in `CHANNEL_COLLECTORS` in `tools/data_keeper.py`, which is the source of truth.
 
 | Channel | Table | API | Lookback | Accounts |
 |---------|-------|-----|----------|----------|
@@ -345,7 +347,7 @@ Logic:
 
 | File | Purpose |
 |------|---------|
-| `tools/data_keeper.py` | Main collector (7 channels) |
+| `tools/data_keeper.py` | Main collector (collectors in CHANNEL_COLLECTORS) |
 | `tools/data_keeper_client.py` | Client library for consumers |
 | `tools/data_keeper_backfill.py` | Polar history → PostgreSQL |
 | `tools/deploy_datakeeper.py` | EC2 deploy command generator |
@@ -365,8 +367,8 @@ Logic:
 - API 응답 코드 확인 (401=토큰만료, 404=엔드포인트변경, 429=rate limit)
 - 출력: PASS / NEEDS_FIXES / BLOCKED
 
-### AUDIT (9채널 크로스체크)
-- 9채널 freshness 동시 비교 (전체 stale 여부)
+### AUDIT (전체 채널 크로스체크)
+- 채널별 freshness 동시 비교 (전체 stale 여부)
 - PG 데이터 vs .tmp 캐시 일치 여부
 - Shared export (`Shared/datakeeper/latest/`) 최신성
 - manifest.json 타임스탬프 vs 실제 파일 일치

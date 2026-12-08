@@ -240,7 +240,7 @@ Structure every analysis report as:
 
 ### 능동 사고 형식 (전역 룰)
 
-[memory/feedback_active_thinking_with_seeun.md](../../../memory/feedback_active_thinking_with_seeun.md) — 이상치·고민에는 가설 N개 + 각 검증법 + 다른 각도 1개 의무.
+이상치·고민에는 가설 N개 + 각 검증법 + 다른 각도 1개 의무.
 
 ---
 

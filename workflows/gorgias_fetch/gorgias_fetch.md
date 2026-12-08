@@ -83,7 +83,7 @@ python workflows/gorgias_fetch/gorgias_fetch.py --customer --id 12345
 11. Message Count
 12. Ticket URL
 
-**파일명:** `.tmp/gorgias_tickets_{status}_YYYY-MM-DD_HHMMSS.xlsx`
+**파일명:** `.tmp/gorgias_fetch/gorgias_tickets_{status}_YYYY-MM-DD_HHMMSS.xlsx`
 
 ### 고객 Excel (10 컬럼)
 1. Customer ID
@@ -97,7 +97,7 @@ python workflows/gorgias_fetch/gorgias_fetch.py --customer --id 12345
 9. Tags
 10. Channels
 
-**파일명:** `.tmp/gorgias_customer_{email|id}_YYYY-MM-DD_HHMMSS.xlsx`
+**파일명:** `.tmp/gorgias_fetch/gorgias_customer_{email|id}_YYYY-MM-DD_HHMMSS.xlsx`
 
 ---
 

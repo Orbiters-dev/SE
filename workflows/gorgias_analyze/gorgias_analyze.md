@@ -65,7 +65,7 @@ python workflows/gorgias_analyze/gorgias_analyze.py --min-messages 5 --top 3 --s
 
 ## Expected Output
 
-**파일명:** `.tmp/gorgias_analysis_YYYY-MM-DD_HHMMSS.xlsx`
+**파일명:** `.tmp/gorgias_analyze/gorgias_analysis_YYYY-MM-DD_HHMMSS.xlsx`
 
 | 컬럼 | 내용 예시 |
 |------|-----------|

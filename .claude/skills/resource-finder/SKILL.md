@@ -78,15 +78,12 @@ wb = openpyxl.load_workbook(path, data_only=True)
 ### Gmail 검색
 
 ```bash
-# 검색 (메타데이터 반환: subject, from, date, snippet, attachment names)
+# 검색 (id, threadId, subject, from, date, snippet, body 반환)
 python tools/send_gmail.py --search "QUERY" --max-results 10
-
-# 첨부파일 다운로드 (message ID 지정)
-python tools/send_gmail.py --download-attachment MESSAGE_ID --output-dir "Data Storage/export/gmail/"
 ```
 
-**출력 형식:** JSON 배열 — 각 항목에 `subject`, `from`, `date`, `snippet`, `has_attachment`, `attachment_names` 포함.
-첨부파일이 필요하면 message ID로 개별 다운로드 후 `Data Storage/export/` 에 저장.
+**출력 형식:** 요약 출력 뒤에 JSON 배열이 이어진다. 각 항목에 `id`, `threadId`, `subject`, `from`, `date`, `snippet`, `body` 가 들어 있다.
+`send_gmail.py` 는 첨부파일 다운로드를 지원하지 않는다. 첨부파일은 검색 결과의 `id` 로 Gmail 에서 직접 받아 `Data Storage/export/` 에 저장한다.
 
 **Gmail 검색 문법:**
 | 패턴 | 설명 |

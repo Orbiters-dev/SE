@@ -35,7 +35,6 @@
 - [세션 2026-10-11~12 A (인플루언서 DM 16건 — 和田彩夏 계약E2E(IC-A0FE67·DocuSeal378 본발송 sent_at검증)·田中/西山 STEP12폼·加藤いとか 영상구성변경·馬場 캡션OK 10/14·井手 수정OK·小川 10/15 18시후·高畠 썸넬OK 10/17(土)·ぴま 사과→스케줄3주·11월초→STEP3폼·市丸 테마변경OK·野嶋 음성재공유·清水 스트로적응·小向 머그3영상3·村田 소구제안(茶渋·세은확정전). 전부 하네스PASS·발송대기)](session_20261012_dm_a.md) — 田中 동명이인 2흐름 충돌=세은 특정 대기·시트 부분일치(pima→yupimama2525) 함정=정확매칭 교차검증·요일검증으로 16(金)≠토 적발→17(土) 정정. [[influencer-wada-ayaka]]
 - [和田彩夏様 (ayaka_5kids / @ayaka_jrk)](influencers/influencer_wada_ayaka.md) — 무상 기프팅·PPSU チャコール300·릴1本. 2026-10-11 IC-202610-A0FE67·DocuSeal378 본발송(sent_at검증)·서명대기. STEP6.5 통지 DM 발송대기.
 - [세션 2026-10-11~12 B (인플루언서 DM 6건+CS통관 — 相澤/泉谷/福居 투고완료 폼·村田 수령→이달내초안·11월초투고·小澤 수령→테마상담·西山 파트너십 라벨 메뉴 미표시(프로계정·최신앱인데도)→공동투고태그+account-level 리퀘스트 대체경로. 전부 하네스PASS·발송대기)](session_20261012_dm_b.md) — 라벨 메뉴 미표시=공식 알려진 케이스·복구법 미문서화→코드 포기하고 account-level이 정답 [[reference-wl-partnership-ad-permission]] 10/12 업데이트. 泉谷=메모리·유상여부 미상. 미완: 西山 우리측 account-level 리퀘스트 발송.
-- [세션 2026-10-11~12 (인플루언서 DM 일괄 9건 — 稲田 2차유상 3포인트·片平 완성본·しほ 20초·中村 집촬영·京香 하와이·金井 STEP12폼·岡崎 수령·濵 수정2건·柳原 썸네일+10/18·小野papa 질문. 전부 하네스 통과·발송 승인 대기·신규 인플 메모리 8건)](session_20261012_dm.md) — 교훈: 유사핸들(yuchi/yucchi)·동명(小野2·加藤4) 레저 교차검증 필수·Gemini 날짜 "stale 템플릿" 오탐 패턴.
 - [세션 2026-10-08 (인플루언서 DM 대량 — 마무리 全完了 4건(赤羽·早乙女·平松·江口)·武山 계약E2E 당일 서명발송·園川 은행 미등록→메가뱅크 재요청·투고조율 10여건·CS통관)](session_20261008_dm.md) — 유상/무상 판별=DocuSeal 계좌필드 유무(江口·赤羽 실증)·투고시간 기본 18시후·タイアップ≠공동투고 반복패턴. 교정 2회=DM은 턴 마지막에 [[feedback_dm_in_final_message_only]]
 - [DM 초안은 턴의 최종 메시지에 배치 — 중간 출력+뒤 도구호출이면 세은 화면에서 묻힘 (2026-10-08 2회 재발 「발송할 거 안 줬잖아」·「왜 디엠 안 줘」)](feedback_dm_in_final_message_only.md) — 순서: 메모리갱신 먼저, DM은 맨 끝.
 
@@ -247,8 +246,6 @@
 - [세션 2026-06-08b (메타몽 — 슈퍼세일 통합 ROAS + RPP 분석 + 강한 교정 4건)](session_20260608b.md) — kyan/haru 분배 video retention / Meta 72h spend +42% LPV +42% 매칭 / Rakuten 매출 +404% / 통합 ROAS 0.87x→2.76x. 검증 룰·currency 룰 재위반 4건.
 - [오답노트 2026-06-08b (메타몽 — 검증 안 한 추측 4회 + currency 재위반)](mistakes_20260608b.md) — 가설 던지기 전 fetch X / 부분 데이터 가설 반복 / Meta JP ¥ 표기 룰 재위반 / RPP "분해 가능" 추측. 5/20·5/26·6/5 메모리 룰 4회 재위반.
 - [Rakuten RPP 데이터 한계 + 「実績額(合計)」 = spend 매칭](reference_rakuten_rpp_data_limits.md) — RMS API 미지원·CSV 期間 합계 1 row·일별 분해 불가. 「実績額」 ≈ 当月暫定 매칭으로 spend 추정. 슈퍼세일 RPP 일평균 −61% (¥6,996→¥2,727).
-- [세션 2026-06-05~08 (인플루언서 DM 4명 + 강한 교정 3건)](session_20260608.md) — 玉木 STEP 12 全完了 / 水谷 STEP 11 修正 / あすか STEP 5 / 新井 STEP 10.6+EXPO. 双子 식별 + Instagramハンドル 3차 + 단계 점프 교정.
-- [오답노트 2026-06-08 (인플루언서 DM 강한 교정 3건)](mistakes_20260608.md) — 双子 식별 시간 weight 역적용 / STEP 6 「Instagramハンドル」 3차 재위반 / 영상 컨셉 OK = STEP 6 단계 점프 사고.
 - [세션 2026-06-04b (인플루언서 DM 다건 + 강한 교정 2건)](session_20260604b.md) — 岡山様 STEP 12 + 입금 별도 / 國田様 EXPO 양해 / natsu_8au/t128n/gogo_iiyokun 신규 리치아웃. 풀 의례 임의 확장 + 핸들 받고 월령 떠넘김 강한 교정.
 - [짧은 알림 DM에 풀 의례 임의 확장 X](feedback_short_notice_dm_no_full_ceremony.md) — 입금/송장/다운로드 OK 등 단일 사실 알림은 핵심 1~2줄 + 서명만. 「いつも大変お世話に」「素敵なお取り組み」 의례 임의 추가 X. 6/4 「왜 내맘대로 처하지」 강한 교정.
 - [핸들만 받으면 firecrawl로 IG 직접 조회](feedback_handle_received_ig_scrape_first.md) — SNS 핸들 받았을 때 호칭·월령을 세은에게 묻기 X. `firecrawl search "<handle> instagram"` + `"<handle> 月齢"` 2차로 본명·생년월일 단서 추출. 6/4 「ㅅㅂ 니가 체크한다매」 강한 교정.
@@ -349,7 +346,6 @@
 - [JP Weekly Reports DB + 인플루언서 관리 시트](reference_jp_weekly_reports_db.md) — DB 2fc86c6dc046 + Sheet 1wkue4G7FP Grosmimi tab 컬럼 매핑 + W18 필터 패턴.
 - [Notion API ol batch 묶임 quirk](project_notion_api_numbered_list_quirk.md) — 100 children에 ol 4개 → 1개만 살아남음. 작은 chunk 또는 ul로 회피.
 - [SKU 단순 표기 (stainless/ppsu/fliptop)](reference_sku_simplified_naming.md) — 보고서 SKU는 3종으로. **원터치 빨대컵 = fliptop** (ppsu 아님). 색상·용량 X.
-- [오답노트 2026-05-07c (보고서)](mistakes_20260507c.md) — CRM 정의 / 이모지 / SKU 단순화 / 메타 권장액션 X / BEST·WORST = CTR+CPC 둘 다 / 트랜스크립트 미스캔 단정 6건. `/장보고` 스킬 박음.
 - [세션 2026-05-04](session_20260504.md) — IG→JP CRM plan + Sprint 0 검증 (Django 외부 401 / n8n 278명 / 메모리 신규 10명) + 원기님 부탁 항목
 - [오답노트 2026-05-04](mistakes_20260504.md) — 어제 흔적 못 찾음 + 추측 반복 + 캡쳐 부탁(게으름) + 확장 해석 단정 + 옵션 흩뿌림
 - [세션 2026-05-06](session_20260506.md) — 라쿠텐 4건 풀파이프 사고 (옵션코드 [3] commit 누락) → 수동 복구 ALL PASS + 시스템 패치 5건 + 적대감사 결함 1건 추가 발견.
@@ -415,7 +411,7 @@
 
 ---
 
-## Reference (15개 — RAG 인덱싱)
+## Reference (14개 — RAG 인덱싱)
 - [Proven 졸업 ad 7d 데이터는 Testing ad ID로 lookup](reference_meta_proven_graduation_ad_id_lookup.md) — Proven adset에 새 ad 복제 생성되어 새 ID로 7d insights fetch 시 NO DATA. 동일 name pattern의 Testing ad ID로 매칭 후 합산.
 
 
@@ -426,7 +422,6 @@
 - [STEP 2 템플릿 v2](reference_step2_template_v2.md)
 - [계약서 SOP](reference_contract_sop.md)
 - [DocuSeal 계정 공유 구조](reference_docuseal_shared_account.md) — JP tool external_id="GROSMIMI_JP_*"
-- [트위터 고정 시리즈 #今日のグロミミ](reference_twitter_series.md)
 - [GitHub Actions cron 정각 부하 회피](reference_github_actions_cron_offset.md) — X:55 패턴
 - [데이터 키퍼 권한 정책](reference_datakeeper_access_policy.md)
 - [PPSU 스트로머그 3대 특징](reference_ppsu_mug_3_features.md)
@@ -436,27 +431,13 @@
 
 ---
 
-## Product (4)
+## Product (2)
 - [3제품 정식 사이즈·색상 옵션](product_color_size_options.md) — DM 쓸 때 반드시 검증
 - [Stage 1·2 빨대 교체 정책](product_straw_stage_swap_policy.md)
-- [소독 가이드](product_disinfection_guide.md)
-- [크로스컷 vs 에어밸브](product_straw_crosscut_airvalve.md)
 
-## Project (10)
+## Project (2)
 - [라쿠텐 RPP-EXP 세팅 (9/9 — 楽天 밖 Google 지면 CPC 테스트 · 캠 119541 202609_スパセ_ステンレス · 월예산 5,000엔 · 除外商品 옵트아웃 · 슈퍼세일까지)](project_rakuten_rpp_exp_setup.md) — 현행 RPP(내부)와 별개 상품/콘솔(/rppexp). 전SKU자동=블랙리스트. 월예산초과 가능·ROAS 낮을 수 있음(외부유입).
-- [Q2 2026 OKR](project_okr_q2_2026.md)
-- [일일 인플루언서 스카우트](project_daily_influencer_scout.md)
-- [일일 인사이트 Teams](project_daily_insights_teams.md)
-- [일일 주문 요약 Teams](project_daily_order_summary_teams.md)
-- [라쿠텐 랭크 트래커](project_rakuten_rank_tracker.md)
-- [하네스 시스템](project_harness_system.md)
 - [영상 제작 스타일 정책](project_video_style_policy.md)
-- [W5 입구 컨텐츠](project_w5_entrance_content.md)
-- [어필리에이트](project_affiliate_influencers.md)
-
-## User (2)
-- [세은 페르소나](user_persona_name.md)
-- [WJ 이름](user_wj_name.md)
 
 ## Influencers (27 파일)
 - 검색: `memory/influencers/influencer_{handle}.md` 또는 LightRAG 자연어 query

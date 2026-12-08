@@ -1,15 +1,18 @@
 # Amazon PPC Executor Workflow (Mazone)
 
 ## Overview
-Automated PPC optimization for **Fleeters Inc (Naeiae)** with human-in-the-loop approval.
-Analyzes campaigns every 6 hours, emails proposals, executes only approved changes.
+Automated PPC optimization for multiple brands (naeiae, grosmimi, chaenmom, grosmimi_jp) with human-in-the-loop approval.
+Brand settings are in `BRAND_CONFIGS` in `tools/amazon_ppc_executor.py`. Select brands with `--brand`, or with `--region us|jp|all` (default `us`) when `--brand` is not given.
+Analyzes campaigns every 6 hours, emails proposals, and executes approved changes. Items in autopilot tiers set to auto also run without approval when `--auto-execute` is passed.
 
 ## Budget Rules
-- **Total daily cap**: $120/day (scalable to $150 if performing well)
-- **Manual campaigns**: 60% ($72/day) - exact/phrase keywords, tighter ACOS target (25%)
-- **Auto campaigns**: 40% ($48/day) - keyword discovery, looser ACOS target (35%)
-- **Per-campaign max**: $50
+Values below are for Naeiae (Fleeters Inc). Other brands have their own caps in `BRAND_CONFIGS`.
+- **Total daily cap**: $150/day
+- **Manual campaigns**: 60% ($90/day) - exact/phrase keywords, tighter ACOS target (25%)
+- **Auto campaigns**: 40% ($60/day) - keyword discovery, looser ACOS target (35%)
+- **Per-campaign max**: $100
 - **Max bid**: $3.00
+- Other brands (daily cap / per-campaign max / max bid): grosmimi $3,000 / $500 / $5, chaenmom $150 / $75 / $3, grosmimi_jp ¥50,000 / ¥20,000 / ¥300
 
 ## ROAS Decision Framework
 
@@ -58,7 +61,7 @@ python tools/amazon_ppc_executor.py --cycle
 ```
 - Runs --propose every 6 hours automatically
 - Emails proposal each cycle
-- Never auto-executes (always waits for approval)
+- Never auto-executes (`--cycle` alone does not pass `--auto-execute`, so it always waits for approval)
 
 ### Check Status
 ```bash
@@ -66,11 +69,11 @@ python tools/amazon_ppc_executor.py --status
 ```
 
 ## Safety Guards
-- **Approval required**: Nothing executes without explicit `"approved": true`
-- **Budget caps**: $120/day total, $50/campaign max, $3 bid max
+- **Approval required by default**: Items run only with explicit `"approved": true`. The exception is `--auto-execute`, which runs items in autopilot tiers set to auto without approval. `amazon_ppc_pipeline.yml` runs `--propose --auto-execute --region us`. Grosmimi auto-execute is blocked in the code and always needs approval.
+- **Budget caps (Naeiae)**: $150/day total, $100/campaign max, $3 bid max
 - **Change log**: Every action logged to Google Sheets with timestamp
 - **Email trail**: Proposal + execution confirmation emails
-- **Fleeters Inc only**: Hardcoded to only touch Naeiae campaigns
+- **Per-brand scope**: Each run touches only the brands selected by `--brand` or `--region`
 
 ## Required Environment Variables
 - `AMZ_ADS_CLIENT_ID` - Amazon Ads API

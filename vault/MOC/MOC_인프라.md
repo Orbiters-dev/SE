@@ -45,8 +45,8 @@ aws ec2-instance-connect send-ssh-public-key \
 ## LightRAG
 ```bash
 python tools/rag_query.py "query" --mode hybrid
-python tools/rag_index.py
-bash lightrag/start_server.sh  # localhost:9621
+python tools/rag_index.py --reindex
+# 서버: localhost:9621 (저장소에 시작 스크립트는 없다. 자세한 내용은 project_lightrag 참조)
 ```
 
 ## Projects

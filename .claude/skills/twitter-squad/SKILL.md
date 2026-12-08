@@ -35,8 +35,8 @@ description: >
 | **企画マン** | 다음주 7일분 트윗 플랜 생성 → Excel → Teams | 매주 금 09:00 | `twitter_scheduler.py --generate-weekly` | `kikaku.yml` |
 | **ツイート** | 승인된 트윗 자동 투고 | 매일 10:00 / 19:00 | `twitter_scheduler.py --slot` | `tweet.yml` |
 | **コメンター** | 육아 트윗에 공감 댓글 (1회 1명) | 매일 12~16시 (5회) | `tools/twitter_engage.py --limit 1` | `commenter.yml` |
-| **調査マン** | 경쟁 브랜드 트위터 운영 조사 → Teams | 매주 수·금 09:00 | `tools/twitter_research.py` | `chousa.yml` |
-| **ハッシュタグ調査マン** | 인기 해시태그 전체·육아 조사 → Teams | 매주 금 09:00 | `tools/twitter_hashtag.py` | `hashtag.yml` |
+| **調査マン** | 경쟁 브랜드 트위터 운영 조사 → Teams | 매주 수·금 08:00 | `tools/twitter_research.py` | `chousa.yml` |
+| **ハッシュタグ調査マン** | 인기 해시태그 전체·육아 조사 → Teams | 매주 금 08:00 | `tools/twitter_hashtag.py` | `hashtag.yml` |
 
 ---
 
@@ -46,12 +46,12 @@ description: >
 금요일 09:00 — 企画マン: 다음주 7일분 플랜 생성 + Excel + Teams
 금~일 — 담당자: Excel F열 승인 (Confirmed/Declined+대안)
 월~일 매일:
+  08:00 調査マン 경쟁 조사 (수·금)
+  08:00 ハッシュタグ調査マン (금)
   09:00 総監督 + 監督 보고
   10:00 ツイート 아침 투고
   12~16시 コメンター 공감 댓글 5회
   19:00 ツイート 저녁 투고
-  수·금 09:00 調査マン 경쟁 조사
-  금 09:00 ハッシュタグ調査マン
 ```
 
 ---
@@ -104,4 +104,4 @@ description: >
 
 ## 워크플로우
 
-- `workflows/twitter_daily_posting.md` — ツイッター部隊 전체 운영 SOP
+- 운영 SOP 는 이 SKILL.md 의 부대 표와 `.github/workflows/{soukantoku,kantoku,kikaku,tweet,commenter,chousa,hashtag}.yml` 이 정본이다.

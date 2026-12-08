@@ -170,7 +170,7 @@ Step 8: 일일 보고 (run_ci_daily.py)
 
 | 워크플로우 | 파일 | 스케줄 |
 |-----------|------|--------|
-| Apify Content Daily | `apify_daily.yml` | KST 08:00 (Mon-Fri) |
+| Apify Content Daily | `apify_daily.yml` | KST 08:00 매일 (+ 월요일 07:00 weekly reels cron) |
 
 ### 실행 순서 (apify_daily.yml)
 

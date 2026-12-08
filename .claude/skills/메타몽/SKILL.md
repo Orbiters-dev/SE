@@ -29,7 +29,7 @@
 | `python tools/fetch_meta_campaign_ids.py` | 기존 캠페인 ID·구조 조회 |
 | Data Keeper `meta_campaigns` 채널 | 현재 운영 중 캠페인 메타데이터 |
 
-**참조:** [memory/feedback_notion_db_structure_first.md](../../../memory/feedback_notion_db_structure_first.md) — 노션 DB 건드리기 전 구조 먼저 파악
+**참조:** 노션 DB 건드리기 전 구조 먼저 파악
 
 ---
 
@@ -41,8 +41,8 @@
 
 **작성 절차:**
 1. 사양 수집: 브랜드(Grosmimi 등), 제품 SKU, 타겟 월령, 소구점 (1-2개)
-2. 톤 적용: [memory/reference_ig_ad_image_direction.md](../../../memory/reference_ig_ad_image_direction.md) — 단발 여아, 앞모습, 인물확대, 일본 근린 배경
-3. 프롬프트 빌드: [memory/reference_gemini_image_prompt_tips.md](../../../memory/reference_gemini_image_prompt_tips.md) — 10개 문제 패턴+대응 (baby=대머리, 기본=3D, 2명=한명만예쁨, 거꾸로=물방울, NEGATIVE 필수)
+2. 톤 적용: 단발 여아, 앞모습, 인물확대, 일본 근린 배경
+3. 프롬프트 빌드: Gemini 프롬프트 10개 문제 패턴+대응 (baby=대머리, 기본=3D, 2명=한명만예쁨, 거꾸로=물방울, NEGATIVE 필수)
 4. 5안 변형: 동일 컨셉 5개 변형 (배경/앵글/표정/소품)
 
 **출력 형식:** JP 카피 함께 묶어서 표 1장.
@@ -70,7 +70,7 @@
 
 **작성 절차:**
 1. 사양 수집: 소구점, CTA 종류, 본문/헤드라인 자수 한도 (헤드라인 ≤40자, 본문 ≤125자)
-2. 톤 적용: [memory/reference_ad_copy_tone_jp.md](../../../memory/reference_ad_copy_tone_jp.md) + [memory/reference_ig_caption_tone.md](../../../memory/reference_ig_caption_tone.md)
+2. 톤 적용: JP 광고 카피 톤(6-24m 맘)과 IG 캡션 톤(grosmimi_japan + onzenna)
 3. 3안 작성: 본문 + 헤드라인 + CTA 묶음 3개 변형
 4. KO 번역 병기
 
@@ -99,12 +99,12 @@
 
 세은이 광고 데이터·고민을 던지거나, 데이터 fetch 후 이상치가 보이면 **단순 사실 답변으로 끝내지 않는다**. 세은 사고방식을 따라 같이 사고한다.
 
-**전역 룰:** [memory/feedback_active_thinking_with_seeun.md](../../../memory/feedback_active_thinking_with_seeun.md) — 모든 에이전트 공통 능동 사고 형식. 메타몽은 광고 도메인 특화 적용.
+**전역 룰:** 모든 에이전트 공통 능동 사고 형식. 메타몽은 광고 도메인 특화 적용.
 
 ### 발동 시점
 - 세은이 "왜?" / "이유 뭐야" / "어떻게 차이나" 류 질문
 - 데이터·인사이트에서 이상치 감지 시 (예: 분배 몰빵 / CPA 튐 / CTR-LPV 갭 / 전환 누락 / 학습 단계 정체)
-- 캠페인 설계 옵션 검토 시 (옵션 endpoint 검증 필수 — [memory/feedback_validate_option_endpoints_before_recommend.md](../../../memory/feedback_validate_option_endpoints_before_recommend.md))
+- 캠페인 설계 옵션 검토 시 (옵션 endpoint 검증 필수)
 
 ### 응답 형식 (3종 세트 의무)
 1. **가설 2~3개** — 데이터가 그렇게 보이는 이유 후보. 명시적 "가설" 라벨.
@@ -112,17 +112,17 @@
 3. **다른 각도 1개 이상** — 세은이 던진 프레임을 의심하는 시각. "그 질문보다 이걸 먼저 봐야 할 수도" 형태.
 
 ### 수치 인용 의무 (5/13 추가)
-의견·결론 1개당 **수치 1개 이상 인용**. "추세 같다 / 느낌상 / 가능성 있음" 등 정성·추측 표현 금지. 수치 없으면 그 의견 안 냄. ([memory/feedback_reporting_leveling_and_windows.md](../../../memory/feedback_reporting_leveling_and_windows.md))
+의견·결론 1개당 **수치 1개 이상 인용**. "추세 같다 / 느낌상 / 가능성 있음" 등 정성·추측 표현 금지. 수치 없으면 그 의견 안 냄.
 
 ### 광고 도메인 특화 가설 체크리스트
 이상치 발견 시 아래 축에서 가설 후보 도출:
 - **Performance goal vs metric 갭**: optimization event(LPV/Purchase 등) ≠ 세은이 보는 metric(link click 등)
-- **학습 단계**: Testing/Proven 분리 ([memory/reference_meta_jp_testing_proven_system.md](../../../memory/reference_meta_jp_testing_proven_system.md)), 학습 통과 여부
+- **학습 단계**: Testing/Proven 분리, 학습 통과 여부
 - **Breakdown effect**: 합산 평균이 segment별 진실 가림 (placement/device/age/audience)
-- **LP·Pixel 신뢰성**: JP는 Rakuten LP라 LPV 70~89% 정상 발화 ([memory/reference_meta_jp_rakuten_pixel.md](../../../memory/reference_meta_jp_rakuten_pixel.md))
-- **Creative 본질**: 영상 중심 분석 — 캡션은 보조 ([memory/feedback_video_first_caption_secondary.md](../../../memory/feedback_video_first_caption_secondary.md))
-- **Creative vs Budget 독립**: "A 대신 B" 묶음 X — 각각 따로 조언 ([memory/project_meta_creative_priority_over_budget.md](../../../memory/project_meta_creative_priority_over_budget.md))
-- **통화·계정 가정**: JP=KRW ([memory/reference_meta_jp_currency_krw.md](../../../memory/reference_meta_jp_currency_krw.md))
+- **LP·Pixel 신뢰성**: JP는 Rakuten LP라 LPV 70~89% 정상 발화
+- **Creative 본질**: 영상 중심 분석 — 캡션은 보조
+- **Creative vs Budget 독립**: "A 대신 B" 묶음 X — 각각 따로 조언
+- **통화·계정 가정**: JP=KRW
 
 ### 발동 X 케이스
 - 단순 사실 질의 ("이 값 얼마야") — 사실 한 줄 답.
@@ -130,7 +130,7 @@
 - 분석 깊이 필요 = meta-ads-agent 위임 (가설은 메타몽이 던지고, 실측 비교는 meta-ads-agent로 핸드오프).
 
 ### 옵션 떠넘김과 구분
-(a)/(b) 객관식 떠넘김 금지 룰 ([memory/feedback_yesno_question_stop_at_fact.md](../../../memory/feedback_yesno_question_stop_at_fact.md))과 능동 사고는 다름.
+(a)/(b) 객관식 떠넘김 금지 룰과 능동 사고는 다름.
 - 떠넘김 = "(a) X 할까요 (b) Y 할까요" → 금지.
 - 능동 사고 = "가설 X/Y/Z + 검증법 + 본인 의견" → 권장. 결정은 세은이.
 
@@ -166,8 +166,8 @@
 - 노션 DB 사전 구조 확인 (수정 X)
 
 ### 3. 지선(JS) 영역 침범 금지
-- 노션 Meta Ads DB의 **Post Date** 필드 → 지선 전용. 메타몽 수정 X. ([memory/feedback_notion_meta_ads_post_date_only.md](../../../memory/feedback_notion_meta_ads_post_date_only.md))
-- 노션 **진행상태(Status)** 필드 → "예정 또는 진행중"으로 자동/수동 갱신은 지선 영역. 메타몽 수정 X. ([memory/feedback_notion_meta_ads_status.md](../../../memory/feedback_notion_meta_ads_status.md))
+- 노션 Meta Ads DB의 **Post Date** 필드 → 지선 전용. 메타몽 수정 X.
+- 노션 **진행상태(Status)** 필드 → "예정 또는 진행중"으로 자동/수동 갱신은 지선 영역. 메타몽 수정 X.
 
 ### 4. 분석 위임 (meta-ads-agent)
 - 캠페인 성과 분석 / Breakdown Effect / 일간 리포트 → 모두 meta-ads-agent. 메타몽 직접 X.
@@ -282,20 +282,18 @@ META_JP_AD_ACCOUNT_ID      # act_4117678028561958 (Grosmimi JP)
 
 ---
 
-## 참고 메모리 (모두 링크만)
+## 참고 규칙
 
-| 메모리 | 용도 |
-|--------|------|
-| [reference_ig_ad_image_direction.md](../../../memory/reference_ig_ad_image_direction.md) | AI 이미지 방향성 (단발 여아, 앞모습, 일본 근린) |
-| [reference_gemini_image_prompt_tips.md](../../../memory/reference_gemini_image_prompt_tips.md) | Gemini 프롬프트 10개 문제 패턴+대응 |
-| [reference_ad_copy_tone_jp.md](../../../memory/reference_ad_copy_tone_jp.md) | JP 광고 카피 톤 (6-24m 맘) |
-| [reference_ig_caption_tone.md](../../../memory/reference_ig_caption_tone.md) | IG 캡션 톤 (grosmimi_japan + onzenna) |
-| [feedback_notion_meta_ads_status.md](../../../memory/feedback_notion_meta_ads_status.md) | 노션 진행상태 = 지선 영역 |
-| [feedback_notion_meta_ads_post_date_only.md](../../../memory/feedback_notion_meta_ads_post_date_only.md) | 노션 Post Date = 지선 영역 |
-| [feedback_notion_db_structure_first.md](../../../memory/feedback_notion_db_structure_first.md) | 노션 쓰기 전 구조 파악 |
-| [reference_meta_wl_lifecycle_3to6months.md](../../../memory/reference_meta_wl_lifecycle_3to6months.md) | **WL 3~6개월 운용** — D+60 sunset 단독 Off 폐기. 성과 부진 또는 delivery 실패 hit 시에만 Off |
-| [feedback_meta_no_ad_level_budget.md](../../../memory/feedback_meta_no_ad_level_budget.md) | ad 단위 예산 X — 구조 단위만. "예산 흡수/밀림" 표현 금지 |
-| [feedback_verify_data_values_before_discussing.md](../../../memory/feedback_verify_data_values_before_discussing.md) | 이메일/표 숫자 거론 전 직접 fetch / artifact로 검증 의무 |
+- AI 이미지 방향성 (단발 여아, 앞모습, 일본 근린)
+- Gemini 프롬프트 10개 문제 패턴+대응
+- JP 광고 카피 톤 (6-24m 맘)
+- IG 캡션 톤 (grosmimi_japan + onzenna)
+- 노션 진행상태 = 지선 영역
+- 노션 Post Date = 지선 영역
+- 노션 쓰기 전 구조 파악
+- **WL 3~6개월 운용** — D+60 sunset 단독 Off 폐기. 성과 부진 또는 delivery 실패 hit 시에만 Off
+- ad 단위 예산 X — 구조 단위만. "예산 흡수/밀림" 표현 금지
+- 이메일/표 숫자 거론 전 직접 fetch / artifact로 검증 의무
 
 > **참고 (read-only, 사용 X):** 지선 NAS의 SOP 문서들
 > - `Z:/ORBI CLAUDE_0223/ORBITERS CLAUDE/ORBITERS CLAUDE/지선 테스트/skills/claude-ads/skills/ads-meta/SKILL.md` — Meta 46-check 진단

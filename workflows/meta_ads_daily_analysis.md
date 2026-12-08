@@ -187,9 +187,6 @@ python tools/run_meta_ads_daily.py
 
 # 이메일 발송 없이 HTML만 저장 (테스트)
 python tools/run_meta_ads_daily.py --dry-run
-
-# 주간 리포트 (지난 7일)
-python tools/run_meta_ads_daily.py --weekly
 ```
 
 Claude에게:

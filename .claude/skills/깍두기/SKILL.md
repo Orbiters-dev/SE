@@ -58,9 +58,8 @@
 | `python tools/twitter_auth.py` | 트위터 인증 |
 | `python tools/twitter_utils.py` | 트위터 유틸 |
 | `python tools/twitter_agent.py` | 트위터 에이전트 |
-| `python tools/plan_twitter_content.py` | 트위터 콘텐츠 기획 |
 
-**워크플로우:** `workflows/twitter_daily_posting.md`, `workflows/twitter_engagement.md`, `workflows/twitter_setup_guide.md`
+**워크플로우:** `.claude/skills/twitter-squad/SKILL.md`
 
 ---
 

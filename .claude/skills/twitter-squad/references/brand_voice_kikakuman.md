@@ -2,7 +2,7 @@
 
 세은 지급 brand strategy prompt. 기획맨 페르소나 재정의 (Konny Baby Japan JP 계정 벤치마크).
 
-기존 `NAKANOHITO_SYSTEM_PROMPT` ([tools/twitter_agent.py:77-225](../../../tools/twitter_agent.py#L77-L225)) — "1세 10개월 ママ + casual + viral meme" 톤. 본 문서로 **교체 대기**. 적용 명령 받으면 swap.
+`NAKANOHITO_SYSTEM_PROMPT` ([tools/twitter_agent.py:77-233](../../../tools/twitter_agent.py#L77-L233)) 는 이 문서의 브랜드 보이스(Konny Baby Japan 벤치마크)로 이미 교체되어 반영되어 있다. 옛 "1세 10개월 ママ + casual + viral meme" 프롬프트는 `_archive/twitter_agent.py.bak_20260518` 에 있다.
 
 ---
 
