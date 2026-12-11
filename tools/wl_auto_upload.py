@@ -58,11 +58,13 @@ FORM_WISH_TAB = "통합"
 REVIEW_SHEET_ID = os.getenv("TAG_SHEET_ID") or "13S1cST2ukuNNHNUmyXAr1HuaYPsuuK_EfUQ10IWIQsE"
 REVIEW_TAB = "JP Content Review"
 
+# 연령 49세 '조건' 고정 (2026-12-11 세은 지시 — 12/3 Proven·IH 8개와 같은 설정).
+# Advantage+ 오디언스(advantage_audience=1)가 켜져 있으면 age_max를 65 아래로 못 내림 → 0으로 끄고 age_max 49.
 TARGETING = {
-    "age_max": 65, "age_min": 18,
+    "age_max": 49, "age_min": 18,
     "geo_locations": {"countries": ["JP"], "location_types": ["frequently_in", "home", "recent"]},
     "brand_safety_content_filter_levels": ["FACEBOOK_RELAXED", "AN_RELAXED"],
-    "targeting_automation": {"advantage_audience": 1},
+    "targeting_automation": {"advantage_audience": 0},
 }
 
 # 제품 매핑 (product_color_size_options.md 기준) — 라쿠텐 LP
@@ -148,6 +150,69 @@ def load_form_wishes():
     return out
 
 
+def load_form_adcodes():
+    """투고완료 폼 탭 → {shortcode: adcode}. 파트너십 광고 코드 주입용 (2026-10-29).
+    3867026(크리에이터 권한 미부여)은 코드 주입이 확실한 해결(reference_wl_partnership_ad_permission)인데,
+    기존 파이프라인이 폼에 수령된 코드를 안 써서 권한대기로 방치됨(unichan 22일 사고). 실패 시 빈 dict(코드 없이 진행)."""
+    from google.oauth2.service_account import Credentials
+    import gspread
+    creds = Credentials.from_service_account_file(
+        os.path.join(BASE, "credentials", "google_service_account.json"),
+        scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"])
+    sh = gspread.authorize(creds).open_by_key(FORM_SHEET_ID)
+    ws = next((x for x in sh.worksheets() if x.title == "투고완료"), None)
+    if ws is None:
+        raise ValueError("폼 '투고완료' 탭 없음 — 시트 구조 변경 확인")
+    rows = ws.get_all_values()
+    if not rows:
+        return {}
+    hdr = rows[0]
+    i_code = next((i for i, h in enumerate(hdr) if "広告コード" in h), -1)
+    i_url = next((i for i, h in enumerate(hdr) if "投稿URL" in h and "Instagram" in h), -1)
+    if i_code < 0 or i_url < 0:
+        raise ValueError(f"투고완료 탭 헤더 불일치 (広告コード/投稿URL Instagram) — {hdr[:6]}")
+    out = {}
+    for r in rows[1:]:
+        url = r[i_url] if i_url < len(r) else ""
+        codes = re.findall(r"adcode-[A-Za-z0-9_\-]+", r[i_code] if i_code < len(r) else "")
+        m = re.search(r"/(?:reel|reels|p)/([A-Za-z0-9_\-]+)", url)
+        if m and codes:
+            out.setdefault(m.group(1), codes[0])
+    return out
+
+
+def ad_health_scan(live):
+    """WL Testing 캠페인 광고 헬스체크 — WITH_ISSUES 전건 + 심사 체류 48h 초과 건 라인 목록.
+    2026-10-29 신설: 생성 후 상태를 아무도 재점검 안 해 WITH_ISSUES 22일 방치(unichan)·심사 12일 체류가
+    무보고로 지나간 사고 재발 방지. 매일 run마다 잔존하는 한 계속 알림에 포함(해소될 때까지)."""
+    from datetime import datetime, timedelta, timezone
+    cut = datetime.now(timezone.utc) - timedelta(hours=48)
+    lines, url_params = [], {"fields": "name,effective_status,issues_info,created_time", "limit": 200}
+    res = get(f"{CAMPAIGN_ID}/ads", live, **url_params)
+    while True:
+        if "err" in res:
+            return [f"헬스체크 API 오류: {err_of(res).get('message', '')[:100]}"]
+        for a in res.get("data", []):
+            st = a.get("effective_status")
+            created = a.get("created_time", "")
+            try:
+                age_over = datetime.strptime(created, "%Y-%m-%dT%H:%M:%S%z") < cut
+            except ValueError:
+                age_over = True
+            if st == "WITH_ISSUES":
+                msg = ""
+                for i in (a.get("issues_info") or []):
+                    msg = f"{i.get('error_code')} {(i.get('error_message') or i.get('error_summary') or '')[:90]}"
+                    break
+                lines.append(f"🔴 WITH_ISSUES {a['name'][:60]} (생성 {created[:10]}) — {msg}")
+            elif st in ("PENDING_REVIEW", "IN_PROCESS") and age_over:
+                lines.append(f"🟡 심사 48h+ 체류 {a['name'][:60]} (생성 {created[:10]}, {st})")
+        nxt = (res.get("paging") or {}).get("next")
+        if not nxt:
+            return lines
+        res = _request(nxt)
+
+
 def _request(url, data=None):
     """Graph 요청 — HTTP/네트워크 오류를 err dict로 정규화(크래시·행 방지) + 429/500 백오프 재시도."""
     for i in range(3):
@@ -221,15 +286,18 @@ def build_name(handle, asin, ct, sc, deal):
     return f"{DATE_PREFIX}_Grosmimi_RKT_WL-{deal}_{htok}_{asin}_CT-{ctval}"
 
 
-def upload_one(item, product, is_paid, dry=False):
+def upload_one(item, product, is_paid, adcode=None, dry=False):
     """단건 업로드. 반환 (status, detail).
-    status: uploaded / would_upload / skip_music / hold_no_perm / hold_no_creator / fail_*"""
+    status: uploaded / would_upload / skip_music / hold_no_perm / hold_no_creator / fail_*
+    adcode: 투고완료 폼 수령 파트너십 광고 코드 — 있으면 크리에이티브에 주입(3867026 권한대기 선제 차단)."""
     sc, handle, ct = item["sc"], item["handle"], item["ct"]
     asin, lp, utmp = product
     deal = "P" if is_paid else "G"
     name = build_name(handle, asin, ct, sc, deal)
     live, sysk = w.envget("META_JP_ACCESS_TOKEN"), w.envget("META_JP_SYSUSER_TOKEN")
-    utm = f"utm_source=traffic&utm_medium=meta&utm_campaign=UGC_Grosmimi&utm_content={utmp}_{re.sub(r'[^a-z0-9]', '', (handle or '').lower())}"
+    htok = (re.sub(r"[^a-z0-9]", "", (handle or "").lower())
+            or re.sub(r"[^A-Za-z0-9]", "", sc or "").lower() or "unknown")
+    utm = f"utm_source=traffic&utm_medium=meta&utm_campaign=UGC_Grosmimi&utm_content={utmp}_{htok}"
 
     # 1) resolve (WL 광고권한 실측). API 오류(err)=일시 실패로 분리 — 정상 200+빈 data 만 "권한없음"
     res = get(f"{GROS_IG}/branded_content_advertisable_medias", sysk, permalinks=json.dumps([sc]))
@@ -252,12 +320,17 @@ def upload_one(item, product, is_paid, dry=False):
     fbv = post(f"{ACT}/advideos", sysk, {"source_instagram_media_id": media})
     if "id" not in fbv:
         return ("fail_advideos", f"@{handle} {sc} — FB 복사 실패: {err_of(fbv).get('message')}")
-    # 4) 크리에이티브 (LIVE) — 음악블록/기타 여기서 걸림
-    cr = post(f"{ACT}/adcreatives", live, {
+    # 4) 크리에이티브 (LIVE) — 음악블록/기타 여기서 걸림.
+    #    adcode 있으면 주입 — resolve 통과해도 권한 미실효로 3867026에 걸리는 케이스(unichan 10/7~29)를
+    #    코드가 선제 차단(태그 여부 무관 확실 — reference_wl_partnership_ad_permission).
+    payload = {
         "name": name, "source_instagram_media_id": media, "instagram_user_id": cig,
         "instagram_branded_content": json.dumps({"sponsor_id": GROS_IG}),
         "call_to_action": json.dumps({"type": "LEARN_MORE", "value": {"link": lp}}),
-        "url_tags": utm, "contextual_multi_ads": json.dumps({"enroll_status": "OPT_IN"})})
+        "url_tags": utm, "contextual_multi_ads": json.dumps({"enroll_status": "OPT_IN"})}
+    if adcode:
+        payload["branded_content"] = json.dumps({"instagram_boost_post_access_token": adcode, "ad_format": 3})
+    cr = post(f"{ACT}/adcreatives", live, payload)
     if "id" not in cr:
         e = err_of(cr)
         if e.get("error_subcode") == 2875030:
@@ -330,6 +403,15 @@ def main():
         wishes = {}
         print(f"WARN: 폼 희망제품 로드 실패 — {str(e)[:150]}")
 
+    load_warns = []   # 소스 로드 실패를 콘솔 WARN으로만 남기지 않고 세은 알림까지 승격 (silent skip 방지)
+    try:
+        adcodes = load_form_adcodes()
+        print(f"[adcode] 투고완료 폼 광고 코드 {len(adcodes)}건")
+    except Exception as e:
+        adcodes = {}
+        load_warns.append(f"⚠ 폼 광고 코드 로드 실패 — 이번 run은 코드 주입 없이 진행(3867026 위험): {str(e)[:120]}")
+        print(f"WARN: {load_warns[-1]}")
+
     uploaded, music, hold_product, hold_perm, hold_creator, hold_unreviewed, fails, would = [], [], [], [], [], [], [], []
     for it in items:
         # 게이트: 정성 심사(인간 2차 집행) 통과분만. 미심사·AI 1차만·미집행은 스킵.
@@ -343,27 +425,39 @@ def main():
             hold_product.append(f"@{it['handle']} {it['sc']} 게시{it['d']} — 제품미상(폼 매칭실패/모호)")
             print(f"  [hold_no_product] @{it['handle']} {it['sc']}")
             continue
-        status, detail = upload_one(it, product, wish[1] if wish else False, dry=args.dry_run)
+        status, detail = upload_one(it, product, wish[1] if wish else False,
+                                    adcode=adcodes.get(it["sc"]), dry=args.dry_run)
         bucket = {"uploaded": uploaded, "would_upload": would, "skip_music": music,
                   "hold_no_perm": hold_perm, "hold_no_creator": hold_creator}.get(status, fails)
         bucket.append(detail)
         print(f"  [{status}] {detail}")
 
+    # 광고 헬스체크 (2026-10-29 신설) — 생성 이후 WITH_ISSUES·심사 장기체류를 매일 재점검.
+    # unichan 22일 방치 사고 재발 방지: 잔존하는 한 해소될 때까지 매일 알림에 포함.
+    try:
+        health = ad_health_scan(live)
+    except Exception as e:
+        health = [f"헬스체크 실행 예외: {str(e)[:120]}"]
+    health = load_warns + health   # 로드 실패 경고도 알림 대상에 포함
+
     holds = hold_unreviewed + hold_product + hold_perm + hold_creator
     lines = [f"WL D+3 자동집행 ({TODAY}, JST 9시)",
-             f"✅ 집행 {len(uploaded)} · ⏸ 저작권음악 {len(music)} · ⏳ 보류 {len(holds)} · ✗ 실패 {len(fails)}"]
+             f"✅ 집행 {len(uploaded)} · ⏸ 저작권음악 {len(music)} · ⏳ 보류 {len(holds)} · ✗ 실패 {len(fails)} · 🩺 헬스 {len(health)}"]
     for group, tag in ((uploaded, "집행(생성+ON)"), (would, "집행예정(dry)"), (music, "저작권음악"),
                        (hold_unreviewed, "정성심사 미통과"), (hold_product, "제품미상(세은 제품 알려주면 집행)"),
                        (hold_perm, "WL권한없음"), (hold_creator, "크리에이터조회실패"), (fails, "실패")):
         for x in group:
             lines.append(f"  [{tag}] {x}")
+    if health:
+        lines.append("🩺 기존 광고 헬스체크 (해소될 때까지 매일 알림):")
+        lines.extend(f"  {x}" for x in health)
     report = "\n".join(lines)
     print("\n" + report)
 
-    # 알림 노이즈 감소: 실제 업로드 또는 하드 실패만 세은 알림.
+    # 알림: 실제 업로드·하드 실패에 더해 헬스 이상(WITH_ISSUES/심사 48h+)도 세은 알림.
     # 정적 보류(제품미상·저작권음악·WL권한없음)는 감시견(wl_d3_watchdog)이 매일 커버 → 중복 알림 회피.
-    if not args.dry_run and not args.no_notify and (uploaded or fails):
-        subject = f"[WL자동업로드] {TODAY} — 업로드 {len(uploaded)}·실패 {len(fails)}"
+    if not args.dry_run and not args.no_notify and (uploaded or fails or health):
+        subject = f"[WL자동업로드] {TODAY} — 업로드 {len(uploaded)}·실패 {len(fails)}·헬스이상 {len(health)}"
         try:
             print(f"\n알림 채널: {w.notify(report, subject=subject)}")
         except Exception as ex:
