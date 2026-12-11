@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "checked_at_jst": "2026-12-11 09:00",
+ "source": "tiktok-ads MCP (gmv_max_campaign_get · advertiser_balance_get) — 읽기만",
+ "advertiser_id": "7706451906297888788",
+ "account_region": "KR",
+ "currency": "KRW",
+ "account_status": "APPROVED",
+ "balance_krw": 1000000,
+ "campaigns": [],
+ "blocker": "광고계정이 한국 등록이라 일본으로 광고를 내보낼 수 없음 (2026-12-10 게시 거절 targeting_geo_not_support_error) — TikTok 담당자 답변 대기",
+ "videos": {}
+}

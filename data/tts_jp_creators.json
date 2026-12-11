@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "note": "셀러센터·광고 관리자 화면에서 읽은 기록. 자동 갱신 전까지 사람이(또는 Claude가) 고친다. 날짜 = 그 화면을 읽은 날.",
+ "target_invitation": {
+  "name": "Transition Cup_261110",
+  "as_of": "2026-12-09",
+  "invited": 50,
+  "accepted": ["anna.log8", "ena_nail128", "nagi20260402", "nei8200", "sandhyamalla54"],
+  "valid_until": "2026-12-31",
+  "commission": "15%",
+  "products": ["PPSU 200", "PPSU 300"]
+ },
+ "open_collab": {
+  "as_of": "2026-12-09",
+  "products": 5,
+  "commission": "8%",
+  "shop_ads_commission": "5%"
+ },
+ "ad_authorization": {
+  "as_of": "2026-12-10",
+  "mass_authorized": ["sandhyamalla54", "nei8200", "nagi20260402", "anna.log8", "ena_nail128", "kanon_1455"],
+  "video_code": {"anna.log8": "2027-12-01"}
+ },
+ "samples_pending": {
+  "as_of": "2026-12-09",
+  "ship_by_jst": "2026-12-15 00:59",
+  "auto_cancel_jst": "2026-12-17 00:59",
+  "handles": ["11280228ha", "nonmama02", "black.stones.726", "shrijanalama3"]
+ }
+}
