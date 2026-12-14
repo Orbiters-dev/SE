@@ -1,5 +1,5 @@
 const FIN_DATA = {
- "generated_pst": "2026-12-14 02:56 PST",
+ "generated_pst": "2026-12-14 14:40 PST",
  "through_date": "2026-12-13",
  "months": [
   "2025-09",
@@ -69704,11 +69704,11 @@ const FIN_DATA = {
       "name": "GROSMIMI Baby Straw Cup, Spill-Proof PPSU Sippy Cup with Rotating Handles for Ba"
      },
      {
-      "asin": "B0F9Q2F89Y",
+      "asin": "B0F9PZGGF2",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
      },
      {
-      "asin": "B0F9PZGGF2",
+      "asin": "B0F9Q2F89Y",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
      },
      {
@@ -69808,15 +69808,11 @@ const FIN_DATA = {
       "name": "GROSMIMI PPSU Taza con pajita etapa 1, 6 meses +, taza de transición para | Bebé"
      },
      {
-      "asin": "B0F9PZPMH8",
-      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
-     },
-     {
       "asin": "B0F9PVZMR1",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PZD6QM",
+      "asin": "B0F9PZPMH8",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69825,6 +69821,10 @@ const FIN_DATA = {
      },
      {
       "asin": "B0F9PX51FX",
+      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
+     },
+     {
+      "asin": "B0F9PZD6QM",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -84638,14 +84638,14 @@ const FIN_DATA = {
    "content_views": [
     41518354,
     70391800,
-    59780624,
+    59780628,
     39283340,
     42952545,
     42255586,
-    38495413,
+    38495415,
     37583000,
     25304352,
-    35555198,
+    35555377,
     18249431,
     1677
    ],
@@ -114519,7 +114519,7 @@ const FIN_DATA = {
      0,
      0,
      1291,
-     320,
+     322,
      0,
      0,
      0,
@@ -149190,6 +149190,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "anna.log8": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6003,
+     0,
+     0
+    ],
     "pii_mama_": [
      0,
      0,
@@ -149229,20 +149243,6 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0,
-     0
-    ],
-    "anna.log8": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     5824,
      0,
      0
     ],
@@ -150481,7 +150481,7 @@ const FIN_DATA = {
     "shige_mamadaily": [
      0,
      0,
-     1675,
+     1679,
      0,
      0,
      0,
