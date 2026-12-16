@@ -736,9 +736,10 @@ def build_advice_1d(d):
     ctr = t["ctr"]
     if ctr >= CTR_BENCH * 1.5:
         tips.append({
-            "action": "현재 운용 유지 + 예산 점진 증액 (20% 이내)",
+            # 2026-12-16: 「예산 증액 권고 — 보류」 박스(5/18 룰)와 충돌해 감사에서 막힘 → 증액 문구 뺌.
+            "action": "현재 운용 유지",
             "evidence": f"전체 CTR {ctr:.2f}% (벤치 {CTR_BENCH}% × 1.5 이상)",
-            "context": "벤치는 전 산업 평균. 1.5배 이상은 소재·타겟 정합성 우수 신호. 단 1회 ≤20% 증액이 Meta 학습 단계 보호 가이드.",
+            "context": "벤치는 전 산업 평균. 1.5배 이상은 소재·타겟 정합성 우수 신호.",
         })
     elif ctr < CTR_LOW:
         tips.append({
@@ -985,7 +986,7 @@ def build_findings(d, ref_date=None):
                         )
                         s_cards.append({
                             "_sort_spend": a.get("spend", 0),
-                            "finding": f"<b>{ad_short}</b> <span style=\"color:#6b7280;font-size:13px;\">[{pool_label} P90+]</span> S 후보 — 증액 우선순위",
+                            "finding": f"<b>{ad_short}</b> <span style=\"color:#6b7280;font-size:13px;\">[{pool_label} P90+]</span> S 후보",
                             "evidence": f"CTR {a['ctr']:.2f}% (풀 P90 {p90:.2f}% 이상) · spend {fmt_won(a['spend'])} · D+{a.get('days_live','?')}",
                             "context": ctx,
                         })
@@ -2461,7 +2462,8 @@ score >= 80 일 때만 pass=true.
 
     try:
         resp = client.models.generate_content(
-            model="gemini-2.5-flash",
+            # 2026-12-16: gemini-2.5-flash 는 새 키에서 404(「no longer available to new users」) → 3.5-flash.
+            model="gemini-3.5-flash",
             contents=prompt,
             config=types.GenerateContentConfig(
                 temperature=0.1,
