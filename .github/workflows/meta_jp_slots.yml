@@ -1,0 +1,138 @@
+name: Meta JP 5만 원 운영 — 칸 판정 · 빈 칸 채우기 (클라우드)
+
+# 하루 ₩50,000 운영안(2026-12-14 대표님 승인 · 2026-12-16 적용)의 매일 점검.
+# tools/meta_jp_slots.py = 신규 7일 · 14일 판정대로 끔 / 빈 칸은 대기열에서 하루 1개 / 문제 점검.
+# 알림은 변경 · 문제 · 담당자 판단이 있을 때만 (없으면 메일 없음).
+# 이 워크플로가 대신하는 것: meta_jp_grad_off.yml(옛 졸업/OFF) · wl_auto_upload.yml(옛 Testing 자동 등록) — 둘 다 멈춤 상태로 둔다.
+
+on:
+  schedule:
+    # JST 09:00 목표(UTC 00:00). GH cron 지연 · 누락 대비 2회 + 같은 날 성공분 있으면 건너뜀.
+    - cron: '12 0 * * *'   # JST 09:12
+    - cron: '38 0 * * *'   # JST 09:38 (안전망)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry-run (판정 · 계획만 출력, 변경 · 알림 없음)'
+        type: boolean
+        default: false
+
+# 두 실행이 겹치면 같은 칸에 광고를 두 번 넣을 수 있으므로 한 번에 하나만.
+concurrency:
+  group: meta-jp-slots
+  cancel-in-progress: false
+
+jobs:
+  dedup:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Check today already succeeded (KST)
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "should_run=true" >> $GITHUB_OUTPUT
+            echo "manual/dispatch — proceed"
+            exit 0
+          fi
+          DECISION=$(python3 - << 'EOF'
+          import json, subprocess
+          from datetime import datetime, timezone, timedelta
+          KST = timezone(timedelta(hours=9))
+          today = datetime.now(KST).date()
+          out = subprocess.check_output(['gh','run','list','-R','${{ github.repository }}','-w','meta_jp_slots.yml','-L','20','--json','conclusion,createdAt,databaseId,event'])
+          runs = json.loads(out)
+          for r in runs:
+              # 수동 실행(dry-run 포함)은 그날의 예약 실행을 막지 않는다
+              if r['conclusion'] != 'success' or r.get('event') != 'schedule': continue
+              t = datetime.fromisoformat(r['createdAt'].replace('Z','+00:00')).astimezone(KST).date()
+              if t == today and str(r['databaseId']) != "${{ github.run_id }}":
+                  print("false")
+                  break
+          else:
+              print("true")
+          EOF
+          )
+          echo "should_run=$DECISION" >> $GITHUB_OUTPUT
+          echo "Decision: $DECISION"
+
+  slots:
+    needs: dedup
+    if: needs.dedup.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          pip install --quiet \
+            gspread \
+            google-auth \
+            google-auth-oauthlib \
+            google-api-python-client \
+            requests \
+            python-dotenv
+
+      - name: Write .env
+        run: |
+          cat > .env << 'ENVEOF'
+          META_JP_ACCESS_TOKEN=${{ secrets.META_JP_ACCESS_TOKEN }}
+          META_JP_SYSUSER_TOKEN=${{ secrets.META_JP_SYSUSER_TOKEN }}
+          TEAMS_WEBHOOK_URL_SEEUN=${{ secrets.TEAMS_WEBHOOK_URL_SEEUN }}
+          GMAIL_OAUTH_CREDENTIALS_PATH=credentials/gmail_oauth_credentials.json
+          GMAIL_TOKEN_PATH=credentials/gmail_token.json
+          GMAIL_SENDER=orbiters11@gmail.com
+          ENVEOF
+
+      - name: Write credentials
+        run: |
+          mkdir -p credentials
+          printf '%s' '${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}' > credentials/google_service_account.json
+          echo '${{ secrets.GMAIL_OAUTH_CREDENTIALS_JSON }}' > credentials/gmail_oauth_credentials.json
+          echo '${{ secrets.GMAIL_TOKEN_JSON }}'             > credentials/gmail_token.json
+
+      - name: Run slots
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          DRY="${{ github.event.inputs.dry_run }}"
+          if [ "$DRY" = "true" ]; then
+            python -u tools/meta_jp_slots.py --dry-run
+          else
+            python -u tools/meta_jp_slots.py --notify
+          fi
+
+      # 도구가 스스로 알림을 보낸 실패(.tmp/meta_jp_slots_notified 있음)는 다시 보내지 않는다.
+      - name: Notify on failure (Teams + Gmail)
+        if: failure()
+        env:
+          PYTHONIOENCODING: utf-8
+          TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
+        run: |
+          if [ -f .tmp/meta_jp_slots_notified ]; then
+            echo "도구가 이미 알림을 보냄 — 건너뜀"
+            exit 0
+          fi
+          RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          RUN_URL="$RUN_URL" python - << 'EOF' || true
+          import os, sys
+          sys.path.insert(0, "tools")
+          import wl_d3_watchdog as w
+          text = ("[Meta JP 5만 원 운영] 자동 실행이 실패했습니다.\n"
+                  "오늘 판정 · 빈 칸 채우기가 안 됐을 수 있습니다.\n실행 기록: " + os.environ["RUN_URL"])
+          print("알림:", w.notify(text, subject="[Meta JP 5만 원 운영] 자동 실행 실패"))
+          EOF
+          if [ -n "$TEAMS_WEBHOOK_URL" ]; then
+            curl -s -X POST -H "Content-Type: application/json" \
+              -d "{\"text\":\"❌ meta_jp_slots 실패 — $RUN_URL\"}" "$TEAMS_WEBHOOK_URL"
+          fi
