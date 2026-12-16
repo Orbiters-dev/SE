@@ -58,7 +58,8 @@ def _classify_ad(ad_name: str, adset_name: str):
     a = (ad_name or "").lower()
     s = (adset_name or "").lower()
     channel = "WL" if "wl" in a or "wl" in s else "일반"
-    if "proven" in s or "proven" in a:
+    # 2026-12-16: 세트 이름의 Proven 이 ASC 로 바뀜 (…_ASC_2026) — 같은 묶음이라 Proven 칸에 그대로 넣는다.
+    if "proven" in s or "proven" in a or re.search(r"(?<![a-z0-9])asc(?![a-z0-9])", s):
         stage = "Proven"
     elif "testing" in s or "testing" in a:
         stage = "Testing"

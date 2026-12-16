@@ -280,15 +280,21 @@ def fmt_num(v, decimals=0):
     return f"{f:,.{decimals}f}"
 
 
+# 2026-12-16: Proven 캠페인 · 세트 이름을 ASC 로 바꿈 (…_ASC_2026). 같은 묶음이라 stage 키는 "proven" 그대로.
+# 크리에이터 핸들 속 글자(…ASCA… 등)에 걸리지 않게 앞뒤가 글자 · 숫자가 아닌 "asc" 토큰만 본다.
+_ASC_TOKEN_RE = re.compile(r"(?<![a-z0-9])asc(?![a-z0-9])")
+
+
 def adset_stage(adset_name, campaign_name=""):
     """운영 stage 추출 (Testing / Proven / Other).
 
     신 구조 (2026-06-19~): Testing 여부가 campaign_name (…_Testing_2026) 에 있고
     adset_name 엔 없음 → campaign_name 도 함께 본다.
+    2026-12-16~: 이름의 Proven 이 ASC 로 바뀜 → ASC 토큰도 "proven" 으로 분류.
     """
     n = (adset_name or "").lower()
     c = (campaign_name or "").lower()
-    if "proven" in n or "proven" in c:
+    if "proven" in n or "proven" in c or _ASC_TOKEN_RE.search(n) or _ASC_TOKEN_RE.search(c):
         return "proven"
     if "test" in n or "test" in c:
         return "testing"
