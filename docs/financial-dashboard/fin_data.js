@@ -1,5 +1,5 @@
 const FIN_DATA = {
- "generated_pst": "2026-12-16 02:15 PST",
+ "generated_pst": "2026-12-16 14:40 PST",
  "through_date": "2026-12-15",
  "months": [
   "2025-09",
@@ -68965,11 +68965,11 @@ const FIN_DATA = {
       "name": "GROSMIMI Baby Straw Cup, Spill-Proof PPSU Sippy Cup with Rotating Handles for Ba"
      },
      {
-      "asin": "B0F9Q2F89Y",
+      "asin": "B0F9PZGGF2",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
      },
      {
-      "asin": "B0F9PZGGF2",
+      "asin": "B0F9Q2F89Y",
       "name": "GROSMIMI Flip Top Spill Proof Sippy Cup, PPSU, BPA Free, 10 oz, Stage 2 Straw fo"
      },
      {
@@ -69077,15 +69077,11 @@ const FIN_DATA = {
       "name": "GROSMIMI PPSU Straw Cup Stage 2, 12M+, Bite-Ready, 10oz (Unicorn) | Babies & Tod"
      },
      {
-      "asin": "B0F9PVZMR1",
-      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
-     },
-     {
       "asin": "B0F9PY2LBV",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PX51FX",
+      "asin": "B0F9PZD6QM",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -69093,7 +69089,11 @@ const FIN_DATA = {
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
-      "asin": "B0F9PZD6QM",
+      "asin": "B0F9PX51FX",
+      "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
+     },
+     {
+      "asin": "B0F9PVZMR1",
       "name": "GROSMIMI Spill Proof Magic Sippy Cup with Straw with Handle for Baby and Toddler"
      },
      {
@@ -83899,14 +83899,14 @@ const FIN_DATA = {
    "content_views": [
     41518354,
     70391800,
-    59780630,
+    59780637,
     39283340,
     42953506,
-    42262527,
-    38508206,
+    42262531,
+    38508209,
     37593798,
     25308299,
-    35556344,
+    35556820,
     18249431,
     2295
    ],
@@ -113780,7 +113780,7 @@ const FIN_DATA = {
      0,
      0,
      1291,
-     322,
+     325,
      0,
      0,
      0,
@@ -148283,6 +148283,20 @@ const FIN_DATA = {
      0,
      0
     ],
+    "anna.log8": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6675,
+     0,
+     0
+    ],
     "chocolatefawn...24": [
      0,
      0,
@@ -148406,20 +148420,6 @@ const FIN_DATA = {
      0,
      0,
      0,
-     0,
-     0
-    ],
-    "anna.log8": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     6199,
      0,
      0
     ],
@@ -149756,7 +149756,7 @@ const FIN_DATA = {
     "shige_mamadaily": [
      0,
      0,
-     1681,
+     1688,
      0,
      0,
      0,
@@ -149787,7 +149787,7 @@ const FIN_DATA = {
      0,
      0,
      0,
-     1623,
+     1627,
      0,
      0,
      0,
