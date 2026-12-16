@@ -465,8 +465,10 @@ def best_worst_from_rows(ad_rows, min_impr=200, ref_date=None):
             "lpv": lpv,
             "cplpv": (spend / lpv) if lpv > 0 else 0,
         })
-    ctr_pool = [a for a in ads if a["ctr"] > 0]
-    cpc_pool = [a for a in ads if a["cpc"] > 0]
+    # 2026-12-16: delivery 실패 평가용으로 풀에 넣은 저노출 광고(imp < min_impr)는 BEST/WORST 순위에서 뺀다.
+    # (노출 3회 · CTR 33.33% 광고가 BEST 1위로 나와 감사에서 막힘) all_ads · pools 는 그대로.
+    ctr_pool = [a for a in ads if a["ctr"] > 0 and a["impressions"] >= min_impr]
+    cpc_pool = [a for a in ads if a["cpc"] > 0 and a["impressions"] >= min_impr]
 
     # 4-way pool split: PAID/GIFT × Testing/Proven (newborn/unknown 제외)
     pools = {}
