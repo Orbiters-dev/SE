@@ -16,7 +16,9 @@
 표에 없는 경우(14일째 10% 이상인데 예비보다 작음 · 기존 영상이 3개 이상)는 자동으로 바꾸지 않고 알림만 보낸다.
 일별 자료가 세트 합계와 안 맞거나 세트 지출이 0이면 그 판정은 보류한다(틀린 몫으로 끄지 않기 위해).
 
-알림 = 변경(끔 · 넣음 · 보관) · 문제 · 담당자 판단이 있을 때만. 아무 일 없으면 메일 없음.
+알림 = 매일 1통 (세은 2026-12-17 「아무것도 없으면 아무것도 없다고라도 메일을 보내」).
+  변경(끔 · 넣음 · 보관) · 문제 · 담당자 판단이 있으면 Teams + 메일 / 아무 일 없으면 「이상 없음」 메일만.
+  → 메일이 안 온 날 = 자동 실행이 안 돈 날.
 예산 · 세트 상태 · 타기팅은 건드리지 않는다. on/off 판정은 Graph 실시간 값만 쓴다.
 
 사용: python tools/meta_jp_slots.py [--dry-run] [--notify]
@@ -630,10 +632,22 @@ def run(dry):
     return out
 
 
+def mail_only(text, subject):
+    """아무 일 없는 날 알림 = 메일만 (Teams 는 뭔가 있는 날만 울리게).
+    w.notify 를 그대로 쓰되 Teams 웹훅 값만 비워 메일 쪽만 타게 한다. 반환 = 성공한 채널 목록."""
+    orig = w.envget
+    w.envget = lambda key: None if key == "TEAMS_WEBHOOK_URL_SEEUN" else orig(key)
+    try:
+        return w.notify(text, subject=subject)
+    finally:
+        w.envget = orig
+
+
 def main():
     ap = argparse.ArgumentParser(description="Meta JP 하루 5만 원 운영안 — 칸 운영")
     ap.add_argument("--dry-run", action="store_true", help="변경 · 알림 없이 판정과 계획만 출력")
-    ap.add_argument("--notify", action="store_true", help="변경 · 문제 · 판단할 일이 있으면 세은에게 알림")
+    ap.add_argument("--notify", action="store_true",
+                    help="세은에게 알림 (매일 1통 — 아무 일 없으면 「이상 없음」 메일만)")
     args = ap.parse_args()
     if os.path.exists(NOTIFIED_MARK):
         os.remove(NOTIFIED_MARK)
@@ -642,9 +656,13 @@ def main():
         sys.exit(1)
     r = run(args.dry_run)
     problems = r["errors"] + r["problems"]
+    quiet = not (r["changes"] or problems or r["asks"])     # 아무 일 없는 날
     head = (f"[Meta JP 5만 원 운영] {r['today']}{' (DRY-RUN)' if args.dry_run else ''} — "
+            f"{'이상 없음 · ' if quiet else ''}"
             f"변경 {len(r['changes'])} · 문제 {len(problems)} · 판단할 일 {len(r['asks'])}")
     lines = [head]
+    if quiet:
+        lines.append("오늘 바뀐 것 · 문제 · 판단할 일이 없습니다.")
     for title, items in (("문제", problems), ("판단할 일", r["asks"]), ("바뀐 것", r["changes"])):
         if items:
             lines.append(f"▼ {title}")
@@ -656,12 +674,12 @@ def main():
         lines += [f"  - {x}" for x in r["held"][:20]]
     report = "\n".join(lines)
     print(report)
-    if not (r["changes"] or problems or r["asks"]):
-        print("\n변경 · 문제 · 판단할 일 없음 → 알림 없음")
-        return
+    if quiet:
+        print("\n변경 · 문제 · 판단할 일 없음 — 알림을 켠 실행(--notify)이면 「이상 없음」 메일만 보냄 (Teams 없음)")
     if args.notify and not args.dry_run:
         try:
-            sent = w.notify(report, subject=head)
+            # 아무 일 없는 날도 메일 1통 (세은 2026-12-17). Teams 는 뭔가 있는 날만.
+            sent = mail_only(report, head) if quiet else w.notify(report, subject=head)
         except Exception as e:
             sent = []
             print(f"WARN: 알림 발송 예외 — {str(e)[:120]}")
